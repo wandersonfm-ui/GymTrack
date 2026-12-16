@@ -1,0 +1,129 @@
+package com.gymtrack.app
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.activity.viewModels
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.consumeWindowInsets
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.*
+import androidx.compose.material.icons.outlined.*
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.navigation.NavGraph.Companion.findStartDestination
+import androidx.navigation.NavType
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.currentBackStackEntryAsState
+import androidx.navigation.compose.rememberNavController
+import androidx.navigation.navArgument
+import com.gymtrack.app.data.AppViewModel
+import com.gymtrack.app.ui.components.dayFull
+import com.gymtrack.app.ui.screens.*
+import com.gymtrack.app.ui.theme.GymTrackTheme
+import java.time.LocalDate
+
+private data class Tab(val route: String, val label: String, val icon: ImageVector, val selectedIcon: ImageVector)
+
+private val tabs = listOf(
+    Tab("home", "Início", Icons.Outlined.Home, Icons.Filled.Home),
+    Tab("sheets", "Fichas", Icons.Outlined.FitnessCenter, Icons.Filled.FitnessCenter),
+    Tab("agenda", "Agenda", Icons.Outlined.CalendarMonth, Icons.Filled.CalendarMonth),
+    Tab("profile", "Perfil", Icons.Outlined.Person, Icons.Filled.Person),
+)
+
+class MainActivity : ComponentActivity() {
+    private val vm: AppViewModel by viewModels()
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContent { GymTrackTheme { App(vm) } }
+    }
+}
+
+@Composable
+private fun App(vm: AppViewModel) {
+    val nav = rememberNavController()
+    val data by vm.data.collectAsStateWithLifecycle()
+    val entry by nav.currentBackStackEntryAsState()
+    val route = entry?.destination?.route
+    var sheetDay by rememberSaveable { mutableIntStateOf(LocalDate.now().dayOfWeek.value) }
+
+    fun goTab(r: String) = nav.navigate(r) {
+        popUpTo(nav.graph.findStartDestination().id) { saveState = true }
+        launchSingleTop = true
+        restoreState = true
+    }
+    fun openSheet(day: Int) { sheetDay = day; goTab("sheets") }
+    fun howTo(code: String) = nav.navigate("exercise/$code")
+
+    Scaffold(
+        bottomBar = {
+            if (tabs.any { it.route == route }) {
+                NavigationBar {
+                    tabs.forEach { t ->
+                        val sel = route == t.route
+                        NavigationBarItem(
+                            selected = sel, onClick = { goTab(t.route) },
+                            icon = { Icon(if (sel) t.selectedIcon else t.icon, t.label) },
+                            label = { Text(t.label) },
+                        )
+                    }
+                }
+            }
+        },
+    ) { pad ->
+        NavHost(nav, startDestination = "home", modifier = Modifier.padding(bottom = pad.calculateBottomPadding())
+            .consumeWindowInsets(PaddingValues(bottom = pad.calculateBottomPadding()))) {
+            composable("home") {
+                HomeScreen(vm, data, ::howTo, ::openSheet, onOpenProfile = { goTab("profile") }, onOpenCatalog = { nav.navigate("catalog") })
+            }
+            composable("sheets") {
+                SheetsScreen(vm, data, sheetDay, onSelectDay = { sheetDay = it }, onAddExercise = { nav.navigate("picker/$it") }, onHowTo = ::howTo)
+            }
+            composable("agenda") { AgendaScreen(vm, data, ::howTo, ::openSheet) }
+            composable("profile") { ProfileScreen(vm, data) }
+            composable("catalog") {
+                ExercisePickerScreen("Catálogo de exercícios", vm.exercises, onBack = { nav.popBackStack() }, onInfo = { howTo(it.code) }, onPick = null)
+            }
+            composable("picker/{day}", arguments = listOf(navArgument("day") { type = NavType.IntType })) { e ->
+                val day = e.arguments?.getInt("day") ?: 1
+                var pending by remember { mutableStateOf<com.gymtrack.app.data.WorkoutItem?>(null) }
+                ExercisePickerScreen(
+                    "Adicionar em ${dayFull(day)}", vm.exercises, onBack = { nav.popBackStack() },
+                    onInfo = { nav.navigate("exercise/${it.code}?day=$day") },
+                    onPick = { pending = vm.newItem(it) },
+                )
+                pending?.let { item ->
+                    ItemEditorDialog(vm.exercise(item.exerciseCode), item, onDismiss = { pending = null }) {
+                        vm.upsertItem(day, it); pending = null; nav.popBackStack()
+                    }
+                }
+            }
+            composable(
+                "exercise/{code}?day={day}",
+                arguments = listOf(navArgument("code") { type = NavType.StringType }, navArgument("day") { type = NavType.IntType; defaultValue = 0 }),
+            ) { e ->
+                val ex = vm.exercise(e.arguments?.getString("code").orEmpty())
+                val day = e.arguments?.getInt("day") ?: 0
+                var pending by remember { mutableStateOf<com.gymtrack.app.data.WorkoutItem?>(null) }
+                if (ex == null) { LaunchedEffect(Unit) { nav.popBackStack() }; return@composable }
+                ExerciseDetailScreen(ex, onBack = { nav.popBackStack() }, onAdd = if (day > 0) ({ pending = vm.newItem(ex) }) else null)
+                pending?.let { item ->
+                    ItemEditorDialog(ex, item, onDismiss = { pending = null }) {
+                        vm.upsertItem(day, it); pending = null
+                        nav.popBackStack("sheets", inclusive = false)
+                    }
+                }
+            }
+        }
+    }
+}

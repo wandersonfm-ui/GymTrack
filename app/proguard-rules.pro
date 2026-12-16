@@ -1,0 +1,4 @@
+-keepattributes *Annotation*, InnerClasses
+-keep,includedescriptorclasses class com.gymtrack.app.**$$serializer { *; }
+-keepclassmembers class com.gymtrack.app.** { *** Companion; }
+-keepclasseswithmembers class com.gymtrack.app.** { kotlinx.serialization.KSerializer serializer(...); }
