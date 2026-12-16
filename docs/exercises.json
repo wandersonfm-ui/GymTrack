@@ -1,0 +1,2114 @@
+[
+ {
+  "code": "PEI-01",
+  "sourceId": "Barbell_Bench_Press_-_Medium_Grip",
+  "name": "Supino reto com barra",
+  "equipment": "Banco reto + barra",
+  "group": "Peito",
+  "primaryMuscles": [
+   "Peitoral"
+  ],
+  "secondaryMuscles": [
+   "Ombros (deltoides)",
+   "Tríceps"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Deite no banco com os olhos sob a barra e os pés firmes no chão.",
+   "Segure a barra com pegada um pouco mais larga que os ombros e retire-a do suporte.",
+   "Desça a barra de forma controlada até tocar levemente o meio do peito.",
+   "Empurre a barra para cima até estender os braços, sem travar os cotovelos."
+  ],
+  "tip": "Mantenha as escápulas retraídas e a lombar com curvatura natural.",
+  "images": [
+   "Barbell_Bench_Press_-_Medium_Grip/0.jpg",
+   "Barbell_Bench_Press_-_Medium_Grip/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PEI-02",
+  "sourceId": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+  "name": "Supino inclinado com barra",
+  "equipment": "Banco inclinado + barra",
+  "group": "Peito",
+  "primaryMuscles": [
+   "Peitoral"
+  ],
+  "secondaryMuscles": [
+   "Ombros (deltoides)",
+   "Tríceps"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Ajuste o banco entre 30° e 45° e deite-se com os pés apoiados.",
+   "Segure a barra com pegada média e retire-a do suporte.",
+   "Desça a barra até a parte superior do peito, cotovelos a cerca de 45° do tronco.",
+   "Empurre de volta à posição inicial expirando."
+  ],
+  "tip": "Foca a porção superior (clavicular) do peitoral.",
+  "images": [
+   "Barbell_Incline_Bench_Press_-_Medium_Grip/0.jpg",
+   "Barbell_Incline_Bench_Press_-_Medium_Grip/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PEI-03",
+  "sourceId": "Dumbbell_Bench_Press",
+  "name": "Supino reto com halteres",
+  "equipment": "Banco reto + halteres",
+  "group": "Peito",
+  "primaryMuscles": [
+   "Peitoral"
+  ],
+  "secondaryMuscles": [
+   "Ombros (deltoides)",
+   "Tríceps"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Sente-se no banco com os halteres nas coxas e deite levando-os à altura do peito.",
+   "Posicione os halteres ao lado do peito com as palmas para frente.",
+   "Empurre os halteres para cima, aproximando-os no topo.",
+   "Desça de forma controlada até sentir o alongamento do peitoral."
+  ],
+  "tip": "Os halteres permitem maior amplitude que a barra.",
+  "images": [
+   "Dumbbell_Bench_Press/0.jpg",
+   "Dumbbell_Bench_Press/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PEI-04",
+  "sourceId": "Incline_Dumbbell_Flyes",
+  "name": "Crucifixo inclinado com halteres",
+  "equipment": "Banco inclinado + halteres",
+  "group": "Peito",
+  "primaryMuscles": [
+   "Peitoral"
+  ],
+  "secondaryMuscles": [
+   "Ombros (deltoides)"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Deite no banco inclinado com os halteres acima do peito, palmas frente a frente.",
+   "Com os cotovelos levemente flexionados, abra os braços em arco.",
+   "Desça até sentir o alongamento do peitoral.",
+   "Retorne no mesmo arco, contraindo o peito no topo."
+  ],
+  "tip": "Não estenda totalmente os cotovelos para proteger as articulações.",
+  "images": [
+   "Incline_Dumbbell_Flyes/0.jpg",
+   "Incline_Dumbbell_Flyes/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PEI-05",
+  "sourceId": "Butterfly",
+  "name": "Peck deck (voador)",
+  "equipment": "Máquina peck deck",
+  "group": "Peito",
+  "primaryMuscles": [
+   "Peitoral"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Ajuste o banco para que os pegadores fiquem na altura do peito.",
+   "Sente-se com as costas apoiadas e segure os pegadores.",
+   "Aproxime os braços à frente do corpo contraindo o peitoral.",
+   "Retorne lentamente até sentir o alongamento."
+  ],
+  "tip": "Mantenha o peito aberto e os ombros para baixo.",
+  "images": [
+   "Butterfly/0.jpg",
+   "Butterfly/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PEI-06",
+  "sourceId": "Cable_Crossover",
+  "name": "Crossover no cabo",
+  "equipment": "Estação de polia (crossover)",
+  "group": "Peito",
+  "primaryMuscles": [
+   "Peitoral"
+  ],
+  "secondaryMuscles": [
+   "Ombros (deltoides)"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Posicione as polias no alto e segure um pegador em cada mão.",
+   "Dê um passo à frente, incline levemente o tronco e flexione um pouco os cotovelos.",
+   "Traga as mãos para baixo e à frente, cruzando-as na altura do quadril.",
+   "Volte lentamente controlando o peso."
+  ],
+  "tip": "Variar a altura da polia muda a região do peito trabalhada.",
+  "images": [
+   "Cable_Crossover/0.jpg",
+   "Cable_Crossover/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PEI-07",
+  "sourceId": "Leverage_Chest_Press",
+  "name": "Supino máquina (chest press)",
+  "equipment": "Máquina chest press",
+  "group": "Peito",
+  "primaryMuscles": [
+   "Peitoral"
+  ],
+  "secondaryMuscles": [
+   "Ombros (deltoides)",
+   "Tríceps"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Ajuste o banco para que os pegadores fiquem na linha do meio do peito.",
+   "Segure os pegadores com as costas apoiadas.",
+   "Empurre à frente até estender os braços sem travar os cotovelos.",
+   "Retorne lentamente até sentir o alongamento."
+  ],
+  "tip": "Ótima opção para iniciantes pela trajetória guiada.",
+  "images": [
+   "Leverage_Chest_Press/0.jpg",
+   "Leverage_Chest_Press/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PEI-08",
+  "sourceId": "Decline_Barbell_Bench_Press",
+  "name": "Supino declinado com barra",
+  "equipment": "Banco declinado + barra",
+  "group": "Peito",
+  "primaryMuscles": [
+   "Peitoral"
+  ],
+  "secondaryMuscles": [
+   "Ombros (deltoides)",
+   "Tríceps"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Prenda as pernas no apoio do banco declinado e deite-se.",
+   "Retire a barra com pegada média.",
+   "Desça a barra até a parte inferior do peito.",
+   "Empurre de volta estendendo os braços."
+  ],
+  "tip": "Enfatiza a porção inferior do peitoral.",
+  "images": [
+   "Decline_Barbell_Bench_Press/0.jpg",
+   "Decline_Barbell_Bench_Press/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PEI-09",
+  "sourceId": "Pushups",
+  "name": "Flexão de braço",
+  "equipment": "Peso corporal",
+  "group": "Peito",
+  "primaryMuscles": [
+   "Peitoral"
+  ],
+  "secondaryMuscles": [
+   "Ombros (deltoides)",
+   "Tríceps"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Apoie as mãos no chão um pouco além da largura dos ombros.",
+   "Mantenha o corpo alinhado da cabeça aos pés.",
+   "Desça o peito até próximo ao chão flexionando os cotovelos.",
+   "Empurre o chão voltando à posição inicial."
+  ],
+  "tip": "Para facilitar, apoie os joelhos no chão.",
+  "images": [
+   "Pushups/0.jpg",
+   "Pushups/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PEI-10",
+  "sourceId": "Smith_Machine_Incline_Bench_Press",
+  "name": "Supino inclinado no Smith",
+  "equipment": "Máquina Smith + banco inclinado",
+  "group": "Peito",
+  "primaryMuscles": [
+   "Peitoral"
+  ],
+  "secondaryMuscles": [
+   "Ombros (deltoides)",
+   "Tríceps"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Posicione o banco inclinado sob a barra do Smith.",
+   "Destrave a barra com pegada média.",
+   "Desça até a parte superior do peito.",
+   "Empurre de volta e trave a barra ao final."
+  ],
+  "tip": "A trajetória guiada permite treinar com mais segurança.",
+  "images": [
+   "Smith_Machine_Incline_Bench_Press/0.jpg",
+   "Smith_Machine_Incline_Bench_Press/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "COS-01",
+  "sourceId": "Wide-Grip_Lat_Pulldown",
+  "name": "Puxada frontal aberta",
+  "equipment": "Máquina pulley alto",
+  "group": "Costas",
+  "primaryMuscles": [
+   "Dorsais (latíssimo)"
+  ],
+  "secondaryMuscles": [
+   "Bíceps",
+   "Meio das costas",
+   "Ombros (deltoides)"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Sente-se e prenda as coxas sob o apoio.",
+   "Segure a barra com pegada aberta, palmas para frente.",
+   "Puxe a barra até a parte superior do peito, levando os cotovelos para baixo e para trás.",
+   "Retorne lentamente estendendo os braços."
+  ],
+  "tip": "Evite balançar o tronco; incline-o levemente para trás.",
+  "images": [
+   "Wide-Grip_Lat_Pulldown/0.jpg",
+   "Wide-Grip_Lat_Pulldown/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "COS-02",
+  "sourceId": "Close-Grip_Front_Lat_Pulldown",
+  "name": "Puxada frontal fechada (triângulo)",
+  "equipment": "Máquina pulley alto + triângulo",
+  "group": "Costas",
+  "primaryMuscles": [
+   "Dorsais (latíssimo)"
+  ],
+  "secondaryMuscles": [
+   "Bíceps",
+   "Meio das costas",
+   "Ombros (deltoides)"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Encaixe o triângulo na polia alta e sente-se com as coxas presas.",
+   "Segure com as palmas frente a frente.",
+   "Puxe até o peito contraindo as costas.",
+   "Volte controlando até o alongamento completo."
+  ],
+  "tip": "Mantenha o peito para cima durante toda a execução.",
+  "images": [
+   "Close-Grip_Front_Lat_Pulldown/0.jpg",
+   "Close-Grip_Front_Lat_Pulldown/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "COS-03",
+  "sourceId": "Seated_Cable_Rows",
+  "name": "Remada baixa sentada",
+  "equipment": "Máquina remada baixa (polia)",
+  "group": "Costas",
+  "primaryMuscles": [
+   "Meio das costas"
+  ],
+  "secondaryMuscles": [
+   "Bíceps",
+   "Dorsais (latíssimo)",
+   "Ombros (deltoides)"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Sente-se com os pés apoiados e joelhos levemente flexionados.",
+   "Segure o pegador com os braços estendidos e coluna ereta.",
+   "Puxe o pegador até o abdômen, unindo as escápulas.",
+   "Retorne lentamente sem curvar a coluna."
+  ],
+  "tip": "Não use o embalo do tronco para puxar.",
+  "images": [
+   "Seated_Cable_Rows/0.jpg",
+   "Seated_Cable_Rows/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "COS-04",
+  "sourceId": "Bent_Over_Barbell_Row",
+  "name": "Remada curvada com barra",
+  "equipment": "Barra livre",
+  "group": "Costas",
+  "primaryMuscles": [
+   "Meio das costas"
+  ],
+  "secondaryMuscles": [
+   "Bíceps",
+   "Dorsais (latíssimo)",
+   "Ombros (deltoides)"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Segure a barra com pegada pronada e flexione levemente os joelhos.",
+   "Incline o tronco à frente (cerca de 45°) mantendo a coluna neutra.",
+   "Puxe a barra em direção ao abdômen.",
+   "Desça controladamente até estender os braços."
+  ],
+  "tip": "Mantenha o abdômen contraído para proteger a lombar.",
+  "images": [
+   "Bent_Over_Barbell_Row/0.jpg",
+   "Bent_Over_Barbell_Row/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "COS-05",
+  "sourceId": "One-Arm_Dumbbell_Row",
+  "name": "Remada unilateral com halter (serrote)",
+  "equipment": "Banco reto + halter",
+  "group": "Costas",
+  "primaryMuscles": [
+   "Meio das costas"
+  ],
+  "secondaryMuscles": [
+   "Bíceps",
+   "Dorsais (latíssimo)",
+   "Ombros (deltoides)"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Apoie um joelho e a mão do mesmo lado no banco.",
+   "Segure o halter com a outra mão, braço estendido.",
+   "Puxe o halter em direção ao quadril.",
+   "Desça lentamente até alongar o dorsal."
+  ],
+  "tip": "Mantenha as costas paralelas ao chão.",
+  "images": [
+   "One-Arm_Dumbbell_Row/0.jpg",
+   "One-Arm_Dumbbell_Row/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "COS-06",
+  "sourceId": "Pullups",
+  "name": "Barra fixa",
+  "equipment": "Barra fixa",
+  "group": "Costas",
+  "primaryMuscles": [
+   "Dorsais (latíssimo)"
+  ],
+  "secondaryMuscles": [
+   "Bíceps",
+   "Meio das costas"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Segure a barra com pegada pronada, um pouco mais aberta que os ombros.",
+   "Pendure-se com os braços estendidos.",
+   "Puxe o corpo até o queixo passar a barra.",
+   "Desça de forma controlada."
+  ],
+  "tip": "Use a máquina graviton ou elástico se ainda não conseguir.",
+  "images": [
+   "Pullups/0.jpg",
+   "Pullups/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "COS-07",
+  "sourceId": "T-Bar_Row_with_Handle",
+  "name": "Remada cavalinho (T-bar)",
+  "equipment": "Barra T / máquina cavalinho",
+  "group": "Costas",
+  "primaryMuscles": [
+   "Meio das costas"
+  ],
+  "secondaryMuscles": [
+   "Bíceps",
+   "Dorsais (latíssimo)"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Posicione-se sobre a barra com os pés afastados e joelhos semiflexionados.",
+   "Segure o pegador com o tronco inclinado à frente.",
+   "Puxe o peso em direção ao peito.",
+   "Desça lentamente."
+  ],
+  "tip": "Ótimo para espessura das costas.",
+  "images": [
+   "T-Bar_Row_with_Handle/0.jpg",
+   "T-Bar_Row_with_Handle/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "COS-08",
+  "sourceId": "Rope_Straight-Arm_Pulldown",
+  "name": "Pulldown com braços estendidos",
+  "equipment": "Polia alta + corda",
+  "group": "Costas",
+  "primaryMuscles": [
+   "Dorsais (latíssimo)"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Fique de pé de frente para a polia alta segurando a corda.",
+   "Com os braços quase estendidos, incline levemente o tronco.",
+   "Puxe a corda até as coxas em arco, contraindo os dorsais.",
+   "Retorne lentamente acima da cabeça."
+  ],
+  "tip": "Isola o latíssimo do dorso.",
+  "images": [
+   "Rope_Straight-Arm_Pulldown/0.jpg",
+   "Rope_Straight-Arm_Pulldown/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "COS-09",
+  "sourceId": "Leverage_High_Row",
+  "name": "Remada alta articulada",
+  "equipment": "Máquina remada articulada",
+  "group": "Costas",
+  "primaryMuscles": [
+   "Meio das costas"
+  ],
+  "secondaryMuscles": [
+   "Dorsais (latíssimo)"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Ajuste o banco e apoie o peito no suporte.",
+   "Segure os pegadores com os braços estendidos.",
+   "Puxe os pegadores para trás unindo as escápulas.",
+   "Retorne lentamente."
+  ],
+  "tip": "Mantenha o peito apoiado o tempo todo.",
+  "images": [
+   "Leverage_High_Row/0.jpg",
+   "Leverage_High_Row/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "COS-10",
+  "sourceId": "Hyperextensions_Back_Extensions",
+  "name": "Hiperextensão lombar",
+  "equipment": "Banco romano (hiperextensão)",
+  "group": "Costas",
+  "primaryMuscles": [
+   "Lombar"
+  ],
+  "secondaryMuscles": [
+   "Glúteos",
+   "Posteriores da coxa"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Posicione-se no banco com o quadril apoiado e os pés presos.",
+   "Cruze os braços sobre o peito.",
+   "Desça o tronco flexionando o quadril.",
+   "Suba até alinhar o tronco com as pernas, sem hiperestender."
+  ],
+  "tip": "Movimento lento e controlado.",
+  "images": [
+   "Hyperextensions_Back_Extensions/0.jpg",
+   "Hyperextensions_Back_Extensions/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "OMB-01",
+  "sourceId": "Dumbbell_Shoulder_Press",
+  "name": "Desenvolvimento com halteres",
+  "equipment": "Banco com encosto + halteres",
+  "group": "Ombros",
+  "primaryMuscles": [
+   "Ombros (deltoides)"
+  ],
+  "secondaryMuscles": [
+   "Tríceps"
+  ],
+  "level": "Intermediário",
+  "mechanic": "Composto",
+  "steps": [
+   "Sente-se com as costas apoiadas e os halteres na altura dos ombros.",
+   "Palmas voltadas para frente.",
+   "Empurre os halteres para cima até estender os braços.",
+   "Desça lentamente até a altura das orelhas."
+  ],
+  "tip": "Não arqueie a lombar ao empurrar.",
+  "images": [
+   "Dumbbell_Shoulder_Press/0.jpg",
+   "Dumbbell_Shoulder_Press/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "OMB-02",
+  "sourceId": "Machine_Shoulder_Military_Press",
+  "name": "Desenvolvimento máquina",
+  "equipment": "Máquina de desenvolvimento",
+  "group": "Ombros",
+  "primaryMuscles": [
+   "Ombros (deltoides)"
+  ],
+  "secondaryMuscles": [
+   "Tríceps"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Ajuste o banco para que os pegadores fiquem na altura dos ombros.",
+   "Segure os pegadores com as costas apoiadas.",
+   "Empurre para cima até estender os braços.",
+   "Retorne lentamente."
+  ],
+  "tip": "Trajetória guiada, ideal para progressão de carga.",
+  "images": [
+   "Machine_Shoulder_Military_Press/0.jpg",
+   "Machine_Shoulder_Military_Press/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "OMB-03",
+  "sourceId": "Side_Lateral_Raise",
+  "name": "Elevação lateral",
+  "equipment": "Halteres",
+  "group": "Ombros",
+  "primaryMuscles": [
+   "Ombros (deltoides)"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Fique em pé com um halter em cada mão ao lado do corpo.",
+   "Com os cotovelos levemente flexionados, eleve os braços lateralmente.",
+   "Suba até a altura dos ombros.",
+   "Desça lentamente."
+  ],
+  "tip": "Imagine derramar água de um copo no topo do movimento.",
+  "images": [
+   "Side_Lateral_Raise/0.jpg",
+   "Side_Lateral_Raise/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "OMB-04",
+  "sourceId": "Front_Dumbbell_Raise",
+  "name": "Elevação frontal",
+  "equipment": "Halteres",
+  "group": "Ombros",
+  "primaryMuscles": [
+   "Ombros (deltoides)"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Em pé, segure os halteres à frente das coxas.",
+   "Eleve um ou os dois braços à frente até a altura dos ombros.",
+   "Pause brevemente no topo.",
+   "Desça controladamente."
+  ],
+  "tip": "Evite balançar o tronco.",
+  "images": [
+   "Front_Dumbbell_Raise/0.jpg",
+   "Front_Dumbbell_Raise/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "OMB-05",
+  "sourceId": "Reverse_Machine_Flyes",
+  "name": "Crucifixo inverso máquina",
+  "equipment": "Máquina peck deck (inverso)",
+  "group": "Ombros",
+  "primaryMuscles": [
+   "Ombros (deltoides)"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Sente-se de frente para o encosto do peck deck.",
+   "Segure os pegadores com os braços estendidos à frente.",
+   "Abra os braços para trás unindo as escápulas.",
+   "Retorne lentamente."
+  ],
+  "tip": "Trabalha o deltoide posterior.",
+  "images": [
+   "Reverse_Machine_Flyes/0.jpg",
+   "Reverse_Machine_Flyes/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "OMB-06",
+  "sourceId": "Arnold_Dumbbell_Press",
+  "name": "Desenvolvimento Arnold",
+  "equipment": "Banco com encosto + halteres",
+  "group": "Ombros",
+  "primaryMuscles": [
+   "Ombros (deltoides)"
+  ],
+  "secondaryMuscles": [
+   "Tríceps"
+  ],
+  "level": "Intermediário",
+  "mechanic": "Composto",
+  "steps": [
+   "Sente-se com os halteres à frente do rosto, palmas para você.",
+   "Ao empurrar, gire as palmas para frente.",
+   "Estenda os braços acima da cabeça.",
+   "Retorne invertendo a rotação."
+  ],
+  "tip": "Ativa as três porções do deltoide.",
+  "images": [
+   "Arnold_Dumbbell_Press/0.jpg",
+   "Arnold_Dumbbell_Press/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "OMB-07",
+  "sourceId": "Face_Pull",
+  "name": "Face pull",
+  "equipment": "Polia alta + corda",
+  "group": "Ombros",
+  "primaryMuscles": [
+   "Ombros (deltoides)"
+  ],
+  "secondaryMuscles": [
+   "Meio das costas"
+  ],
+  "level": "Intermediário",
+  "mechanic": "Composto",
+  "steps": [
+   "Ajuste a polia na altura do rosto e segure a corda.",
+   "Dê um passo atrás com os braços estendidos.",
+   "Puxe a corda em direção ao rosto abrindo os cotovelos.",
+   "Retorne lentamente."
+  ],
+  "tip": "Excelente para postura e saúde dos ombros.",
+  "images": [
+   "Face_Pull/0.jpg",
+   "Face_Pull/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "OMB-08",
+  "sourceId": "Upright_Barbell_Row",
+  "name": "Remada alta com barra",
+  "equipment": "Barra livre",
+  "group": "Ombros",
+  "primaryMuscles": [
+   "Ombros (deltoides)"
+  ],
+  "secondaryMuscles": [
+   "Trapézio"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Segure a barra com pegada fechada, à frente das coxas.",
+   "Puxe a barra para cima rente ao corpo.",
+   "Eleve os cotovelos até a altura dos ombros.",
+   "Desça lentamente."
+  ],
+  "tip": "Evite subir acima dos ombros se sentir desconforto.",
+  "images": [
+   "Upright_Barbell_Row/0.jpg",
+   "Upright_Barbell_Row/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "OMB-09",
+  "sourceId": "Barbell_Shrug",
+  "name": "Encolhimento com barra",
+  "equipment": "Barra livre",
+  "group": "Ombros",
+  "primaryMuscles": [
+   "Trapézio"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Segure a barra à frente das coxas com braços estendidos.",
+   "Eleve os ombros em direção às orelhas.",
+   "Segure 1 segundo no topo.",
+   "Desça lentamente."
+  ],
+  "tip": "Não gire os ombros, apenas suba e desça.",
+  "images": [
+   "Barbell_Shrug/0.jpg",
+   "Barbell_Shrug/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "BIC-01",
+  "sourceId": "Barbell_Curl",
+  "name": "Rosca direta com barra",
+  "equipment": "Barra reta ou W",
+  "group": "Bíceps",
+  "primaryMuscles": [
+   "Bíceps"
+  ],
+  "secondaryMuscles": [
+   "Antebraços"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Em pé, segure a barra com as palmas para frente na largura dos ombros.",
+   "Mantenha os cotovelos junto ao corpo.",
+   "Flexione os cotovelos levando a barra até os ombros.",
+   "Desça lentamente."
+  ],
+  "tip": "Não balance o tronco para ajudar.",
+  "images": [
+   "Barbell_Curl/0.jpg",
+   "Barbell_Curl/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "BIC-02",
+  "sourceId": "Dumbbell_Alternate_Bicep_Curl",
+  "name": "Rosca alternada com halteres",
+  "equipment": "Halteres",
+  "group": "Bíceps",
+  "primaryMuscles": [
+   "Bíceps"
+  ],
+  "secondaryMuscles": [
+   "Antebraços"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Em pé, halteres ao lado do corpo com palmas voltadas para dentro.",
+   "Flexione um braço girando a palma para cima.",
+   "Contraia o bíceps no topo.",
+   "Desça e repita com o outro braço."
+  ],
+  "tip": "Supinar o punho aumenta a ativação do bíceps.",
+  "images": [
+   "Dumbbell_Alternate_Bicep_Curl/0.jpg",
+   "Dumbbell_Alternate_Bicep_Curl/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "BIC-03",
+  "sourceId": "Hammer_Curls",
+  "name": "Rosca martelo",
+  "equipment": "Halteres",
+  "group": "Bíceps",
+  "primaryMuscles": [
+   "Bíceps"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Em pé, segure os halteres com as palmas voltadas para o corpo.",
+   "Flexione os cotovelos mantendo a pegada neutra.",
+   "Suba até a altura dos ombros.",
+   "Desça lentamente."
+  ],
+  "tip": "Trabalha também braquial e antebraço.",
+  "images": [
+   "Hammer_Curls/0.jpg",
+   "Hammer_Curls/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "BIC-04",
+  "sourceId": "Preacher_Curl",
+  "name": "Rosca Scott",
+  "equipment": "Banco Scott + barra W",
+  "group": "Bíceps",
+  "primaryMuscles": [
+   "Bíceps"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Sente-se no banco Scott com os braços apoiados.",
+   "Segure a barra com palmas para cima.",
+   "Flexione os cotovelos levando a barra aos ombros.",
+   "Desça até quase estender os braços."
+  ],
+  "tip": "Evita o roubo pelo tronco.",
+  "images": [
+   "Preacher_Curl/0.jpg",
+   "Preacher_Curl/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "BIC-05",
+  "sourceId": "Concentration_Curls",
+  "name": "Rosca concentrada",
+  "equipment": "Banco + halter",
+  "group": "Bíceps",
+  "primaryMuscles": [
+   "Bíceps"
+  ],
+  "secondaryMuscles": [
+   "Antebraços"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Sente-se com as pernas afastadas e apoie o cotovelo na parte interna da coxa.",
+   "Segure o halter com o braço estendido.",
+   "Flexione o cotovelo levando o halter ao ombro.",
+   "Desça lentamente."
+  ],
+  "tip": "Foco total na contração.",
+  "images": [
+   "Concentration_Curls/0.jpg",
+   "Concentration_Curls/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "BIC-06",
+  "sourceId": "Standing_Biceps_Cable_Curl",
+  "name": "Rosca no cabo",
+  "equipment": "Polia baixa + barra",
+  "group": "Bíceps",
+  "primaryMuscles": [
+   "Bíceps"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Fique de frente para a polia baixa segurando a barra.",
+   "Cotovelos junto ao corpo.",
+   "Flexione os cotovelos até a barra chegar aos ombros.",
+   "Retorne lentamente."
+  ],
+  "tip": "O cabo mantém tensão constante.",
+  "images": [
+   "Standing_Biceps_Cable_Curl/0.jpg",
+   "Standing_Biceps_Cable_Curl/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "BIC-07",
+  "sourceId": "Machine_Bicep_Curl",
+  "name": "Rosca máquina",
+  "equipment": "Máquina de bíceps",
+  "group": "Bíceps",
+  "primaryMuscles": [
+   "Bíceps"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Ajuste o banco para que os cotovelos fiquem alinhados ao eixo da máquina.",
+   "Segure os pegadores.",
+   "Flexione os cotovelos.",
+   "Retorne lentamente."
+  ],
+  "tip": "Ideal para isolar o bíceps.",
+  "images": [
+   "Machine_Bicep_Curl/0.jpg",
+   "Machine_Bicep_Curl/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "TRI-01",
+  "sourceId": "Triceps_Pushdown",
+  "name": "Tríceps pulley (barra)",
+  "equipment": "Polia alta + barra",
+  "group": "Tríceps",
+  "primaryMuscles": [
+   "Tríceps"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "De frente para a polia alta, segure a barra com palmas para baixo.",
+   "Cotovelos junto ao corpo.",
+   "Estenda os cotovelos empurrando a barra para baixo.",
+   "Retorne até 90° sem mover os cotovelos."
+  ],
+  "tip": "Somente o antebraço se move.",
+  "images": [
+   "Triceps_Pushdown/0.jpg",
+   "Triceps_Pushdown/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "TRI-02",
+  "sourceId": "Triceps_Pushdown_-_Rope_Attachment",
+  "name": "Tríceps corda",
+  "equipment": "Polia alta + corda",
+  "group": "Tríceps",
+  "primaryMuscles": [
+   "Tríceps"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Segure a corda na polia alta com pegada neutra.",
+   "Cotovelos fixos ao lado do corpo.",
+   "Estenda os braços abrindo a corda no final.",
+   "Retorne lentamente."
+  ],
+  "tip": "Abrir a corda aumenta a contração.",
+  "images": [
+   "Triceps_Pushdown_-_Rope_Attachment/0.jpg",
+   "Triceps_Pushdown_-_Rope_Attachment/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "TRI-03",
+  "sourceId": "EZ-Bar_Skullcrusher",
+  "name": "Tríceps testa",
+  "equipment": "Banco reto + barra W",
+  "group": "Tríceps",
+  "primaryMuscles": [
+   "Tríceps"
+  ],
+  "secondaryMuscles": [
+   "Antebraços"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Deite no banco com a barra acima do peito.",
+   "Flexione apenas os cotovelos descendo a barra em direção à testa.",
+   "Mantenha os braços perpendiculares ao chão.",
+   "Estenda os cotovelos voltando ao início."
+  ],
+  "tip": "Use carga moderada para proteger os cotovelos.",
+  "images": [
+   "EZ-Bar_Skullcrusher/0.jpg",
+   "EZ-Bar_Skullcrusher/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "TRI-04",
+  "sourceId": "Standing_Dumbbell_Triceps_Extension",
+  "name": "Tríceps francês",
+  "equipment": "Halter",
+  "group": "Tríceps",
+  "primaryMuscles": [
+   "Tríceps"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Segure um halter com as duas mãos acima da cabeça.",
+   "Flexione os cotovelos descendo o halter atrás da cabeça.",
+   "Mantenha os cotovelos apontados para cima.",
+   "Estenda os braços novamente."
+  ],
+  "tip": "Alonga bem a porção longa do tríceps.",
+  "images": [
+   "Standing_Dumbbell_Triceps_Extension/0.jpg",
+   "Standing_Dumbbell_Triceps_Extension/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "TRI-05",
+  "sourceId": "Bench_Dips",
+  "name": "Mergulho no banco",
+  "equipment": "Banco",
+  "group": "Tríceps",
+  "primaryMuscles": [
+   "Tríceps"
+  ],
+  "secondaryMuscles": [
+   "Peitoral",
+   "Ombros (deltoides)"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Apoie as mãos na borda do banco atrás de você.",
+   "Estenda as pernas à frente.",
+   "Flexione os cotovelos descendo o corpo.",
+   "Empurre de volta até estender os braços."
+  ],
+  "tip": "Mantenha o corpo próximo ao banco.",
+  "images": [
+   "Bench_Dips/0.jpg",
+   "Bench_Dips/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "TRI-06",
+  "sourceId": "Dips_-_Triceps_Version",
+  "name": "Paralelas",
+  "equipment": "Barras paralelas",
+  "group": "Tríceps",
+  "primaryMuscles": [
+   "Tríceps"
+  ],
+  "secondaryMuscles": [
+   "Peitoral",
+   "Ombros (deltoides)"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Suba nas paralelas com os braços estendidos.",
+   "Mantenha o tronco ereto.",
+   "Flexione os cotovelos descendo o corpo.",
+   "Empurre de volta à posição inicial."
+  ],
+  "tip": "Tronco inclinado à frente foca mais o peito.",
+  "images": [
+   "Dips_-_Triceps_Version/0.jpg",
+   "Dips_-_Triceps_Version/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "TRI-07",
+  "sourceId": "Machine_Triceps_Extension",
+  "name": "Tríceps máquina",
+  "equipment": "Máquina de tríceps",
+  "group": "Tríceps",
+  "primaryMuscles": [
+   "Tríceps"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Ajuste o banco e apoie os braços.",
+   "Segure os pegadores.",
+   "Estenda os cotovelos.",
+   "Retorne lentamente."
+  ],
+  "tip": "Bom para finalizar o treino de tríceps.",
+  "images": [
+   "Machine_Triceps_Extension/0.jpg",
+   "Machine_Triceps_Extension/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PER-01",
+  "sourceId": "Barbell_Squat",
+  "name": "Agachamento livre",
+  "equipment": "Barra + rack",
+  "group": "Pernas",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas",
+   "Glúteos",
+   "Posteriores da coxa",
+   "Lombar"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Posicione a barra sobre o trapézio e retire-a do rack.",
+   "Pés na largura dos ombros, pontas levemente para fora.",
+   "Desça flexionando joelhos e quadril até as coxas ficarem paralelas ao chão.",
+   "Suba empurrando o chão com os calcanhares."
+  ],
+  "tip": "Joelhos acompanham a direção dos pés.",
+  "images": [
+   "Barbell_Squat/0.jpg",
+   "Barbell_Squat/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PER-02",
+  "sourceId": "Leg_Press",
+  "name": "Leg press 45°",
+  "equipment": "Máquina leg press",
+  "group": "Pernas",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas",
+   "Glúteos",
+   "Posteriores da coxa"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Sente-se com as costas apoiadas e pés na plataforma na largura dos ombros.",
+   "Destrave a plataforma.",
+   "Desça flexionando os joelhos até cerca de 90°.",
+   "Empurre de volta sem travar os joelhos."
+  ],
+  "tip": "Não deixe o quadril sair do encosto.",
+  "images": [
+   "Leg_Press/0.jpg",
+   "Leg_Press/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PER-03",
+  "sourceId": "Leg_Extensions",
+  "name": "Cadeira extensora",
+  "equipment": "Máquina cadeira extensora",
+  "group": "Pernas",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Ajuste o encosto e o rolo logo acima dos tornozelos.",
+   "Segure os pegadores laterais.",
+   "Estenda os joelhos até as pernas ficarem retas.",
+   "Desça lentamente."
+  ],
+  "tip": "Contraia o quadríceps no topo por 1 segundo.",
+  "images": [
+   "Leg_Extensions/0.jpg",
+   "Leg_Extensions/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PER-04",
+  "sourceId": "Hack_Squat",
+  "name": "Agachamento hack",
+  "equipment": "Máquina hack",
+  "group": "Pernas",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas",
+   "Glúteos",
+   "Posteriores da coxa"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Posicione-se na máquina com as costas apoiadas e ombros sob os apoios.",
+   "Pés na plataforma na largura dos ombros.",
+   "Destrave e desça flexionando os joelhos.",
+   "Empurre de volta à posição inicial."
+  ],
+  "tip": "Variação mais segura para a coluna.",
+  "images": [
+   "Hack_Squat/0.jpg",
+   "Hack_Squat/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PER-05",
+  "sourceId": "Smith_Machine_Squat",
+  "name": "Agachamento no Smith",
+  "equipment": "Máquina Smith",
+  "group": "Pernas",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas",
+   "Glúteos",
+   "Posteriores da coxa",
+   "Lombar"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Posicione a barra do Smith sobre o trapézio.",
+   "Pés levemente à frente do corpo.",
+   "Destrave e agache até as coxas ficarem paralelas.",
+   "Suba e trave a barra ao final."
+  ],
+  "tip": "Pés à frente aumentam o trabalho de glúteos.",
+  "images": [
+   "Smith_Machine_Squat/0.jpg",
+   "Smith_Machine_Squat/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PER-06",
+  "sourceId": "Dumbbell_Lunges",
+  "name": "Avanço (afundo) com halteres",
+  "equipment": "Halteres",
+  "group": "Pernas",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas",
+   "Glúteos",
+   "Posteriores da coxa"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Em pé, segure um halter em cada mão.",
+   "Dê um passo à frente e desça até o joelho de trás quase tocar o chão.",
+   "Mantenha o tronco ereto.",
+   "Empurre com a perna da frente e volte."
+  ],
+  "tip": "Joelho da frente não deve passar muito da ponta do pé.",
+  "images": [
+   "Dumbbell_Lunges/0.jpg",
+   "Dumbbell_Lunges/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PER-07",
+  "sourceId": "Split_Squat_with_Dumbbells",
+  "name": "Agachamento búlgaro",
+  "equipment": "Banco + halteres",
+  "group": "Pernas",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [
+   "Glúteos",
+   "Posteriores da coxa"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Apoie o peito do pé de trás em um banco.",
+   "Segure os halteres ao lado do corpo.",
+   "Desça flexionando o joelho da frente.",
+   "Suba empurrando com a perna da frente."
+  ],
+  "tip": "Excelente para quadríceps e glúteos.",
+  "images": [
+   "Split_Squat_with_Dumbbells/0.jpg",
+   "Split_Squat_with_Dumbbells/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PER-08",
+  "sourceId": "Goblet_Squat",
+  "name": "Agachamento goblet",
+  "equipment": "Halter ou kettlebell",
+  "group": "Pernas",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas",
+   "Glúteos",
+   "Posteriores da coxa",
+   "Ombros (deltoides)"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Segure o peso junto ao peito com as duas mãos.",
+   "Pés um pouco mais abertos que os ombros.",
+   "Agache mantendo o tronco ereto.",
+   "Suba empurrando o chão."
+  ],
+  "tip": "Ótimo para aprender o padrão do agachamento.",
+  "images": [
+   "Goblet_Squat/0.jpg",
+   "Goblet_Squat/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "POS-01",
+  "sourceId": "Lying_Leg_Curls",
+  "name": "Mesa flexora",
+  "equipment": "Máquina mesa flexora",
+  "group": "Posterior",
+  "primaryMuscles": [
+   "Posteriores da coxa"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Deite de bruços com o rolo logo acima dos calcanhares.",
+   "Segure os pegadores.",
+   "Flexione os joelhos trazendo os calcanhares em direção aos glúteos.",
+   "Desça lentamente."
+  ],
+  "tip": "Não tire o quadril do banco.",
+  "images": [
+   "Lying_Leg_Curls/0.jpg",
+   "Lying_Leg_Curls/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "POS-02",
+  "sourceId": "Seated_Leg_Curl",
+  "name": "Cadeira flexora",
+  "equipment": "Máquina cadeira flexora",
+  "group": "Posterior",
+  "primaryMuscles": [
+   "Posteriores da coxa"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Sente-se com o rolo atrás dos tornozelos e trave as coxas.",
+   "Segure os pegadores.",
+   "Flexione os joelhos puxando o rolo para baixo.",
+   "Retorne lentamente."
+  ],
+  "tip": "Controle a fase de volta.",
+  "images": [
+   "Seated_Leg_Curl/0.jpg",
+   "Seated_Leg_Curl/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "POS-03",
+  "sourceId": "Stiff-Legged_Barbell_Deadlift",
+  "name": "Stiff com barra",
+  "equipment": "Barra livre",
+  "group": "Posterior",
+  "primaryMuscles": [
+   "Posteriores da coxa"
+  ],
+  "secondaryMuscles": [
+   "Glúteos",
+   "Lombar"
+  ],
+  "level": "Intermediário",
+  "mechanic": "Composto",
+  "steps": [
+   "Em pé, segure a barra à frente das coxas.",
+   "Joelhos levemente flexionados e fixos.",
+   "Incline o tronco à frente levando o quadril para trás até sentir o alongamento.",
+   "Volte contraindo glúteos e posteriores."
+  ],
+  "tip": "Coluna sempre neutra.",
+  "images": [
+   "Stiff-Legged_Barbell_Deadlift/0.jpg",
+   "Stiff-Legged_Barbell_Deadlift/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "POS-04",
+  "sourceId": "Romanian_Deadlift",
+  "name": "Levantamento terra romeno",
+  "equipment": "Barra livre",
+  "group": "Posterior",
+  "primaryMuscles": [
+   "Posteriores da coxa"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas",
+   "Glúteos",
+   "Lombar"
+  ],
+  "level": "Intermediário",
+  "mechanic": "Composto",
+  "steps": [
+   "Segure a barra com pegada pronada na altura do quadril.",
+   "Empurre o quadril para trás descendo a barra rente às pernas.",
+   "Desça até o meio da canela.",
+   "Retorne estendendo o quadril."
+  ],
+  "tip": "Mantenha a barra próxima ao corpo.",
+  "images": [
+   "Romanian_Deadlift/0.jpg",
+   "Romanian_Deadlift/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "POS-05",
+  "sourceId": "Barbell_Deadlift",
+  "name": "Levantamento terra",
+  "equipment": "Barra livre",
+  "group": "Posterior",
+  "primaryMuscles": [
+   "Lombar"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas",
+   "Antebraços",
+   "Glúteos",
+   "Posteriores da coxa",
+   "Dorsais (latíssimo)",
+   "Meio das costas",
+   "Quadríceps",
+   "Trapézio"
+  ],
+  "level": "Intermediário",
+  "mechanic": "Composto",
+  "steps": [
+   "Pés na largura do quadril com a barra sobre o meio dos pés.",
+   "Segure a barra, peito para cima e coluna neutra.",
+   "Levante a barra estendendo joelhos e quadril ao mesmo tempo.",
+   "Desça controladamente pelo mesmo caminho."
+  ],
+  "tip": "Exercício composto: comece com carga leve.",
+  "images": [
+   "Barbell_Deadlift/0.jpg",
+   "Barbell_Deadlift/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "POS-06",
+  "sourceId": "Standing_Leg_Curl",
+  "name": "Flexora em pé unilateral",
+  "equipment": "Máquina flexora em pé",
+  "group": "Posterior",
+  "primaryMuscles": [
+   "Posteriores da coxa"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Posicione-se na máquina com o rolo atrás do tornozelo.",
+   "Apoie as mãos nos pegadores.",
+   "Flexione o joelho levando o calcanhar ao glúteo.",
+   "Retorne lentamente e troque a perna."
+  ],
+  "tip": "Trabalha cada lado de forma isolada.",
+  "images": [
+   "Standing_Leg_Curl/0.jpg",
+   "Standing_Leg_Curl/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "GLU-01",
+  "sourceId": "Barbell_Hip_Thrust",
+  "name": "Elevação pélvica com barra",
+  "equipment": "Banco + barra",
+  "group": "Glúteos",
+  "primaryMuscles": [
+   "Glúteos"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas",
+   "Posteriores da coxa"
+  ],
+  "level": "Intermediário",
+  "mechanic": "Composto",
+  "steps": [
+   "Apoie a parte superior das costas no banco e a barra sobre o quadril.",
+   "Pés no chão na largura dos ombros.",
+   "Eleve o quadril até alinhar tronco e coxas.",
+   "Desça lentamente."
+  ],
+  "tip": "Contraia forte os glúteos no topo.",
+  "images": [
+   "Barbell_Hip_Thrust/0.jpg",
+   "Barbell_Hip_Thrust/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "GLU-02",
+  "sourceId": "Thigh_Abductor",
+  "name": "Cadeira abdutora",
+  "equipment": "Máquina abdutora",
+  "group": "Glúteos",
+  "primaryMuscles": [
+   "Abdutores"
+  ],
+  "secondaryMuscles": [
+   "Glúteos"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Sente-se com as pernas encostadas nas almofadas.",
+   "Segure os pegadores.",
+   "Abra as pernas o máximo possível.",
+   "Retorne lentamente."
+  ],
+  "tip": "Trabalha glúteo médio.",
+  "images": [
+   "Thigh_Abductor/0.jpg",
+   "Thigh_Abductor/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "GLU-03",
+  "sourceId": "Thigh_Adductor",
+  "name": "Cadeira adutora",
+  "equipment": "Máquina adutora",
+  "group": "Glúteos",
+  "primaryMuscles": [
+   "Adutores"
+  ],
+  "secondaryMuscles": [
+   "Glúteos",
+   "Posteriores da coxa"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Sente-se com as pernas abertas encostadas nas almofadas internas.",
+   "Segure os pegadores.",
+   "Feche as pernas contraindo a parte interna das coxas.",
+   "Retorne lentamente."
+  ],
+  "tip": "Fortalece os adutores.",
+  "images": [
+   "Thigh_Adductor/0.jpg",
+   "Thigh_Adductor/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "GLU-04",
+  "sourceId": "One-Legged_Cable_Kickback",
+  "name": "Glúteo no cabo (coice)",
+  "equipment": "Polia baixa + tornozeleira",
+  "group": "Glúteos",
+  "primaryMuscles": [
+   "Glúteos"
+  ],
+  "secondaryMuscles": [
+   "Posteriores da coxa"
+  ],
+  "level": "Intermediário",
+  "mechanic": "Isolado",
+  "steps": [
+   "Prenda a tornozeleira na polia baixa.",
+   "Segure a estrutura e incline levemente o tronco.",
+   "Leve a perna para trás estendendo o quadril.",
+   "Retorne lentamente."
+  ],
+  "tip": "Evite arquear a lombar.",
+  "images": [
+   "One-Legged_Cable_Kickback/0.jpg",
+   "One-Legged_Cable_Kickback/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "GLU-05",
+  "sourceId": "Sumo_Deadlift",
+  "name": "Terra sumô",
+  "equipment": "Barra livre",
+  "group": "Glúteos",
+  "primaryMuscles": [
+   "Posteriores da coxa"
+  ],
+  "secondaryMuscles": [
+   "Adutores",
+   "Antebraços",
+   "Glúteos",
+   "Lombar",
+   "Meio das costas",
+   "Quadríceps",
+   "Trapézio"
+  ],
+  "level": "Intermediário",
+  "mechanic": "Composto",
+  "steps": [
+   "Pés bem afastados com as pontas para fora.",
+   "Segure a barra por dentro das pernas.",
+   "Levante estendendo joelhos e quadril.",
+   "Desça controlando o movimento."
+  ],
+  "tip": "Enfatiza glúteos e adutores.",
+  "images": [
+   "Sumo_Deadlift/0.jpg",
+   "Sumo_Deadlift/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PAN-01",
+  "sourceId": "Standing_Calf_Raises",
+  "name": "Panturrilha em pé (máquina)",
+  "equipment": "Máquina de panturrilha em pé",
+  "group": "Panturrilha",
+  "primaryMuscles": [
+   "Panturrilhas"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Posicione os ombros sob os apoios e a ponta dos pés na plataforma.",
+   "Deixe os calcanhares descerem para alongar.",
+   "Suba na ponta dos pés o máximo possível.",
+   "Desça lentamente."
+  ],
+  "tip": "Faça pausa no alongamento e na contração.",
+  "images": [
+   "Standing_Calf_Raises/0.jpg",
+   "Standing_Calf_Raises/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PAN-02",
+  "sourceId": "Seated_Calf_Raise",
+  "name": "Panturrilha sentado",
+  "equipment": "Máquina panturrilha sentado",
+  "group": "Panturrilha",
+  "primaryMuscles": [
+   "Panturrilhas"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Sente-se com o apoio sobre as coxas e a ponta dos pés na plataforma.",
+   "Destrave a máquina.",
+   "Eleve os calcanhares o máximo possível.",
+   "Desça alongando."
+  ],
+  "tip": "Foca o músculo sóleo.",
+  "images": [
+   "Seated_Calf_Raise/0.jpg",
+   "Seated_Calf_Raise/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "PAN-03",
+  "sourceId": "Calf_Press_On_The_Leg_Press_Machine",
+  "name": "Panturrilha no leg press",
+  "equipment": "Máquina leg press",
+  "group": "Panturrilha",
+  "primaryMuscles": [
+   "Panturrilhas"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Sente-se no leg press com a ponta dos pés na borda inferior da plataforma.",
+   "Estenda as pernas sem travar os joelhos.",
+   "Empurre a plataforma com a ponta dos pés.",
+   "Retorne alongando."
+  ],
+  "tip": "Mantenha os joelhos estendidos.",
+  "images": [
+   "Calf_Press_On_The_Leg_Press_Machine/0.jpg",
+   "Calf_Press_On_The_Leg_Press_Machine/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
+  "code": "ABD-01",
+  "sourceId": "Crunches",
+  "name": "Abdominal crunch",
+  "equipment": "Colchonete",
+  "group": "Abdômen",
+  "primaryMuscles": [
+   "Abdômen"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Deite com os joelhos flexionados e pés no chão.",
+   "Mãos atrás da cabeça ou cruzadas no peito.",
+   "Eleve os ombros do chão contraindo o abdômen.",
+   "Desça lentamente."
+  ],
+  "tip": "Não puxe o pescoço com as mãos.",
+  "images": [
+   "Crunches/0.jpg",
+   "Crunches/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 15
+ },
+ {
+  "code": "ABD-02",
+  "sourceId": "Plank",
+  "name": "Prancha",
+  "equipment": "Colchonete",
+  "group": "Abdômen",
+  "primaryMuscles": [
+   "Abdômen"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Apoie antebraços e pontas dos pés no chão.",
+   "Mantenha o corpo alinhado.",
+   "Contraia abdômen e glúteos.",
+   "Segure a posição pelo tempo definido."
+  ],
+  "tip": "Nas repetições, informe os segundos.",
+  "images": [
+   "Plank/0.jpg",
+   "Plank/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 15
+ },
+ {
+  "code": "ABD-03",
+  "sourceId": "Hanging_Leg_Raise",
+  "name": "Elevação de pernas na barra",
+  "equipment": "Barra fixa",
+  "group": "Abdômen",
+  "primaryMuscles": [
+   "Abdômen"
+  ],
+  "secondaryMuscles": [],
+  "level": "Avançado",
+  "mechanic": "Isolado",
+  "steps": [
+   "Pendure-se na barra com os braços estendidos.",
+   "Eleve as pernas até a altura do quadril ou mais.",
+   "Evite balançar.",
+   "Desça lentamente."
+  ],
+  "tip": "Joelhos flexionados facilitam o exercício.",
+  "images": [
+   "Hanging_Leg_Raise/0.jpg",
+   "Hanging_Leg_Raise/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 15
+ },
+ {
+  "code": "ABD-04",
+  "sourceId": "Cable_Crunch",
+  "name": "Abdominal na polia",
+  "equipment": "Polia alta + corda",
+  "group": "Abdômen",
+  "primaryMuscles": [
+   "Abdômen"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Ajoelhe-se de frente para a polia segurando a corda ao lado da cabeça.",
+   "Flexione o tronco levando os cotovelos aos joelhos.",
+   "Contraia o abdômen.",
+   "Retorne lentamente."
+  ],
+  "tip": "Permite progressão de carga.",
+  "images": [
+   "Cable_Crunch/0.jpg",
+   "Cable_Crunch/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 15
+ },
+ {
+  "code": "ABD-05",
+  "sourceId": "Ab_Crunch_Machine",
+  "name": "Abdominal máquina",
+  "equipment": "Máquina de abdominal",
+  "group": "Abdômen",
+  "primaryMuscles": [
+   "Abdômen"
+  ],
+  "secondaryMuscles": [],
+  "level": "Intermediário",
+  "mechanic": "Isolado",
+  "steps": [
+   "Ajuste o banco e segure os pegadores.",
+   "Flexione o tronco à frente contraindo o abdômen.",
+   "Pause no final.",
+   "Retorne lentamente."
+  ],
+  "tip": "Expire na contração.",
+  "images": [
+   "Ab_Crunch_Machine/0.jpg",
+   "Ab_Crunch_Machine/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 15
+ },
+ {
+  "code": "ABD-06",
+  "sourceId": "Russian_Twist",
+  "name": "Giro russo",
+  "equipment": "Colchonete / anilha",
+  "group": "Abdômen",
+  "primaryMuscles": [
+   "Abdômen"
+  ],
+  "secondaryMuscles": [
+   "Lombar"
+  ],
+  "level": "Intermediário",
+  "mechanic": "Composto",
+  "steps": [
+   "Sente-se com os joelhos flexionados e tronco inclinado para trás.",
+   "Segure as mãos ou um peso à frente do peito.",
+   "Gire o tronco para um lado e depois para o outro.",
+   "Mantenha o abdômen contraído."
+  ],
+  "tip": "Trabalha os oblíquos.",
+  "images": [
+   "Russian_Twist/0.jpg",
+   "Russian_Twist/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 15
+ },
+ {
+  "code": "CAR-01",
+  "sourceId": "Running_Treadmill",
+  "name": "Esteira (corrida)",
+  "equipment": "Esteira",
+  "group": "Cardio",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas",
+   "Glúteos",
+   "Posteriores da coxa"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Suba na esteira e inicie em velocidade baixa.",
+   "Aumente gradualmente até o ritmo desejado.",
+   "Mantenha postura ereta e passadas naturais.",
+   "Reduza a velocidade ao final para desaquecer."
+  ],
+  "tip": "Nas repetições, informe os minutos.",
+  "images": [
+   "Running_Treadmill/0.jpg",
+   "Running_Treadmill/1.jpg"
+  ],
+  "defaultSets": 1,
+  "defaultReps": 20
+ },
+ {
+  "code": "CAR-02",
+  "sourceId": "Bicycling_Stationary",
+  "name": "Bicicleta ergométrica",
+  "equipment": "Bicicleta ergométrica",
+  "group": "Cardio",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas",
+   "Glúteos",
+   "Posteriores da coxa"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Ajuste o banco na altura do quadril.",
+   "Inicie pedalando com carga leve.",
+   "Ajuste a resistência conforme o treino.",
+   "Desacelere nos minutos finais."
+  ],
+  "tip": "Joelho levemente flexionado na parte de baixo da pedalada.",
+  "images": [
+   "Bicycling_Stationary/0.jpg",
+   "Bicycling_Stationary/1.jpg"
+  ],
+  "defaultSets": 1,
+  "defaultReps": 20
+ },
+ {
+  "code": "CAR-03",
+  "sourceId": "Elliptical_Trainer",
+  "name": "Elíptico (transport)",
+  "equipment": "Elíptico",
+  "group": "Cardio",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas",
+   "Glúteos",
+   "Posteriores da coxa"
+  ],
+  "level": "Intermediário",
+  "mechanic": "Composto",
+  "steps": [
+   "Suba nos pedais e segure as alças.",
+   "Inicie o movimento com resistência baixa.",
+   "Mantenha o tronco ereto e ritmo constante.",
+   "Desacelere ao final."
+  ],
+  "tip": "Baixo impacto nas articulações.",
+  "images": [
+   "Elliptical_Trainer/0.jpg",
+   "Elliptical_Trainer/1.jpg"
+  ],
+  "defaultSets": 1,
+  "defaultReps": 20
+ },
+ {
+  "code": "CAR-04",
+  "sourceId": "Step_Mill",
+  "name": "Escada (simulador)",
+  "equipment": "Simulador de escada",
+  "group": "Cardio",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas",
+   "Glúteos",
+   "Posteriores da coxa"
+  ],
+  "level": "Intermediário",
+  "mechanic": "Composto",
+  "steps": [
+   "Suba no equipamento e segure levemente as alças.",
+   "Selecione a velocidade.",
+   "Suba os degraus mantendo postura ereta.",
+   "Reduza a velocidade para finalizar."
+  ],
+  "tip": "Evite apoiar o peso do corpo nas alças.",
+  "images": [
+   "Step_Mill/0.jpg",
+   "Step_Mill/1.jpg"
+  ],
+  "defaultSets": 1,
+  "defaultReps": 20
+ }
+]

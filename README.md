@@ -1,6 +1,10 @@
-# GymTrack — controle de séries na academia (Android)
+# GymTrack — controle de séries na academia (Android e iPhone)
 
-App nativo Android (Kotlin + Jetpack Compose + Material 3), tema escuro moderno, 100% offline para os dados do usuário.
+- **Android:** app nativo (Kotlin + Jetpack Compose + Material 3) — APK em `GymTrack.apk`.
+- **iPhone:** web app instalável (PWA) em `docs/`, publicado em **https://wandersonfm-ui.github.io/GymTrack/**.
+  Abra no **Safari**, toque em **Compartilhar → Adicionar à Tela de Início**. Fica com ícone, abre em tela cheia e funciona offline.
+
+Tema escuro moderno; os dados do usuário ficam só no aparelho.
 
 ## Funcionalidades
 
@@ -23,7 +27,13 @@ O script que gerou o catálogo está em `tools/build_catalog.py`.
 
 O APK pronto está em `GymTrack.apk` (assinado com chave de debug). Copie para o celular e abra (permita "instalar apps desconhecidos"). Requer Android 8.0+.
 
-## Compilar
+## Versão iPhone (web app)
+
+Arquivos estáticos em `docs/` (HTML, CSS e JavaScript puro, sem etapa de build): `index.html`, `app.js`, `styles.css`,
+`exercises.json` (mesmo catálogo do Android), `manifest.webmanifest` e `sw.js` (cache offline).
+Para testar localmente: `cd docs && python3 -m http.server` e abra http://localhost:8000.
+
+## Compilar (Android)
 
 ```bash
 # requer JDK 17+ e Android SDK (platform 35)
