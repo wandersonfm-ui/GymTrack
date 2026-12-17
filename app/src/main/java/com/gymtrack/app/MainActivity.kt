@@ -111,7 +111,17 @@ private fun App(vm: AppViewModel) {
                     onOpenSettings = { nav.navigate("settings") })
             }
             composable("agenda") { AgendaScreen(vm, data, ::howTo, ::openSheet) }
-            composable("profile") { ProfileScreen(vm, data, store, onOpenSettings = { nav.navigate("settings") }) }
+            composable("profile") {
+                ProfileScreen(vm, data, store, onOpenSettings = { nav.navigate("settings") },
+                    onOpenProgress = { nav.navigate("progress") }, onNewProgress = { nav.navigate("progress/edit") })
+            }
+            composable("progress") {
+                ProgressScreen(vm, data, onBack = { nav.popBackStack() },
+                    onEdit = { id -> nav.navigate(if (id == null) "progress/edit" else "progress/edit?id=$id") })
+            }
+            composable("progress/edit?id={id}", arguments = listOf(navArgument("id") { type = NavType.StringType; nullable = true; defaultValue = null })) { e ->
+                ProgressEditScreen(vm, data, e.arguments?.getString("id"), onDone = { nav.popBackStack() })
+            }
             composable("settings") { SettingsScreen(vm, store, onBack = { nav.popBackStack() }) }
             composable("catalog") {
                 ExercisePickerScreen("Catálogo de exercícios", vm.exercises, onBack = { nav.popBackStack() }, onInfo = { howTo(it.code) }, onPick = null)

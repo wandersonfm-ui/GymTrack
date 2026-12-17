@@ -23,7 +23,10 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun deleteUser(id: String) = repo.updateStore { s ->
-        if (s.users.size <= 1) s else s.copy(users = s.users.filterNot { it.id == id })
+        if (s.users.size <= 1) s else {
+            s.users.firstOrNull { it.id == id }?.progress?.forEach { e -> e.photos.values.forEach(photos::delete) }
+            s.copy(users = s.users.filterNot { it.id == id })
+        }
     }
 
     // ---------- Preferências ----------
@@ -53,6 +56,26 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     fun deleteWeight(entry: WeightEntry) = repo.update { d -> d.copy(weights = d.weights - entry) }
 
+    // ---------- Fotos e medidas ----------
+    val photos = PhotoStore(app)
+
+    fun progressEntry(id: String?) = data.value.progress.firstOrNull { it.id == id }
+
+    fun saveProgress(e: ProgressEntry) {
+        val old = progressEntry(e.id)
+        old?.photos?.values?.filter { it !in e.photos.values }?.forEach(photos::delete)
+        repo.update { d ->
+            val list = (d.progress.filterNot { it.id == e.id } + e).sortedBy { it.date }
+            d.copy(progress = list)
+        }
+        e.weight?.let { logWeight(it, LocalDate.parse(e.date)) }
+    }
+
+    fun deleteProgress(e: ProgressEntry) {
+        e.photos.values.forEach(photos::delete)
+        repo.update { d -> d.copy(progress = d.progress.filterNot { it.id == e.id }) }
+    }
+
     // ---------- Fichas ----------
     fun plan(day: Int): DayPlan = data.value.planFor(day)
 
@@ -76,9 +99,9 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         if (i < 0 || j !in list.indices) p else { list.add(j, list.removeAt(i)); p.copy(items = list) }
     }
 
-    fun newItem(ex: Exercise, sets: Int? = null, reps: Int? = null) = WorkoutItem(
+    fun newItem(ex: Exercise, sets: Int? = null, reps: Int? = null, weight: Float? = null, notes: String = "") = WorkoutItem(
         id = UUID.randomUUID().toString(), exerciseCode = ex.code, equipmentCode = ex.code,
-        sets = sets ?: ex.defaultSets, reps = reps ?: ex.defaultReps, weight = 0f,
+        sets = sets ?: ex.defaultSets, reps = reps ?: ex.defaultReps, weight = weight ?: 0f, notes = notes,
         restSec = if (ex.group == "Cardio") 0 else 60,
     )
 
@@ -109,7 +132,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             else {
                 val block = t.blocks[idx % t.blocks.size]
                 DayPlan(day, block.title, block.items.mapNotNull { spec ->
-                    repo.exercise(spec.code)?.let { newItem(it, spec.sets, spec.reps) }
+                    repo.exercise(spec.code)?.let { newItem(it, spec.sets, spec.reps, spec.weight, spec.notes) }
                 })
             }
         }
@@ -160,7 +183,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     // ---------- Modelos prontos ----------
-    data class Spec(val code: String, val sets: Int? = null, val reps: Int? = null)
+    data class Spec(val code: String, val sets: Int? = null, val reps: Int? = null, val weight: Float? = null, val notes: String = "")
     data class Block(val title: String, val items: List<Spec>)
     data class Template(
         val name: String,
@@ -170,14 +193,39 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         val blocks: List<Block>,
     )
 
-    /** "PEI-01" ou "PEI-01:5x5" (séries x repetições). */
+    /** "PEI-01", "PEI-01:5x5" (séries x repetições), "PEI-01:4x10:26" (+ carga) e "...:obs" opcional. */
     private fun b(title: String, vararg codes: String) = Block(title, codes.map { c ->
-        val parts = c.split(":")
+        val parts = c.split(":", limit = 4)
         val sr = parts.getOrNull(1)?.split("x")
-        Spec(parts[0], sr?.getOrNull(0)?.toIntOrNull(), sr?.getOrNull(1)?.toIntOrNull())
+        Spec(
+            parts[0], sr?.getOrNull(0)?.toIntOrNull(), sr?.getOrNull(1)?.toIntOrNull(),
+            parts.getOrNull(2)?.toFloatOrNull(), parts.getOrNull(3) ?: "",
+        )
     })
 
     val templates = listOf(
+        Template("Ficha 3x — Pernas / Peito e Braços / Costas e Ombros",
+            "Baseada na ficha enviada: 3 dias com cargas já preenchidas (ajuste conforme sua força).",
+            "Intermediário", listOf(1, 2, 3), listOf(
+                b("Pernas", "PER-03:3x15:7", "PER-02:3x15:21", "POS-02:3x15:8:Banco flexor", "POS-03:3x15",
+                    "GLU-02:3x15:9", "GLU-03:3x15:10", "PER-05:3x15:13", "PAN-01:3x18:30"),
+                b("Peito e Braços", "PEI-01:4x10:26", "PEI-02:4x10:27:Supino 45°", "PEI-05:4x10:3",
+                    "BIC-02:4x10::Rosca direta com halteres", "BIC-03:4x10", "TRI-01:4x10:2", "TRI-02:4x10:2", "ABD-01:3x20"),
+                b("Costas e Ombros", "COS-01:3x15:6", "COS-03:3x15:1:Pegada neutra", "COS-09:3x15:25:Remada unilateral na máquina",
+                    "OMB-03:4x10", "OMB-04:4x10", "OMB-01:4x10", "OMB-10:4x10"),
+            )),
+        Template("Leve + Natação — 5x",
+            "Baseada na ficha enviada: musculação leve em 3 dias e natação em 2, respeitando o próprio ritmo.",
+            "Iniciante", listOf(1, 2, 3, 4, 5), listOf(
+                b("Pernas e Glúteos", "CAR-02:1x5::Aquecimento na bike", "PER-02:2x12", "PER-03:2x12", "POS-02:2x12",
+                    "GLU-02:2x15", "GLU-04:2x12::12 por perna", "CAR-01:1x5::Caminhada leve para desaquecer"),
+                b("Natação", "CAR-05:1x40::5 min aquecimento (nado leve) · 5 min nado livre confortável · 15 min alternando natação e pausas · 10 min nado tranquilo · 5 min recuperação. Respeite o seu ritmo."),
+                b("Superiores", "CAR-01:1x5::Aquecimento", "COS-01:2x12", "COS-03:2x12", "PEI-07:2x12",
+                    "OMB-02:2x12", "BIC-06:2x12", "TRI-01:2x12"),
+                b("Natação", "CAR-05:1x40::5 min aquecimento · 10 min nado livre leve · 15 min alternando nado e descanso · 5 min nado tranquilo · 5 min recuperação. Priorize técnica e conforto."),
+                b("Corpo inteiro", "CAR-02:1x5::Aquecimento na bike", "PER-02:2x12", "POS-02:2x12", "COS-01:2x12",
+                    "PEI-07:2x12", "GLU-02:2x15", "ABD-05:2x12", "CAR-01:1x5::Caminhada leve"),
+            )),
         Template("ABC — Hipertrofia", "Clássico: peito/ombro/tríceps, costas/bíceps e pernas. Repete o ciclo na semana.",
             "Intermediário", listOf(1, 2, 3, 4, 5, 6), listOf(
                 b("A — Peito, Ombros e Tríceps", "PEI-01", "PEI-02", "PEI-05", "OMB-01", "OMB-03", "TRI-01", "TRI-03"),

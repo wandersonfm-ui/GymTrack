@@ -76,6 +76,37 @@ data class DayLog(
     val doneItems: Set<String> = emptySet(),
 )
 
+/** Poses das fotos de progresso. */
+val POSES = listOf("Frente", "Lado", "Costas")
+
+/** Registro de evolução do corpo: fotos + medidas de uma data. */
+@Serializable
+data class ProgressEntry(
+    val id: String,
+    val date: String,
+    /** pose -> nome do arquivo em filesDir/progress */
+    val photos: Map<String, String> = emptyMap(),
+    val weight: Float? = null,
+    val waist: Float? = null,
+    val hip: Float? = null,
+    val chest: Float? = null,
+    val arm: Float? = null,
+    val thigh: Float? = null,
+    val bodyFat: Float? = null,
+    val notes: String = "",
+)
+
+/** Métricas que podem ser exibidas no gráfico de evolução. */
+enum class Metric(val label: String, val unit: String, val get: (ProgressEntry) -> Float?) {
+    WEIGHT("Peso", "kg", { it.weight }),
+    WAIST("Cintura", "cm", { it.waist }),
+    HIP("Quadril", "cm", { it.hip }),
+    CHEST("Peito", "cm", { it.chest }),
+    ARM("Braço", "cm", { it.arm }),
+    THIGH("Coxa", "cm", { it.thigh }),
+    FAT("% gordura", "%", { it.bodyFat }),
+}
+
 /** Dados de um perfil de usuário. */
 @Serializable
 data class AppData(
@@ -86,6 +117,7 @@ data class AppData(
     val logs: Map<String, DayLog> = emptyMap(),
     val trainSaturday: Boolean = true,
     val trainSunday: Boolean = false,
+    val progress: List<ProgressEntry> = emptyList(),
 ) {
     fun isTrainingDay(day: Int): Boolean = when (day) { 6 -> trainSaturday; 7 -> trainSunday; else -> true }
 

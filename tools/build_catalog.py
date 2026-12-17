@@ -67,6 +67,8 @@ X = [
  ["Segure a barra com pegada fechada, à frente das coxas.","Puxe a barra para cima rente ao corpo.","Eleve os cotovelos até a altura dos ombros.","Desça lentamente."],"Evite subir acima dos ombros se sentir desconforto."),
 ("OMB-09","Barbell_Shrug","Encolhimento com barra","Barra livre","Ombros",
  ["Segure a barra à frente das coxas com braços estendidos.","Eleve os ombros em direção às orelhas.","Segure 1 segundo no topo.","Desça lentamente."],"Não gire os ombros, apenas suba e desça."),
+("OMB-10","Standing_Military_Press","Desenvolvimento militar com barra","Barra livre (em pé)","Ombros",
+ ["Em pé, segure a barra na altura do peito com pegada um pouco mais aberta que os ombros.","Contraia abdômen e glúteos para estabilizar o tronco.","Empurre a barra para cima até estender os braços acima da cabeça.","Desça controladamente até a altura do peito."],"Não incline o tronco para trás ao empurrar."),
 # BÍCEPS
 ("BIC-01","Barbell_Curl","Rosca direta com barra","Barra reta ou W","Bíceps",
  ["Em pé, segure a barra com as palmas para frente na largura dos ombros.","Mantenha os cotovelos junto ao corpo.","Flexione os cotovelos levando a barra até os ombros.","Desça lentamente."],"Não balance o tronco para ajudar."),
@@ -167,6 +169,8 @@ X = [
  ["Suba nos pedais e segure as alças.","Inicie o movimento com resistência baixa.","Mantenha o tronco ereto e ritmo constante.","Desacelere ao final."],"Baixo impacto nas articulações."),
 ("CAR-04","Step_Mill","Escada (simulador)","Simulador de escada","Cardio",
  ["Suba no equipamento e segure levemente as alças.","Selecione a velocidade.","Suba os degraus mantendo postura ereta.","Reduza a velocidade para finalizar."],"Evite apoiar o peso do corpo nas alças."),
+("CAR-05","Swimming_Freestyle","Natação (nado livre)","Piscina","Cardio",
+ ["Aqueça com alguns minutos de nado leve.","Mantenha o corpo alinhado na horizontal, com o rosto na água.","Alterne as braçadas e faça a pernada contínua, respirando lateralmente.","Alterne períodos de nado e pausas conforme o seu ritmo, e finalize com nado tranquilo."],"Priorize técnica e conforto; nas repetições, informe os minutos."),
 ]
 DEF = {"Cardio":(1,20,0.0),"Abdômen":(3,15,0.0)}
 out=[]; codes=set()

@@ -126,6 +126,16 @@ fun ExerciseAnimation(ex: Exercise) {
         Modifier.fillMaxWidth().aspectRatio(1.45f).clip(RoundedCornerShape(24.dp)).background(Color.White),
         contentAlignment = Alignment.Center,
     ) {
+        if (urls.isEmpty()) {
+            Column(Modifier.fillMaxSize().background(groupColor(ex.group).copy(alpha = 0.18f)),
+                horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
+                Icon(if (ex.code == "CAR-05") Icons.Filled.Pool else groupIcon(ex.group), null,
+                    tint = groupColor(ex.group), modifier = Modifier.size(72.dp))
+                Spacer(Modifier.height(8.dp))
+                Text(ex.name, style = MaterialTheme.typography.titleMedium, color = Color.Black.copy(alpha = 0.75f))
+            }
+            return@Box
+        }
         Crossfade(targetState = frame, animationSpec = tween(350), label = "frame") { f ->
             SubcomposeAsyncImage(
                 model = urls.getOrNull(f),

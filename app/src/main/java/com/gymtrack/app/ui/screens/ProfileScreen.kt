@@ -13,6 +13,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.PathEffect
@@ -31,7 +32,7 @@ private fun String.toF() = replace(',', '.').toFloatOrNull()
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
-fun ProfileScreen(vm: AppViewModel, data: AppData, store: Store, onOpenSettings: () -> Unit) {
+fun ProfileScreen(vm: AppViewModel, data: AppData, store: Store, onOpenSettings: () -> Unit, onOpenProgress: () -> Unit = {}, onNewProgress: () -> Unit = {}) {
     var switcher by remember { mutableStateOf(false) }
     val p = data.profile
     var name by remember(p) { mutableStateOf(p.name) }
@@ -177,6 +178,9 @@ fun ProfileScreen(vm: AppViewModel, data: AppData, store: Store, onOpenSettings:
                 Icon(Icons.Filled.Save, null); Spacer(Modifier.width(8.dp)); Text("Salvar perfil")
             }
 
+            SectionTitle("Fotos e medidas do corpo")
+            BodyProgressCard(vm, data, onOpenProgress, onNewProgress)
+
             SectionTitle("Evolução do peso") {
                 FilledTonalButton(onClick = { weightDialog = true }) { Icon(Icons.Filled.Add, null); Spacer(Modifier.width(4.dp)); Text("Registrar") }
             }
@@ -184,7 +188,7 @@ fun ProfileScreen(vm: AppViewModel, data: AppData, store: Store, onOpenSettings:
                 if (data.weights.size < 2) {
                     Text("Registre seu peso ao longo das semanas para acompanhar a evolução até a meta.",
                         style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                } else WeightChart(data.weights, p.goalWeight)
+                } else LineChart(data.weights.map { LocalDate.parse(it.date) to it.weight }, "kg", goal = p.goalWeight)
                 val fmt = DateTimeFormatter.ofPattern("dd/MM/yyyy")
                 data.weights.takeLast(6).reversed().forEach { w ->
                     Row(Modifier.fillMaxWidth().padding(top = 8.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -221,34 +225,34 @@ private fun maskDate(input: String): String {
 }
 
 @Composable
-private fun WeightChart(weights: List<WeightEntry>, goal: Float?) {
-    val line = MaterialTheme.colorScheme.primary
-    val goalColor = MaterialTheme.colorScheme.secondary
-    val grid = MaterialTheme.colorScheme.outlineVariant
-    val values = weights.map { it.weight }
-    val min = (values + listOfNotNull(goal)).min() - 1f
-    val max = (values + listOfNotNull(goal)).max() + 1f
-    Row {
-        Column(Modifier.height(160.dp), verticalArrangement = Arrangement.SpaceBetween) {
-            Text(fmtWeight(max.toInt().toFloat()), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            Text(fmtWeight(min.toInt().toFloat()), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        }
-        Spacer(Modifier.width(6.dp))
-        Canvas(Modifier.fillMaxWidth().height(160.dp)) {
-            fun y(v: Float) = size.height - (v - min) / (max - min) * size.height
-            fun x(i: Int) = if (values.size == 1) size.width / 2 else i * size.width / (values.size - 1)
-            for (k in 0..3) drawLine(grid, Offset(0f, size.height * k / 3), Offset(size.width, size.height * k / 3), 1f)
-            goal?.let {
-                drawLine(goalColor, Offset(0f, y(it)), Offset(size.width, y(it)), 3f,
-                    pathEffect = PathEffect.dashPathEffect(floatArrayOf(14f, 10f)))
+private fun BodyProgressCard(vm: AppViewModel, data: AppData, onOpen: () -> Unit, onNew: () -> Unit) {
+    val last = data.progress.maxByOrNull { it.date }
+    AppCard {
+        if (last == null) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Icon(Icons.Filled.PhotoCamera, null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(32.dp))
+                Spacer(Modifier.width(12.dp))
+                Text("Registre fotos de frente, lado e costas e suas medidas para acompanhar a transformação do corpo.",
+                    style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
-            val path = Path()
-            values.forEachIndexed { i, v -> if (i == 0) path.moveTo(x(i), y(v)) else path.lineTo(x(i), y(v)) }
-            drawPath(path, line, style = Stroke(width = 6f, cap = StrokeCap.Round))
-            values.forEachIndexed { i, v -> drawCircle(line, 8f, Offset(x(i), y(v))) }
+        } else {
+            Text("Último registro: ${LocalDate.parse(last.date).format(DateTimeFormatter.ofPattern("dd/MM/yyyy"))} · ${data.progress.size} no total",
+                style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Spacer(Modifier.height(8.dp))
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                POSES.forEach { pose ->
+                    ProgressPhoto(vm, last.photos[pose], Modifier.weight(1f).aspectRatio(0.75f).clip(RoundedCornerShape(14.dp)))
+                }
+            }
         }
-    }
-    goal?.let {
-        Text("- - - Meta: ${fmtWeight(it)} kg", style = MaterialTheme.typography.labelSmall, color = goalColor, modifier = Modifier.padding(top = 4.dp))
+        Spacer(Modifier.height(10.dp))
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            FilledTonalButton(onClick = onNew, modifier = Modifier.weight(1f)) {
+                Icon(Icons.Filled.AddAPhoto, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); Text("Novo registro")
+            }
+            OutlinedButton(onClick = onOpen, modifier = Modifier.weight(1f), enabled = last != null) {
+                Icon(Icons.Filled.Insights, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); Text("Histórico")
+            }
+        }
     }
 }

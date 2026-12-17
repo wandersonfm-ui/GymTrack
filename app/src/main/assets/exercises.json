@@ -820,6 +820,34 @@
   "defaultReps": 12
  },
  {
+  "code": "OMB-10",
+  "sourceId": "Standing_Military_Press",
+  "name": "Desenvolvimento militar com barra",
+  "equipment": "Barra livre (em pé)",
+  "group": "Ombros",
+  "primaryMuscles": [
+   "Ombros (deltoides)"
+  ],
+  "secondaryMuscles": [
+   "Tríceps"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Em pé, segure a barra na altura do peito com pegada um pouco mais aberta que os ombros.",
+   "Contraia abdômen e glúteos para estabilizar o tronco.",
+   "Empurre a barra para cima até estender os braços acima da cabeça.",
+   "Desça controladamente até a altura do peito."
+  ],
+  "tip": "Não incline o tronco para trás ao empurrar.",
+  "images": [
+   "Standing_Military_Press/0.jpg",
+   "Standing_Military_Press/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12
+ },
+ {
   "code": "BIC-01",
   "sourceId": "Barbell_Curl",
   "name": "Rosca direta com barra",
@@ -2108,6 +2136,33 @@
    "Step_Mill/0.jpg",
    "Step_Mill/1.jpg"
   ],
+  "defaultSets": 1,
+  "defaultReps": 20
+ },
+ {
+  "code": "CAR-05",
+  "sourceId": "Swimming_Freestyle",
+  "name": "Natação (nado livre)",
+  "equipment": "Piscina",
+  "group": "Cardio",
+  "primaryMuscles": [
+   "Dorsais (latíssimo)"
+  ],
+  "secondaryMuscles": [
+   "Ombros (deltoides)",
+   "Tríceps",
+   "Panturrilhas"
+  ],
+  "level": "Intermediário",
+  "mechanic": "Composto",
+  "steps": [
+   "Aqueça com alguns minutos de nado leve.",
+   "Mantenha o corpo alinhado na horizontal, com o rosto na água.",
+   "Alterne as braçadas e faça a pernada contínua, respirando lateralmente.",
+   "Alterne períodos de nado e pausas conforme o seu ritmo, e finalize com nado tranquilo."
+  ],
+  "tip": "Priorize técnica e conforto; nas repetições, informe os minutos.",
+  "images": [],
   "defaultSets": 1,
   "defaultReps": 20
  }

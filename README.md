@@ -16,9 +16,22 @@ Tema escuro moderno; os dados do usuário ficam só no aparelho.
 | **Agenda** | Calendário mensal com a programação; marque cada dia como **Feito / Não feito / Pendente** ou marque exercício por exercício. Estatísticas do mês (feitos, faltas, aderência). |
 | **Perfil** | Dados pessoais (nome, nascimento, sexo, telefone, e-mail, academia), altura, peso, **meta de peso**, objetivo, nível de atividade e **biotipo** (ecto/meso/endomorfo, com recomendações). Calcula IMC, faixa de peso saudável, metabolismo basal e gasto diário. Histórico e gráfico de evolução do peso. |
 
+## Novidades da versão 2.1 (Android)
+
+- **Fotos e medidas do corpo** (*Perfil → Fotos e medidas do corpo*): registre fotos de **frente, lado e costas**
+  (câmera ou galeria), peso, cintura, quadril, peito, braço, coxa e % de gordura em cada data.
+  As fotos ficam salvas só no aparelho, dentro do app (não vão para a galeria).
+- **Histórico da evolução**: linha do tempo com todos os registros, visualização em tela cheia, edição e exclusão.
+- **Antes e depois**: compare lado a lado duas datas quaisquer, por pose.
+- **Gráfico**: evolução de cada medida ao longo do tempo (peso com linha da meta) e resumo da variação.
+- **2 novos modelos prontos** baseados nas fichas enviadas:
+  *Ficha 3x — Pernas / Peito e Braços / Costas e Ombros* (com as cargas já preenchidas) e
+  *Leve + Natação — 5x* (musculação leve em 3 dias e natação em 2, com o roteiro de cada aula nas observações).
+- Novos exercícios no catálogo: **Desenvolvimento militar com barra** (`OMB-10`) e **Natação — nado livre** (`CAR-05`).
+
 ## Novidades da versão 2.0 (Android)
 
-- **11 modelos prontos**: ABC, ABCD, ABCDE, Push/Pull/Legs, Superior/Inferior, Full body iniciante, Full body 2x,
+- **11 modelos prontos** (13 na versão 2.1): ABC, ABCD, ABCDE, Push/Pull/Legs, Superior/Inferior, Full body iniciante, Full body 2x,
   Glúteos e pernas, Emagrecimento em circuito, Força 5x5 e Condicionamento funcional. Ao aplicar, você escolhe os dias
   e vê uma prévia de qual treino cai em cada dia.
 - **Sábado (e domingo) opcionais**: em *Perfil → Ajustes*, ligue ou desligue o treino aos sábados/domingos.
@@ -30,7 +43,7 @@ Tema escuro moderno; os dados do usuário ficam só no aparelho.
 
 ## Catálogo de exercícios
 
-`app/src/main/assets/exercises.json` — 75 exercícios em 11 grupos (peito, costas, ombros, bíceps, tríceps, pernas, posterior, glúteos, panturrilha, abdômen, cardio), cada um com código (ex.: `PEI-01`), aparelho, nível, mecânica, músculos e passo a passo.
+`app/src/main/assets/exercises.json` — 77 exercícios em 11 grupos (peito, costas, ombros, bíceps, tríceps, pernas, posterior, glúteos, panturrilha, abdômen, cardio), cada um com código (ex.: `PEI-01`), aparelho, nível, mecânica, músculos e passo a passo.
 
 Fonte dos músculos e imagens: **[Free Exercise DB](https://github.com/yuhonas/free-exercise-db)** (domínio público). As imagens são carregadas da internet na tela "Como fazer"; o restante funciona sem conexão.
 O script que gerou o catálogo está em `tools/build_catalog.py`.
