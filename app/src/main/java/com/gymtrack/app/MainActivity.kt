@@ -3,7 +3,10 @@ package com.gymtrack.app
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.activity.SystemBarStyle
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.isSystemInDarkTheme
+import com.gymtrack.app.data.ThemeMode
 import androidx.activity.viewModels
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.consumeWindowInsets
@@ -45,7 +48,23 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        setContent { GymTrackTheme { App(vm) } }
+        setContent {
+            val store by vm.store.collectAsStateWithLifecycle()
+            val dark = when (store.theme) {
+                ThemeMode.LIGHT -> false
+                ThemeMode.DARK -> true
+                ThemeMode.SYSTEM -> isSystemInDarkTheme()
+            }
+            // Ícones da barra de status acompanham o tema escolhido
+            LaunchedEffect(dark) {
+                val t = android.graphics.Color.TRANSPARENT
+                enableEdgeToEdge(
+                    statusBarStyle = if (dark) SystemBarStyle.dark(t) else SystemBarStyle.light(t, t),
+                    navigationBarStyle = if (dark) SystemBarStyle.dark(t) else SystemBarStyle.light(t, t),
+                )
+            }
+            GymTrackTheme(dark = dark) { App(vm) }
+        }
     }
 }
 
@@ -53,6 +72,7 @@ class MainActivity : ComponentActivity() {
 private fun App(vm: AppViewModel) {
     val nav = rememberNavController()
     val data by vm.data.collectAsStateWithLifecycle()
+    val store by vm.store.collectAsStateWithLifecycle()
     val entry by nav.currentBackStackEntryAsState()
     val route = entry?.destination?.route
     var sheetDay by rememberSaveable { mutableIntStateOf(LocalDate.now().dayOfWeek.value) }
@@ -84,13 +104,15 @@ private fun App(vm: AppViewModel) {
         NavHost(nav, startDestination = "home", modifier = Modifier.padding(bottom = pad.calculateBottomPadding())
             .consumeWindowInsets(PaddingValues(bottom = pad.calculateBottomPadding()))) {
             composable("home") {
-                HomeScreen(vm, data, ::howTo, ::openSheet, onOpenProfile = { goTab("profile") }, onOpenCatalog = { nav.navigate("catalog") })
+                HomeScreen(vm, data, ::howTo, ::openSheet, onOpenProfile = { goTab("profile") }, onOpenCatalog = { nav.navigate("catalog") }, store = store)
             }
             composable("sheets") {
-                SheetsScreen(vm, data, sheetDay, onSelectDay = { sheetDay = it }, onAddExercise = { nav.navigate("picker/$it") }, onHowTo = ::howTo)
+                SheetsScreen(vm, data, sheetDay, onSelectDay = { sheetDay = it }, onAddExercise = { nav.navigate("picker/$it") }, onHowTo = ::howTo,
+                    onOpenSettings = { nav.navigate("settings") })
             }
             composable("agenda") { AgendaScreen(vm, data, ::howTo, ::openSheet) }
-            composable("profile") { ProfileScreen(vm, data) }
+            composable("profile") { ProfileScreen(vm, data, store, onOpenSettings = { nav.navigate("settings") }) }
+            composable("settings") { SettingsScreen(vm, store, onBack = { nav.popBackStack() }) }
             composable("catalog") {
                 ExercisePickerScreen("Catálogo de exercícios", vm.exercises, onBack = { nav.popBackStack() }, onInfo = { howTo(it.code) }, onPick = null)
             }

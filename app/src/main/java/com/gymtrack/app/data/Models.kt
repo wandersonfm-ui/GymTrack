@@ -76,10 +76,34 @@ data class DayLog(
     val doneItems: Set<String> = emptySet(),
 )
 
+/** Dados de um perfil de usuário. */
 @Serializable
 data class AppData(
+    val id: String = "default",
     val profile: Profile = Profile(),
     val weights: List<WeightEntry> = emptyList(),
     val plans: Map<Int, DayPlan> = (1..7).associateWith { DayPlan(it) },
     val logs: Map<String, DayLog> = emptyMap(),
-)
+    val trainSaturday: Boolean = true,
+    val trainSunday: Boolean = false,
+) {
+    fun isTrainingDay(day: Int): Boolean = when (day) { 6 -> trainSaturday; 7 -> trainSunday; else -> true }
+
+    /** Ficha efetiva do dia: vazia quando o dia não é de treino (os dados ficam guardados). */
+    fun planFor(day: Int): DayPlan = if (isTrainingDay(day)) plans[day] ?: DayPlan(day) else DayPlan(day)
+
+    val trainingDays: List<Int> get() = (1..7).filter { isTrainingDay(it) }
+}
+
+@Serializable
+enum class ThemeMode(val label: String) { SYSTEM("Sistema"), LIGHT("Claro"), DARK("Escuro") }
+
+/** Tudo o que é salvo no aparelho: vários perfis + preferências gerais. */
+@Serializable
+data class Store(
+    val users: List<AppData> = listOf(AppData()),
+    val activeId: String = users.first().id,
+    val theme: ThemeMode = ThemeMode.SYSTEM,
+) {
+    val active: AppData get() = users.firstOrNull { it.id == activeId } ?: users.first()
+}

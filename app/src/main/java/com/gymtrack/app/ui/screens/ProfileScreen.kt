@@ -31,7 +31,8 @@ private fun String.toF() = replace(',', '.').toFloatOrNull()
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
-fun ProfileScreen(vm: AppViewModel, data: AppData) {
+fun ProfileScreen(vm: AppViewModel, data: AppData, store: Store, onOpenSettings: () -> Unit) {
+    var switcher by remember { mutableStateOf(false) }
     val p = data.profile
     var name by remember(p) { mutableStateOf(p.name) }
     var birth by remember(p) { mutableStateOf(p.birthDate) }
@@ -59,13 +60,33 @@ fun ProfileScreen(vm: AppViewModel, data: AppData) {
     }
 
     Scaffold(
-        topBar = { TopAppBar(title = { Text("Meu perfil") }, actions = { TextButton(onClick = ::save) { Text("Salvar") } }) },
+        topBar = {
+            TopAppBar(title = { Text("Meu perfil") }, actions = {
+                IconButton(onClick = { switcher = true }) { Icon(Icons.Filled.Group, "Trocar perfil") }
+                IconButton(onClick = onOpenSettings) { Icon(Icons.Filled.Settings, "Ajustes") }
+                TextButton(onClick = ::save) { Text("Salvar") }
+            })
+        },
         snackbarHost = { SnackbarHost(snack) },
     ) { pad ->
         Column(
             Modifier.padding(pad).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp).padding(bottom = 32.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
+            // Perfil ativo
+            Surface(onClick = { switcher = true }, shape = RoundedCornerShape(22.dp), color = MaterialTheme.colorScheme.secondaryContainer) {
+                Row(Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
+                    UserAvatar(data, store.users.indexOfFirst { it.id == data.id })
+                    Spacer(Modifier.width(12.dp))
+                    Column(Modifier.weight(1f)) {
+                        Text(data.displayName(), style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSecondaryContainer)
+                        Text(if (store.users.size > 1) "${store.users.size} perfis salvos · toque para trocar" else "Toque para adicionar outro perfil",
+                            style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSecondaryContainer)
+                    }
+                    Icon(Icons.Filled.SwapHoriz, null, tint = MaterialTheme.colorScheme.onSecondaryContainer)
+                }
+            }
+
             // Indicadores
             val bmi = Fitness.bmi(p)
             if (bmi != null) {
@@ -178,6 +199,7 @@ fun ProfileScreen(vm: AppViewModel, data: AppData) {
         }
     }
 
+    if (switcher) ProfileSwitcherSheet(vm, store) { switcher = false }
     if (weightDialog) {
         var v by remember { mutableStateOf(p.currentWeight.str()) }
         AlertDialog(

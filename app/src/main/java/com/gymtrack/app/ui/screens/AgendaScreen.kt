@@ -101,7 +101,7 @@ fun AgendaScreen(vm: AppViewModel, data: AppData, onHowTo: (String) -> Unit, onO
 
 @Composable
 private fun CalendarCell(date: LocalDate, selected: Boolean, today: Boolean, data: AppData, onClick: () -> Unit) {
-    val planned = data.plans[date.dayOfWeek.value]?.items?.isNotEmpty() == true
+    val planned = data.planFor(date.dayOfWeek.value).items.isNotEmpty()
     val status = data.logs[date.toString()]?.status ?: DayStatus.PENDING
     val dot: Color? = when {
         status == DayStatus.DONE -> Success
@@ -144,7 +144,7 @@ private fun MonthStats(month: YearMonth, data: AppData, today: LocalDate) {
     for (d in 1..month.lengthOfMonth()) {
         val date = month.atDay(d)
         val st = data.logs[date.toString()]?.status
-        val isPlanned = data.plans[date.dayOfWeek.value]?.items?.isNotEmpty() == true
+        val isPlanned = data.planFor(date.dayOfWeek.value).items.isNotEmpty()
         if (st == DayStatus.DONE) done++
         if (isPlanned && !date.isAfter(today)) {
             planned++

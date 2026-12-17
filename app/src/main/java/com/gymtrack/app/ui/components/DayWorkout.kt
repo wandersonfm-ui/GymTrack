@@ -52,16 +52,17 @@ fun StatusSelector(current: DayStatus, onSelect: (DayStatus) -> Unit) {
 /** Lista de exercícios de uma data, com caixas de seleção e status do dia. */
 @Composable
 fun DayWorkout(vm: AppViewModel, data: AppData, date: LocalDate, onHowTo: (String) -> Unit, onOpenSheet: () -> Unit) {
-    val plan = data.plans[date.dayOfWeek.value]
+    val plan = data.planFor(date.dayOfWeek.value)
     val log = data.logs[date.toString()] ?: DayLog(date.toString())
-    if (plan == null || plan.items.isEmpty()) {
+    if (plan.items.isEmpty()) {
         AppCard {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Icon(Icons.Filled.Weekend, null, tint = MaterialTheme.colorScheme.primary)
                 Spacer(Modifier.width(12.dp))
                 Column(Modifier.weight(1f)) {
                     Text("Dia de descanso", style = MaterialTheme.typography.titleMedium)
-                    Text("Nenhum treino programado para ${dayFull(date.dayOfWeek.value).lowercase()}.",
+                    Text(if (data.isTrainingDay(date.dayOfWeek.value)) "Nenhum treino programado para ${dayFull(date.dayOfWeek.value).lowercase()}."
+                        else "${dayFull(date.dayOfWeek.value)} está fora dos seus dias de treino.",
                         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
                 TextButton(onClick = onOpenSheet) { Text("Montar") }

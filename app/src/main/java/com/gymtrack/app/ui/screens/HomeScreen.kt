@@ -10,7 +10,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
-import androidx.compose.runtime.Composable
+import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -37,13 +37,15 @@ fun HomeScreen(
     onOpenSheet: (Int) -> Unit,
     onOpenProfile: () -> Unit,
     onOpenCatalog: () -> Unit,
+    store: com.gymtrack.app.data.Store,
 ) {
+    var switcher by remember { mutableStateOf(false) }
     val today = LocalDate.now()
     val p = data.profile
     val greeting = when (LocalTime.now().hour) { in 5..11 -> "Bom dia"; in 12..17 -> "Boa tarde"; else -> "Boa noite" }
     val weekStart = today.minusDays((today.dayOfWeek.value - 1).toLong())
     val weekDone = (0..6).count { data.logs[weekStart.plusDays(it.toLong()).toString()]?.status == DayStatus.DONE }
-    val weekPlanned = (1..7).count { data.plans[it]?.items?.isNotEmpty() == true }
+    val weekPlanned = (1..7).count { data.planFor(it).items.isNotEmpty() }
 
     Column(
         Modifier.fillMaxSize().verticalScroll(rememberScrollState()).statusBarsPadding()
@@ -57,12 +59,8 @@ fun HomeScreen(
                 Text("$greeting${if (p.name.isNotBlank()) ", ${p.name.substringBefore(' ')}" else ""}! 💪",
                     style = MaterialTheme.typography.headlineMedium)
             }
-            Box(
-                Modifier.size(48.dp).clip(CircleShape).background(MaterialTheme.colorScheme.primary).clickable(onClick = onOpenProfile),
-                contentAlignment = Alignment.Center,
-            ) {
-                Text(p.name.trim().take(1).uppercase().ifBlank { "?" }, color = MaterialTheme.colorScheme.onPrimary,
-                    style = MaterialTheme.typography.titleLarge)
+            Box(Modifier.clip(CircleShape).clickable { switcher = true }) {
+                UserAvatar(data, store.users.indexOfFirst { it.id == data.id }, size = 48)
             }
         }
         Spacer(Modifier.height(16.dp))
@@ -85,7 +83,7 @@ fun HomeScreen(
                     (0..6).forEach { i ->
                         val d = weekStart.plusDays(i.toLong())
                         val st = data.logs[d.toString()]?.status
-                        val planned = data.plans[d.dayOfWeek.value]?.items?.isNotEmpty() == true
+                        val planned = data.planFor(d.dayOfWeek.value).items.isNotEmpty()
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
                             Text(dayShort(d.dayOfWeek.value).take(1), style = MaterialTheme.typography.labelSmall, color = Color.White.copy(alpha = 0.7f))
                             Spacer(Modifier.height(4.dp))
@@ -177,6 +175,7 @@ fun HomeScreen(
             }
         }
     }
+    if (switcher) ProfileSwitcherSheet(vm, store) { switcher = false }
 }
 
 @Composable

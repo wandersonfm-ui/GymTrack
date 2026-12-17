@@ -16,6 +16,18 @@ Tema escuro moderno; os dados do usuário ficam só no aparelho.
 | **Agenda** | Calendário mensal com a programação; marque cada dia como **Feito / Não feito / Pendente** ou marque exercício por exercício. Estatísticas do mês (feitos, faltas, aderência). |
 | **Perfil** | Dados pessoais (nome, nascimento, sexo, telefone, e-mail, academia), altura, peso, **meta de peso**, objetivo, nível de atividade e **biotipo** (ecto/meso/endomorfo, com recomendações). Calcula IMC, faixa de peso saudável, metabolismo basal e gasto diário. Histórico e gráfico de evolução do peso. |
 
+## Novidades da versão 2.0 (Android)
+
+- **11 modelos prontos**: ABC, ABCD, ABCDE, Push/Pull/Legs, Superior/Inferior, Full body iniciante, Full body 2x,
+  Glúteos e pernas, Emagrecimento em circuito, Força 5x5 e Condicionamento funcional. Ao aplicar, você escolhe os dias
+  e vê uma prévia de qual treino cai em cada dia.
+- **Sábado (e domingo) opcionais**: em *Perfil → Ajustes*, ligue ou desligue o treino aos sábados/domingos.
+  Dias desligados viram folga; a ficha fica guardada e volta se você religar.
+- **Tema claro, escuro ou do sistema** (*Ajustes → Aparência*).
+- **Vários perfis**: cada pessoa tem seus dados, fichas, agenda e pesos. Troque tocando no avatar da tela inicial ou em *Perfil*.
+- **Mover treinos entre dias**: botão *Mover para outro dia* na ficha (se o destino já tiver treino, os dois trocam)
+  e *Organizar semana* (ícone ⇅) para reordenar a semana com setas.
+
 ## Catálogo de exercícios
 
 `app/src/main/assets/exercises.json` — 75 exercícios em 11 grupos (peito, costas, ombros, bíceps, tríceps, pernas, posterior, glúteos, panturrilha, abdômen, cardio), cada um com código (ex.: `PEI-01`), aparelho, nível, mecânica, músculos e passo a passo.
