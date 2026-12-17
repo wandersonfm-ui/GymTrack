@@ -4,3 +4,5 @@ local.properties
 *.iml
 .idea/
 shots/
+app/signing/
+app/google-services.json.bak

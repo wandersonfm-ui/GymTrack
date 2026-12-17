@@ -7,8 +7,8 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.serialization.json.Json
 import java.util.UUID
 
-class Repository(context: Context) {
-    private val prefs = context.getSharedPreferences("gymtrack", Context.MODE_PRIVATE)
+class Repository(context: Context, prefsName: String = "gymtrack") {
+    private val prefs = context.getSharedPreferences(prefsName, Context.MODE_PRIVATE)
     private val json = Json { ignoreUnknownKeys = true; encodeDefaults = true }
 
     val exercises: List<Exercise> = context.assets.open("exercises.json").bufferedReader().use {
@@ -33,14 +33,27 @@ class Repository(context: Context) {
         return Store(users = listOf(first), activeId = first.id)
     }
 
-    fun updateStore(transform: (Store) -> Store) {
-        val new = transform(_store.value).let { s ->
-            if (s.users.none { it.id == s.activeId }) s.copy(activeId = s.users.first().id) else s
-        }
-        _store.value = new
-        _data.value = new.active
-        prefs.edit().putString("store", json.encodeToString(Store.serializer(), new)).apply()
+    /** Chamado a cada alteração feita no aparelho (usado pela sincronização com a nuvem). */
+    var onLocalChange: (() -> Unit)? = null
+
+    fun encode(store: Store): String = json.encodeToString(Store.serializer(), store)
+    fun decode(raw: String): Store? = runCatching { json.decodeFromString<Store>(raw) }.getOrNull()?.takeIf { it.users.isNotEmpty() }
+
+    private fun set(new: Store) {
+        val fixed = if (new.users.none { it.id == new.activeId }) new.copy(activeId = new.users.first().id) else new
+        _store.value = fixed
+        _data.value = fixed.active
+        prefs.edit().putString("store", encode(fixed)).apply()
     }
+
+    fun updateStore(transform: (Store) -> Store) {
+        val before = _store.value
+        set(transform(before))
+        if (_store.value != before) onLocalChange?.invoke()
+    }
+
+    /** Substitui os dados pelos que vieram da nuvem (sem disparar novo envio). */
+    fun applyRemote(store: Store) = set(store)
 
     /** Altera apenas o perfil ativo. */
     fun update(transform: (AppData) -> AppData) = updateStore { s ->

@@ -38,7 +38,10 @@ fun HomeScreen(
     onOpenProfile: () -> Unit,
     onOpenCatalog: () -> Unit,
     store: com.gymtrack.app.data.Store,
+    onOpenSettings: () -> Unit = {},
 ) {
+    val cloudState = vm.cloud?.state?.collectAsState()?.value
+    var bannerHidden by remember { mutableStateOf(vm.cloudBannerDismissed) }
     var switcher by remember { mutableStateOf(false) }
     val today = LocalDate.now()
     val p = data.profile
@@ -59,11 +62,34 @@ fun HomeScreen(
                 Text("$greeting${if (p.name.isNotBlank()) ", ${p.name.substringBefore(' ')}" else ""}! 💪",
                     style = MaterialTheme.typography.headlineMedium)
             }
+            if (cloudState != null) {
+                IconButton(onClick = onOpenSettings) {
+                    Icon(cloudState.statusIcon(), "Nuvem: ${cloudState.statusText()}",
+                        tint = if (cloudState.user != null) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+            }
             Box(Modifier.clip(CircleShape).clickable { switcher = true }) {
                 UserAvatar(data, store.users.indexOfFirst { it.id == data.id }, size = 48)
             }
         }
         Spacer(Modifier.height(16.dp))
+
+        if (cloudState != null && cloudState.user == null && !bannerHidden) {
+            AppCard {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Icon(Icons.Filled.Cloud, null, tint = MaterialTheme.colorScheme.primary)
+                    Spacer(Modifier.width(10.dp))
+                    Text("Guarde seus treinos na nuvem e não perca nada ao trocar de celular.",
+                        style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
+                    IconButton(onClick = { bannerHidden = true; vm.cloudBannerDismissed = true }) { Icon(Icons.Filled.Close, "Fechar") }
+                }
+                Spacer(Modifier.height(8.dp))
+                val activity = androidx.activity.compose.LocalActivity.current
+                GoogleButton({ activity?.let(vm::signIn) }, Modifier.fillMaxWidth(), enabled = cloudState.status != com.gymtrack.app.data.cloud.SyncStatus.SIGNING_IN)
+                cloudState.message?.let { Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.error, modifier = Modifier.padding(top = 6.dp)) }
+            }
+            Spacer(Modifier.height(16.dp))
+        }
 
         // Cartão de destaque
         Box(

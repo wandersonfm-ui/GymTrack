@@ -1,6 +1,10 @@
 package com.gymtrack.app.data
 
+import android.app.Activity
 import android.app.Application
+import androidx.lifecycle.viewModelScope
+import com.gymtrack.app.data.cloud.*
+import kotlinx.coroutines.launch
 import androidx.lifecycle.AndroidViewModel
 import kotlinx.coroutines.flow.StateFlow
 import java.time.LocalDate
@@ -13,6 +17,43 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     val exercises get() = repo.exercises
 
     fun exercise(code: String) = repo.exercise(code)
+
+    val photos = PhotoStore(app)
+
+    // ---------- Conta Google e nuvem ----------
+    /** null quando o app foi compilado sem o projeto Firebase (só dados locais). */
+    val cloud: CloudSync? = if (CloudConfig.isConfigured(app)) CloudSync(
+        repo, photos, FirestoreRemote(), app.getSharedPreferences("gymtrack-sync", android.content.Context.MODE_PRIVATE), viewModelScope,
+    ) else null
+
+    init {
+        repo.onLocalChange = { cloud?.onLocalChange() }
+        cloud?.let { c -> GoogleAuth.current?.let { u -> viewModelScope.launch { c.start(u.toCloudUser()) } } }
+    }
+
+    fun signIn(activity: Activity) {
+        val c = cloud ?: return
+        c.setSigningIn(true)
+        viewModelScope.launch {
+            try {
+                val u = GoogleAuth.signIn(activity)
+                c.start(u.toCloudUser())
+            } catch (e: kotlinx.coroutines.CancellationException) { throw e } catch (e: Exception) {
+                c.setSigningIn(false, (e as? GoogleAuth.SignInError)?.message ?: "Não foi possível entrar: ${e.message}")
+            }
+        }
+    }
+
+    private val syncPrefs = app.getSharedPreferences("gymtrack-sync", android.content.Context.MODE_PRIVATE)
+    var cloudBannerDismissed: Boolean
+        get() = syncPrefs.getBoolean("bannerDismissed", false)
+        set(v) = syncPrefs.edit().putBoolean("bannerDismissed", v).apply()
+
+    fun signOut() {
+        val c = cloud ?: return
+        c.signOut()
+        viewModelScope.launch { runCatching { GoogleAuth.signOut(getApplication()) } }
+    }
 
     // ---------- Perfis de usuário ----------
     fun switchUser(id: String) = repo.updateStore { it.copy(activeId = id) }
@@ -57,7 +98,6 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     fun deleteWeight(entry: WeightEntry) = repo.update { d -> d.copy(weights = d.weights - entry) }
 
     // ---------- Fotos e medidas ----------
-    val photos = PhotoStore(app)
 
     fun progressEntry(id: String?) = data.value.progress.firstOrNull { it.id == id }
 

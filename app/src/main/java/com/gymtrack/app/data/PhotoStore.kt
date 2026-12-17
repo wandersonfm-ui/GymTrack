@@ -11,8 +11,8 @@ import java.io.File
 import java.util.UUID
 
 /** Guarda as fotos de progresso no armazenamento interno do app (privado, não vai para a galeria). */
-class PhotoStore(private val context: Context) {
-    val dir: File get() = File(context.filesDir, "progress").apply { mkdirs() }
+class PhotoStore(private val context: Context, private val folder: String = "progress") {
+    val dir: File get() = File(context.filesDir, folder).apply { mkdirs() }
 
     fun file(name: String) = File(dir, name)
 
@@ -56,4 +56,28 @@ class PhotoStore(private val context: Context) {
     }
 
     fun delete(name: String) { file(name).delete() }
+
+    fun exists(name: String) = file(name).exists()
+
+    fun write(name: String, bytes: ByteArray) { file(name).writeBytes(bytes) }
+
+    fun names(): List<String> = dir.listFiles()?.map { it.name } ?: emptyList()
+
+    /** Bytes para enviar à nuvem: cada foto precisa caber num documento (< 1 MB). */
+    fun cloudBytes(name: String, limit: Int = 900_000): ByteArray? {
+        val f = file(name)
+        if (!f.exists()) return null
+        val raw = f.readBytes()
+        if (raw.size <= limit) return raw
+        var bmp = BitmapFactory.decodeByteArray(raw, 0, raw.size) ?: return null
+        var quality = 80
+        while (true) {
+            val scale = 1200f / maxOf(bmp.width, bmp.height)
+            if (scale < 1f) bmp = Bitmap.createScaledBitmap(bmp, (bmp.width * scale).toInt(), (bmp.height * scale).toInt(), true)
+            val out = java.io.ByteArrayOutputStream()
+            bmp.compress(Bitmap.CompressFormat.JPEG, quality, out)
+            if (out.size() <= limit || quality <= 40) return out.toByteArray()
+            quality -= 15
+        }
+    }
 }

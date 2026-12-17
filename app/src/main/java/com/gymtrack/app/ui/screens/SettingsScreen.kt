@@ -22,6 +22,7 @@ import com.gymtrack.app.ui.components.*
 fun SettingsScreen(vm: AppViewModel, store: Store, onBack: () -> Unit) {
     val data = store.active
     var switcher by remember { mutableStateOf(false) }
+    var signOutConfirm by remember { mutableStateOf(false) }
     Scaffold(
         topBar = {
             TopAppBar(
@@ -32,6 +33,14 @@ fun SettingsScreen(vm: AppViewModel, store: Store, onBack: () -> Unit) {
     ) { pad ->
         Column(Modifier.padding(pad).verticalScroll(rememberScrollState()).padding(horizontal = 16.dp).padding(bottom = 32.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            SectionTitle("Conta Google e nuvem")
+            val cloudState = vm.cloud?.state?.collectAsState()?.value ?: com.gymtrack.app.data.cloud.SyncState()
+            val activity = androidx.activity.compose.LocalActivity.current
+            CloudCard(
+                configured = vm.cloud != null, state = cloudState,
+                onSignIn = { activity?.let(vm::signIn) }, onSignOut = { signOutConfirm = true }, onSyncNow = { vm.cloud?.syncNow() },
+            )
+
             SectionTitle("Aparência")
             AppCard {
                 Text("Tema", style = MaterialTheme.typography.titleSmall)
@@ -80,14 +89,22 @@ fun SettingsScreen(vm: AppViewModel, store: Store, onBack: () -> Unit) {
 
             SectionTitle("Sobre")
             AppCard {
-                Text("GymTrack 2.0", style = MaterialTheme.typography.titleSmall)
+                Text("GymTrack 3.0", style = MaterialTheme.typography.titleSmall)
                 Text("${vm.exercises.size} exercícios · ${vm.templates.size} modelos prontos. Imagens e dados musculares: Free Exercise DB (domínio público). " +
-                    "Os dados ficam salvos apenas neste aparelho.",
+                    "Os dados ficam no aparelho e, com a conta Google conectada, também na nuvem (Firebase).",
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
         }
     }
     if (switcher) ProfileSwitcherSheet(vm, store) { switcher = false }
+    if (signOutConfirm) AlertDialog(
+        onDismissRequest = { signOutConfirm = false },
+        icon = { Icon(Icons.Filled.Logout, null) },
+        title = { Text("Sair da conta Google?") },
+        text = { Text("Seus dados continuam neste aparelho e na nuvem, mas as próximas alterações não serão sincronizadas até você entrar de novo.") },
+        confirmButton = { Button(onClick = { vm.signOut(); signOutConfirm = false }) { Text("Sair") } },
+        dismissButton = { TextButton(onClick = { signOutConfirm = false }) { Text("Cancelar") } },
+    )
 }
 
 @Composable

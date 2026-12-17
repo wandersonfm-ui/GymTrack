@@ -16,6 +16,18 @@ Tema escuro moderno; os dados do usuário ficam só no aparelho.
 | **Agenda** | Calendário mensal com a programação; marque cada dia como **Feito / Não feito / Pendente** ou marque exercício por exercício. Estatísticas do mês (feitos, faltas, aderência). |
 | **Perfil** | Dados pessoais (nome, nascimento, sexo, telefone, e-mail, academia), altura, peso, **meta de peso**, objetivo, nível de atividade e **biotipo** (ecto/meso/endomorfo, com recomendações). Calcula IMC, faixa de peso saudável, metabolismo basal e gasto diário. Histórico e gráfico de evolução do peso. |
 
+## Novidades da versão 3.0 (Android) — conta Google e nuvem
+
+- **Entrar com o Google** (*Perfil → Ajustes → Conta Google e nuvem*, ou pelo aviso na tela inicial).
+- Perfis, fichas, agenda, pesos, medidas, ajustes **e as fotos do corpo** ficam salvos online (Firebase / Firestore)
+  e são sincronizados automaticamente entre aparelhos, inclusive em tempo real.
+- Funciona sem internet: as alterações ficam pendentes e são enviadas quando a conexão volta.
+- No primeiro login, se a nuvem e o aparelho tiverem dados diferentes, o app pergunta qual versão manter.
+- Cada conta só acessa os próprios dados (regras em [`firestore.rules`](firestore.rules)).
+- Configuração do projeto Firebase: veja [`FIREBASE_SETUP.md`](FIREBASE_SETUP.md).
+- A chave de assinatura (`app/signing/gymtrack.keystore`) não fica no repositório: guarde uma cópia.
+  Sem ela, novas versões não instalam por cima das antigas e o login com Google para de funcionar.
+
 ## Novidades da versão 2.1 (Android)
 
 - **Fotos e medidas do corpo** (*Perfil → Fotos e medidas do corpo*): registre fotos de **frente, lado e costas**

@@ -85,6 +85,15 @@ private fun App(vm: AppViewModel) {
     fun openSheet(day: Int) { sheetDay = day; goTab("sheets") }
     fun howTo(code: String) = nav.navigate("exercise/$code")
 
+    // Primeiro login com dados na nuvem e no aparelho: perguntar qual manter
+    vm.cloud?.let { cloud ->
+        val cs by cloud.state.collectAsStateWithLifecycle()
+        cs.conflict?.let { r ->
+            com.gymtrack.app.ui.components.CloudConflictDialog(store, r, vm.repo.decode(r.store),
+                onUseCloud = { cloud.resolveConflict(true) }, onUseDevice = { cloud.resolveConflict(false) })
+        }
+    }
+
     Scaffold(
         bottomBar = {
             if (tabs.any { it.route == route }) {
@@ -104,7 +113,8 @@ private fun App(vm: AppViewModel) {
         NavHost(nav, startDestination = "home", modifier = Modifier.padding(bottom = pad.calculateBottomPadding())
             .consumeWindowInsets(PaddingValues(bottom = pad.calculateBottomPadding()))) {
             composable("home") {
-                HomeScreen(vm, data, ::howTo, ::openSheet, onOpenProfile = { goTab("profile") }, onOpenCatalog = { nav.navigate("catalog") }, store = store)
+                HomeScreen(vm, data, ::howTo, ::openSheet, onOpenProfile = { goTab("profile") }, onOpenCatalog = { nav.navigate("catalog") }, store = store,
+                    onOpenSettings = { nav.navigate("settings") })
             }
             composable("sheets") {
                 SheetsScreen(vm, data, sheetDay, onSelectDay = { sheetDay = it }, onAddExercise = { nav.navigate("picker/$it") }, onHowTo = ::howTo,
