@@ -37,6 +37,7 @@ private data class Tab(val route: String, val label: String, val icon: ImageVect
 
 private val tabs = listOf(
     Tab("home", "Início", Icons.Outlined.Home, Icons.Filled.Home),
+    Tab("train", "Treinos", Icons.Outlined.SportsGymnastics, Icons.Filled.SportsGymnastics),
     Tab("sheets", "Fichas", Icons.Outlined.FitnessCenter, Icons.Filled.FitnessCenter),
     Tab("agenda", "Agenda", Icons.Outlined.CalendarMonth, Icons.Filled.CalendarMonth),
     Tab("profile", "Perfil", Icons.Outlined.Person, Icons.Filled.Person),
@@ -114,16 +115,43 @@ private fun App(vm: AppViewModel) {
             .consumeWindowInsets(PaddingValues(bottom = pad.calculateBottomPadding()))) {
             composable("home") {
                 HomeScreen(vm, data, ::howTo, ::openSheet, onOpenProfile = { goTab("profile") }, onOpenCatalog = { nav.navigate("catalog") }, store = store,
-                    onOpenSettings = { nav.navigate("settings") })
+                    onOpenSettings = { nav.navigate("settings") },
+                    onOpenTrain = { goTab("train") },
+                    onOpenProgram = { nav.navigate("program/$it") }, onOpenWorkout = { nav.navigate("workout/$it") })
             }
             composable("sheets") {
                 SheetsScreen(vm, data, sheetDay, onSelectDay = { sheetDay = it }, onAddExercise = { nav.navigate("picker/$it") }, onHowTo = ::howTo,
-                    onOpenSettings = { nav.navigate("settings") })
+                    onOpenSettings = { nav.navigate("settings") }, onStartWorkout = { nav.navigate("workout/ficha:$it") })
             }
+            composable("train") {
+                TrainScreen(vm, data, onOpenProgram = { nav.navigate("program/$it") }, onOpenWorkout = { nav.navigate("workout/$it") },
+                    onOpenCategory = { nav.navigate("category/$it") })
+            }
+            composable("program/{id}") { e ->
+                ProgramScreen(vm, data, e.arguments?.getString("id").orEmpty(), onBack = { nav.popBackStack() },
+                    onOpenWorkout = { nav.navigate("workout/$it") })
+            }
+            composable("category/{tag}") { e ->
+                CategoryScreen(vm, data, e.arguments?.getString("tag").orEmpty(), onBack = { nav.popBackStack() },
+                    onOpenWorkout = { nav.navigate("workout/$it") })
+            }
+            composable("workout/{id}") { e ->
+                val id = e.arguments?.getString("id").orEmpty()
+                WorkoutScreen(vm, id, onBack = { nav.popBackStack() }, onStart = { nav.navigate("player/$id") }, onHowTo = ::howTo)
+            }
+            composable("player/{id}") { e ->
+                PlayerScreen(vm, data, e.arguments?.getString("id").orEmpty(), onClose = {
+                    nav.popBackStack()
+                    // volta para onde o treino foi escolhido (plano, lista, ficha)
+                    if (nav.currentBackStackEntry?.destination?.route == "workout/{id}") nav.popBackStack()
+                })
+            }
+            composable("stats") { StatsScreen(vm, data, onBack = { nav.popBackStack() }) }
             composable("agenda") { AgendaScreen(vm, data, ::howTo, ::openSheet) }
             composable("profile") {
                 ProfileScreen(vm, data, store, onOpenSettings = { nav.navigate("settings") },
-                    onOpenProgress = { nav.navigate("progress") }, onNewProgress = { nav.navigate("progress/edit") })
+                    onOpenProgress = { nav.navigate("progress") }, onNewProgress = { nav.navigate("progress/edit") },
+                    onOpenStats = { nav.navigate("stats") })
             }
             composable("progress") {
                 ProgressScreen(vm, data, onBack = { nav.popBackStack() },

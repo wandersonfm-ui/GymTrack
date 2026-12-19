@@ -32,7 +32,7 @@ private fun String.toF() = replace(',', '.').toFloatOrNull()
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
-fun ProfileScreen(vm: AppViewModel, data: AppData, store: Store, onOpenSettings: () -> Unit, onOpenProgress: () -> Unit = {}, onNewProgress: () -> Unit = {}) {
+fun ProfileScreen(vm: AppViewModel, data: AppData, store: Store, onOpenSettings: () -> Unit, onOpenProgress: () -> Unit = {}, onNewProgress: () -> Unit = {}, onOpenStats: () -> Unit = {}) {
     var switcher by remember { mutableStateOf(false) }
     val p = data.profile
     var name by remember(p) { mutableStateOf(p.name) }
@@ -102,6 +102,7 @@ fun ProfileScreen(vm: AppViewModel, data: AppData, store: Store, onOpenSettings:
                 }
             }
 
+            JourneyProfileSection(vm, data, onOpenStats)
             SectionTitle("Dados pessoais")
             AppCard {
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {

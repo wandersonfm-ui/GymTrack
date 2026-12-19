@@ -16,6 +16,25 @@ Tema escuro moderno; os dados do usuário ficam só no aparelho.
 | **Agenda** | Calendário mensal com a programação; marque cada dia como **Feito / Não feito / Pendente** ou marque exercício por exercício. Estatísticas do mês (feitos, faltas, aderência). |
 | **Perfil** | Dados pessoais (nome, nascimento, sexo, telefone, e-mail, academia), altura, peso, **meta de peso**, objetivo, nível de atividade e **biotipo** (ecto/meso/endomorfo, com recomendações). Calcula IMC, faixa de peso saudável, metabolismo basal e gasto diário. Histórico e gráfico de evolução do peso. |
 
+## Novidades da versão 4.0 (Android) — treinos guiados, casa e academia
+
+- **Nova aba Treinos** com seletor **Casa / Academia**:
+  - **Planos por objetivo** (perda de peso, ganho muscular, pilates, barriga, primeiros passos, alongamento,
+    força, corpo inteiro…): 2 a 6 semanas, com progressão semanal automática (mais tempo e mais repetições).
+    Cartão "Seu plano" com *Semana X de N*, dias concluídos e botão para o próximo dia.
+  - **Áreas de foco** (barriga, braços, glúteos, pernas, peito, costas) e **categorias**
+    (corpo inteiro, HIIT e cardio, força, alongamento, pilates, sem equipamento, halteres, kettlebell).
+  - **Treino em casa**: 34 novos exercícios de peso corporal, kettlebell, pilates e alongamento
+    (53 exercícios marcados como "em casa"); ~20 treinos rápidos em casa e 14 na academia.
+- **Player de treino guiado**: contagem "Prepare-se", cronômetro grande para exercícios por tempo,
+  "Série concluída" para exercícios por repetição (com carga), descanso com anel de contagem, +20 s / Pular,
+  prévia do próximo exercício, barra de progresso por segmentos, calorias estimadas, bipes e voz em português,
+  tela sempre acesa e resumo ao final.
+- **Fichas**: botão **Iniciar treino** transforma a ficha do dia em treino guiado (e marca o dia como feito).
+- **Estatísticas e conquistas** (*Perfil → Minha jornada*): calorias, treinos, horas, sequência,
+  minutos por dia da semana, histórico de treinos, **14 medalhas** e botão de compartilhar.
+- **Visual novo**: azul e marinho com gradientes, fonte Poppins nos títulos, cartões com imagens dos exercícios.
+
 ## Novidades da versão 3.0 (Android) — conta Google e nuvem
 
 - **Entrar com o Google** (*Perfil → Ajustes → Conta Google e nuvem*, ou pelo aviso na tela inicial).

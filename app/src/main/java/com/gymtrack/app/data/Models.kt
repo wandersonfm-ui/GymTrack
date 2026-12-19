@@ -19,6 +19,14 @@ data class Exercise(
     val images: List<String>,
     val defaultSets: Int,
     val defaultReps: Int,
+    /** Tipo de equipamento (ex.: "Sem equipamento", "Halteres", "Máquina"). */
+    val equipmentType: String = "",
+    /** Pode ser feito em casa. */
+    val home: Boolean = false,
+    /** Força, Alongamento, Pliometria, Cardio. */
+    val category: String = "",
+    /** Feito por tempo: repetições = segundos. */
+    val timed: Boolean = false,
 ) {
     val imageUrls: List<String>
         get() = images.map { "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/$it" }
@@ -107,6 +115,29 @@ enum class Metric(val label: String, val unit: String, val get: (ProgressEntry) 
     FAT("% gordura", "%", { it.bodyFat }),
 }
 
+/** Um treino realizado (pelo player de treino guiado). */
+@Serializable
+data class WorkoutSession(
+    val id: String,
+    val date: String,
+    val title: String,
+    val durationSec: Int,
+    val kcal: Int,
+    val exercises: Int,
+    val place: String = "Academia",
+    /** "programa", "rapido", "ficha" */
+    val source: String = "rapido",
+)
+
+/** Plano (programa de várias semanas) em andamento. */
+@Serializable
+data class ProgramProgress(
+    val programId: String,
+    val startDate: String,
+    /** Índices (0..) dos dias concluídos. */
+    val done: Set<Int> = emptySet(),
+)
+
 /** Dados de um perfil de usuário. */
 @Serializable
 data class AppData(
@@ -118,6 +149,10 @@ data class AppData(
     val trainSaturday: Boolean = true,
     val trainSunday: Boolean = false,
     val progress: List<ProgressEntry> = emptyList(),
+    /** "Casa" ou "Academia": onde prefere treinar. */
+    val trainPlace: String = "Academia",
+    val program: ProgramProgress? = null,
+    val sessions: List<WorkoutSession> = emptyList(),
 ) {
     fun isTrainingDay(day: Int): Boolean = when (day) { 6 -> trainSaturday; 7 -> trainSunday; else -> true }
 

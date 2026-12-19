@@ -26,7 +26,11 @@
    "Barbell_Bench_Press_-_Medium_Grip/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Barra",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PEI-02",
@@ -55,7 +59,11 @@
    "Barbell_Incline_Bench_Press_-_Medium_Grip/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Barra",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PEI-03",
@@ -84,7 +92,11 @@
    "Dumbbell_Bench_Press/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Halteres",
+  "home": true,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PEI-04",
@@ -112,7 +124,11 @@
    "Incline_Dumbbell_Flyes/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Halteres",
+  "home": true,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PEI-05",
@@ -138,7 +154,11 @@
    "Butterfly/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PEI-06",
@@ -166,7 +186,11 @@
    "Cable_Crossover/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Polia",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PEI-07",
@@ -195,7 +219,11 @@
    "Leverage_Chest_Press/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PEI-08",
@@ -224,7 +252,11 @@
    "Decline_Barbell_Bench_Press/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Barra",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PEI-09",
@@ -253,7 +285,11 @@
    "Pushups/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PEI-10",
@@ -282,7 +318,11 @@
    "Smith_Machine_Incline_Bench_Press/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "COS-01",
@@ -312,7 +352,11 @@
    "Wide-Grip_Lat_Pulldown/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Polia",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "COS-02",
@@ -342,7 +386,11 @@
    "Close-Grip_Front_Lat_Pulldown/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Polia",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "COS-03",
@@ -372,7 +420,11 @@
    "Seated_Cable_Rows/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Polia",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "COS-04",
@@ -402,7 +454,11 @@
    "Bent_Over_Barbell_Row/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Barra",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "COS-05",
@@ -432,7 +488,11 @@
    "One-Arm_Dumbbell_Row/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Halteres",
+  "home": true,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "COS-06",
@@ -461,7 +521,11 @@
    "Pullups/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Sem equipamento",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "COS-07",
@@ -490,7 +554,11 @@
    "T-Bar_Row_with_Handle/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Barra",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "COS-08",
@@ -516,7 +584,11 @@
    "Rope_Straight-Arm_Pulldown/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Polia",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "COS-09",
@@ -544,7 +616,11 @@
    "Leverage_High_Row/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "COS-10",
@@ -573,7 +649,11 @@
    "Hyperextensions_Back_Extensions/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Outro",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "OMB-01",
@@ -601,7 +681,11 @@
    "Dumbbell_Shoulder_Press/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Halteres",
+  "home": true,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "OMB-02",
@@ -629,7 +713,11 @@
    "Machine_Shoulder_Military_Press/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "OMB-03",
@@ -655,7 +743,11 @@
    "Side_Lateral_Raise/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Halteres",
+  "home": true,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "OMB-04",
@@ -681,7 +773,11 @@
    "Front_Dumbbell_Raise/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Halteres",
+  "home": true,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "OMB-05",
@@ -707,7 +803,11 @@
    "Reverse_Machine_Flyes/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "OMB-06",
@@ -735,7 +835,11 @@
    "Arnold_Dumbbell_Press/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Halteres",
+  "home": true,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "OMB-07",
@@ -763,7 +867,11 @@
    "Face_Pull/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Polia",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "OMB-08",
@@ -791,7 +899,11 @@
    "Upright_Barbell_Row/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Barra",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "OMB-09",
@@ -817,7 +929,11 @@
    "Barbell_Shrug/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Barra",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "OMB-10",
@@ -845,7 +961,11 @@
    "Standing_Military_Press/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Barra",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "BIC-01",
@@ -873,7 +993,11 @@
    "Barbell_Curl/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Barra",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "BIC-02",
@@ -901,7 +1025,11 @@
    "Dumbbell_Alternate_Bicep_Curl/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Halteres",
+  "home": true,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "BIC-03",
@@ -927,7 +1055,11 @@
    "Hammer_Curls/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Halteres",
+  "home": true,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "BIC-04",
@@ -953,7 +1085,11 @@
    "Preacher_Curl/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Barra",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "BIC-05",
@@ -981,7 +1117,11 @@
    "Concentration_Curls/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Halteres",
+  "home": true,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "BIC-06",
@@ -1007,7 +1147,11 @@
    "Standing_Biceps_Cable_Curl/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Polia",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "BIC-07",
@@ -1033,7 +1177,11 @@
    "Machine_Bicep_Curl/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "TRI-01",
@@ -1059,7 +1207,11 @@
    "Triceps_Pushdown/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Polia",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "TRI-02",
@@ -1085,7 +1237,11 @@
    "Triceps_Pushdown_-_Rope_Attachment/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Polia",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "TRI-03",
@@ -1113,7 +1269,11 @@
    "EZ-Bar_Skullcrusher/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Barra W",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "TRI-04",
@@ -1139,7 +1299,11 @@
    "Standing_Dumbbell_Triceps_Extension/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Halteres",
+  "home": true,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "TRI-05",
@@ -1168,7 +1332,11 @@
    "Bench_Dips/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "TRI-06",
@@ -1197,7 +1365,11 @@
    "Dips_-_Triceps_Version/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Sem equipamento",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "TRI-07",
@@ -1223,7 +1395,11 @@
    "Machine_Triceps_Extension/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PER-01",
@@ -1254,7 +1430,11 @@
    "Barbell_Squat/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Barra",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PER-02",
@@ -1284,7 +1464,11 @@
    "Leg_Press/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PER-03",
@@ -1310,7 +1494,11 @@
    "Leg_Extensions/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PER-04",
@@ -1340,7 +1528,11 @@
    "Hack_Squat/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PER-05",
@@ -1371,7 +1563,11 @@
    "Smith_Machine_Squat/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PER-06",
@@ -1401,7 +1597,11 @@
    "Dumbbell_Lunges/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Halteres",
+  "home": true,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PER-07",
@@ -1430,7 +1630,11 @@
    "Split_Squat_with_Dumbbells/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Halteres",
+  "home": true,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PER-08",
@@ -1461,7 +1665,11 @@
    "Goblet_Squat/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Kettlebell",
+  "home": true,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "POS-01",
@@ -1487,7 +1695,11 @@
    "Lying_Leg_Curls/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "POS-02",
@@ -1513,7 +1725,11 @@
    "Seated_Leg_Curl/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "POS-03",
@@ -1542,7 +1758,11 @@
    "Stiff-Legged_Barbell_Deadlift/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Barra",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "POS-04",
@@ -1572,7 +1792,11 @@
    "Romanian_Deadlift/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Barra",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "POS-05",
@@ -1607,7 +1831,11 @@
    "Barbell_Deadlift/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Barra",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "POS-06",
@@ -1633,7 +1861,11 @@
    "Standing_Leg_Curl/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "GLU-01",
@@ -1662,7 +1894,11 @@
    "Barbell_Hip_Thrust/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Barra",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "GLU-02",
@@ -1690,7 +1926,11 @@
    "Thigh_Abductor/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "GLU-03",
@@ -1719,7 +1959,11 @@
    "Thigh_Adductor/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "GLU-04",
@@ -1747,7 +1991,11 @@
    "One-Legged_Cable_Kickback/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Polia",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "GLU-05",
@@ -1781,7 +2029,11 @@
    "Sumo_Deadlift/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Barra",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PAN-01",
@@ -1807,7 +2059,11 @@
    "Standing_Calf_Raises/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PAN-02",
@@ -1833,7 +2089,11 @@
    "Seated_Calf_Raise/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "PAN-03",
@@ -1859,7 +2119,11 @@
    "Calf_Press_On_The_Leg_Press_Machine/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 12
+  "defaultReps": 12,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "ABD-01",
@@ -1885,7 +2149,11 @@
    "Crunches/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 15
+  "defaultReps": 15,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "ABD-02",
@@ -1911,7 +2179,11 @@
    "Plank/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 15
+  "defaultReps": 30,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": true
  },
  {
   "code": "ABD-03",
@@ -1937,7 +2209,11 @@
    "Hanging_Leg_Raise/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 15
+  "defaultReps": 15,
+  "equipmentType": "Sem equipamento",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "ABD-04",
@@ -1963,7 +2239,11 @@
    "Cable_Crunch/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 15
+  "defaultReps": 15,
+  "equipmentType": "Polia",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "ABD-05",
@@ -1989,7 +2269,11 @@
    "Ab_Crunch_Machine/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 15
+  "defaultReps": 15,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "ABD-06",
@@ -2017,7 +2301,11 @@
    "Russian_Twist/1.jpg"
   ],
   "defaultSets": 3,
-  "defaultReps": 15
+  "defaultReps": 15,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": false
  },
  {
   "code": "CAR-01",
@@ -2047,7 +2335,11 @@
    "Running_Treadmill/1.jpg"
   ],
   "defaultSets": 1,
-  "defaultReps": 20
+  "defaultReps": 20,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Cardio",
+  "timed": false
  },
  {
   "code": "CAR-02",
@@ -2077,7 +2369,11 @@
    "Bicycling_Stationary/1.jpg"
   ],
   "defaultSets": 1,
-  "defaultReps": 20
+  "defaultReps": 20,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Cardio",
+  "timed": false
  },
  {
   "code": "CAR-03",
@@ -2107,7 +2403,11 @@
    "Elliptical_Trainer/1.jpg"
   ],
   "defaultSets": 1,
-  "defaultReps": 20
+  "defaultReps": 20,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Cardio",
+  "timed": false
  },
  {
   "code": "CAR-04",
@@ -2137,7 +2437,11 @@
    "Step_Mill/1.jpg"
   ],
   "defaultSets": 1,
-  "defaultReps": 20
+  "defaultReps": 20,
+  "equipmentType": "Máquina",
+  "home": false,
+  "category": "Cardio",
+  "timed": false
  },
  {
   "code": "CAR-05",
@@ -2164,6 +2468,1109 @@
   "tip": "Priorize técnica e conforto; nas repetições, informe os minutos.",
   "images": [],
   "defaultSets": 1,
-  "defaultReps": 20
+  "defaultReps": 20,
+  "equipmentType": "Outro",
+  "home": false,
+  "category": "Cardio",
+  "timed": false
+ },
+ {
+  "code": "CS-01",
+  "sourceId": "Bodyweight_Squat",
+  "name": "Agachamento livre",
+  "equipment": "Sem equipamento",
+  "group": "Pernas",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [
+   "Glúteos",
+   "Posteriores da coxa"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Fique em pé com os pés na largura dos ombros e os braços à frente.",
+   "Leve o quadril para trás e para baixo, como se fosse sentar.",
+   "Desça até as coxas ficarem paralelas ao chão, com o peito aberto.",
+   "Suba empurrando o chão com os calcanhares."
+  ],
+  "tip": "Joelhos acompanham a direção dos pés.",
+  "images": [
+   "Bodyweight_Squat/0.jpg",
+   "Bodyweight_Squat/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": false
+ },
+ {
+  "code": "CS-02",
+  "sourceId": "Freehand_Jump_Squat",
+  "name": "Agachamento com salto",
+  "equipment": "Sem equipamento",
+  "group": "Pernas",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas",
+   "Glúteos",
+   "Posteriores da coxa"
+  ],
+  "level": "Intermediário",
+  "mechanic": "Composto",
+  "steps": [
+   "Comece em posição de agachamento.",
+   "Salte para cima o mais alto que conseguir, estendendo o corpo.",
+   "Aterrisse suavemente, já descendo para o próximo agachamento.",
+   "Mantenha o ritmo constante."
+  ],
+  "tip": "Aterrisse na ponta dos pés e amorteça com os joelhos.",
+  "images": [
+   "Freehand_Jump_Squat/0.jpg",
+   "Freehand_Jump_Squat/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": false
+ },
+ {
+  "code": "CS-03",
+  "sourceId": "Bodyweight_Walking_Lunge",
+  "name": "Afundo alternado",
+  "equipment": "Sem equipamento",
+  "group": "Pernas",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas",
+   "Glúteos",
+   "Posteriores da coxa"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Em pé, dê um passo largo à frente.",
+   "Desça até os dois joelhos formarem 90°.",
+   "Empurre com a perna da frente e volte (ou avance) com a outra.",
+   "Alterne as pernas."
+  ],
+  "tip": "Tronco ereto e joelho da frente sem passar muito da ponta do pé.",
+  "images": [
+   "Bodyweight_Walking_Lunge/0.jpg",
+   "Bodyweight_Walking_Lunge/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": false
+ },
+ {
+  "code": "CS-04",
+  "sourceId": "Split_Squats",
+  "name": "Afundo estático",
+  "equipment": "Sem equipamento",
+  "group": "Pernas",
+  "primaryMuscles": [
+   "Posteriores da coxa"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas",
+   "Glúteos",
+   "Quadríceps"
+  ],
+  "level": "Intermediário",
+  "mechanic": "Composto",
+  "steps": [
+   "Fique com uma perna à frente e outra atrás, pés afastados.",
+   "Desça o joelho de trás em direção ao chão.",
+   "Suba sem mudar os pés de lugar.",
+   "Faça todas as repetições e troque de perna."
+  ],
+  "tip": "Mantenha o peso na perna da frente.",
+  "images": [
+   "Split_Squats/0.jpg",
+   "Split_Squats/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Alongamento",
+  "timed": false
+ },
+ {
+  "code": "CS-05",
+  "sourceId": "Butt_Lift_Bridge",
+  "name": "Elevação pélvica",
+  "equipment": "Sem equipamento",
+  "group": "Glúteos",
+  "primaryMuscles": [
+   "Glúteos"
+  ],
+  "secondaryMuscles": [
+   "Posteriores da coxa"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Deite de barriga para cima com os joelhos flexionados e pés no chão.",
+   "Contraia os glúteos e eleve o quadril.",
+   "Forme uma linha reta dos ombros aos joelhos.",
+   "Desça devagar sem encostar totalmente."
+  ],
+  "tip": "Segure 1 segundo no topo apertando os glúteos.",
+  "images": [
+   "Butt_Lift_Bridge/0.jpg",
+   "Butt_Lift_Bridge/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": false
+ },
+ {
+  "code": "CS-06",
+  "sourceId": "Single_Leg_Glute_Bridge",
+  "name": "Elevação pélvica unilateral",
+  "equipment": "Sem equipamento",
+  "group": "Glúteos",
+  "primaryMuscles": [
+   "Glúteos"
+  ],
+  "secondaryMuscles": [
+   "Posteriores da coxa"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Deite com um pé no chão e a outra perna estendida no ar.",
+   "Eleve o quadril empurrando com o calcanhar apoiado.",
+   "Mantenha o quadril alinhado, sem girar.",
+   "Desça devagar e troque de lado na série seguinte."
+  ],
+  "tip": "Versão mais difícil da elevação pélvica.",
+  "images": [
+   "Single_Leg_Glute_Bridge/0.jpg",
+   "Single_Leg_Glute_Bridge/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": false
+ },
+ {
+  "code": "CS-07",
+  "sourceId": "Glute_Kickback",
+  "name": "Coice de glúteo no solo",
+  "equipment": "Sem equipamento",
+  "group": "Glúteos",
+  "primaryMuscles": [
+   "Glúteos"
+  ],
+  "secondaryMuscles": [
+   "Posteriores da coxa"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Fique em quatro apoios, mãos sob os ombros.",
+   "Com o joelho flexionado, empurre um pé em direção ao teto.",
+   "Contraia o glúteo no alto sem arquear a lombar.",
+   "Volte e repita; depois troque de perna."
+  ],
+  "tip": "Movimento controlado, sem balanço.",
+  "images": [
+   "Glute_Kickback/0.jpg",
+   "Glute_Kickback/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": false
+ },
+ {
+  "code": "CS-08",
+  "sourceId": "Step-up_with_Knee_Raise",
+  "name": "Subida no degrau com joelho",
+  "equipment": "Degrau / cadeira firme",
+  "group": "Glúteos",
+  "primaryMuscles": [
+   "Glúteos"
+  ],
+  "secondaryMuscles": [
+   "Posteriores da coxa",
+   "Quadríceps"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Fique de frente para um degrau ou banco firme.",
+   "Suba com uma perna e eleve o joelho da outra.",
+   "Desça com controle.",
+   "Alterne as pernas."
+  ],
+  "tip": "Use um apoio estável e da altura do joelho.",
+  "images": [
+   "Step-up_with_Knee_Raise/0.jpg",
+   "Step-up_with_Knee_Raise/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": false
+ },
+ {
+  "code": "CS-09",
+  "sourceId": "Incline_Push-Up",
+  "name": "Flexão inclinada",
+  "equipment": "Sofá / banco",
+  "group": "Peito",
+  "primaryMuscles": [
+   "Peitoral"
+  ],
+  "secondaryMuscles": [
+   "Ombros (deltoides)",
+   "Tríceps"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Apoie as mãos num sofá, banco ou mesa firme.",
+   "Corpo reto, dos ombros aos calcanhares.",
+   "Desça o peito até perto do apoio.",
+   "Empurre de volta estendendo os braços."
+  ],
+  "tip": "Ótima para iniciantes; quanto mais alto o apoio, mais fácil.",
+  "images": [
+   "Incline_Push-Up/0.jpg",
+   "Incline_Push-Up/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": false
+ },
+ {
+  "code": "CS-10",
+  "sourceId": "Push-Ups_-_Close_Triceps_Position",
+  "name": "Flexão fechada",
+  "equipment": "Sem equipamento",
+  "group": "Tríceps",
+  "primaryMuscles": [
+   "Tríceps"
+  ],
+  "secondaryMuscles": [
+   "Peitoral",
+   "Ombros (deltoides)"
+  ],
+  "level": "Intermediário",
+  "mechanic": "Composto",
+  "steps": [
+   "Em posição de flexão, mãos próximas sob o peito.",
+   "Desça mantendo os cotovelos junto ao corpo.",
+   "Empurre de volta até estender os braços.",
+   "Se precisar, apoie os joelhos."
+  ],
+  "tip": "Foco no tríceps.",
+  "images": [
+   "Push-Ups_-_Close_Triceps_Position/0.jpg",
+   "Push-Ups_-_Close_Triceps_Position/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": false
+ },
+ {
+  "code": "CS-11",
+  "sourceId": "Side_Bridge",
+  "name": "Prancha lateral",
+  "equipment": "Sem equipamento",
+  "group": "Abdômen",
+  "primaryMuscles": [
+   "Abdômen"
+  ],
+  "secondaryMuscles": [
+   "Ombros (deltoides)"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Deite de lado apoiado no antebraço.",
+   "Eleve o quadril formando uma linha reta.",
+   "Segure a posição respirando normalmente.",
+   "Troque de lado."
+  ],
+  "tip": "Não deixe o quadril cair.",
+  "images": [
+   "Side_Bridge/0.jpg",
+   "Side_Bridge/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 30,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": true
+ },
+ {
+  "code": "CS-12",
+  "sourceId": "Air_Bike",
+  "name": "Abdominal bicicleta",
+  "equipment": "Sem equipamento",
+  "group": "Abdômen",
+  "primaryMuscles": [
+   "Abdômen"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Deite de costas com as mãos atrás da cabeça.",
+   "Leve um cotovelo em direção ao joelho oposto.",
+   "Estenda a outra perna ao mesmo tempo.",
+   "Alterne os lados como se pedalasse."
+  ],
+  "tip": "Movimento controlado, sem puxar o pescoço.",
+  "images": [
+   "Air_Bike/0.jpg",
+   "Air_Bike/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": false
+ },
+ {
+  "code": "CS-13",
+  "sourceId": "Reverse_Crunch",
+  "name": "Abdominal infra",
+  "equipment": "Sem equipamento",
+  "group": "Abdômen",
+  "primaryMuscles": [
+   "Abdômen"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Deite de costas com os joelhos flexionados no ar.",
+   "Leve os joelhos em direção ao peito, tirando o quadril do chão.",
+   "Volte devagar.",
+   "Mantenha os braços apoiados ao lado do corpo."
+  ],
+  "tip": "Foco na parte inferior do abdômen.",
+  "images": [
+   "Reverse_Crunch/0.jpg",
+   "Reverse_Crunch/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": false
+ },
+ {
+  "code": "CS-14",
+  "sourceId": "Flutter_Kicks",
+  "name": "Tesoura de pernas",
+  "equipment": "Sem equipamento",
+  "group": "Abdômen",
+  "primaryMuscles": [
+   "Glúteos"
+  ],
+  "secondaryMuscles": [
+   "Posteriores da coxa"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Deite de costas com as mãos sob o quadril.",
+   "Eleve as pernas estendidas um pouco do chão.",
+   "Alterne pequenos chutes para cima e para baixo.",
+   "Mantenha a lombar apoiada."
+  ],
+  "tip": "Quanto mais baixas as pernas, mais difícil.",
+  "images": [
+   "Flutter_Kicks/0.jpg",
+   "Flutter_Kicks/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 30,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": true
+ },
+ {
+  "code": "CS-15",
+  "sourceId": "Dead_Bug",
+  "name": "Dead bug",
+  "equipment": "Sem equipamento",
+  "group": "Abdômen",
+  "primaryMuscles": [
+   "Abdômen"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Deite de costas com braços para cima e joelhos a 90°.",
+   "Estenda um braço e a perna oposta, aproximando do chão.",
+   "Volte ao centro.",
+   "Alterne os lados."
+  ],
+  "tip": "Lombar sempre encostada no chão.",
+  "images": [
+   "Dead_Bug/0.jpg",
+   "Dead_Bug/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": false
+ },
+ {
+  "code": "CS-16",
+  "sourceId": "Bent-Knee_Hip_Raise",
+  "name": "Elevação de quadril (abdominal)",
+  "equipment": "Sem equipamento",
+  "group": "Abdômen",
+  "primaryMuscles": [
+   "Abdômen"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Deite de costas com joelhos flexionados e pés no ar.",
+   "Contraia o abdômen e eleve o quadril do chão.",
+   "Desça devagar.",
+   "Evite usar impulso."
+  ],
+  "tip": "Expire ao subir.",
+  "images": [
+   "Bent-Knee_Hip_Raise/0.jpg",
+   "Bent-Knee_Hip_Raise/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Força",
+  "timed": false
+ },
+ {
+  "code": "CS-17",
+  "sourceId": "Mountain_Climbers",
+  "name": "Escalador",
+  "equipment": "Sem equipamento",
+  "group": "Cardio",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [
+   "Peitoral",
+   "Posteriores da coxa",
+   "Ombros (deltoides)"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Fique em posição de prancha alta.",
+   "Leve um joelho em direção ao peito.",
+   "Troque as pernas rapidamente.",
+   "Mantenha o quadril baixo e o abdômen firme."
+  ],
+  "tip": "Ritmo forte para elevar os batimentos.",
+  "images": [
+   "Mountain_Climbers/0.jpg",
+   "Mountain_Climbers/1.jpg"
+  ],
+  "defaultSets": 1,
+  "defaultReps": 30,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Pliometria",
+  "timed": true
+ },
+ {
+  "code": "CS-18",
+  "sourceId": "Star_Jump",
+  "name": "Polichinelo",
+  "equipment": "Sem equipamento",
+  "group": "Cardio",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas",
+   "Glúteos",
+   "Posteriores da coxa",
+   "Ombros (deltoides)"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Em pé, pés juntos e braços ao lado do corpo.",
+   "Salte abrindo pernas e braços.",
+   "Salte de volta à posição inicial.",
+   "Mantenha um ritmo contínuo."
+  ],
+  "tip": "Aterrisse na ponta dos pés.",
+  "images": [
+   "Star_Jump/0.jpg",
+   "Star_Jump/1.jpg"
+  ],
+  "defaultSets": 1,
+  "defaultReps": 30,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Pliometria",
+  "timed": true
+ },
+ {
+  "code": "CS-19",
+  "sourceId": "Burpees",
+  "name": "Burpee",
+  "equipment": "Sem equipamento",
+  "group": "Cardio",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [
+   "Peitoral",
+   "Ombros (deltoides)",
+   "Abdômen",
+   "Posteriores da coxa",
+   "Panturrilhas"
+  ],
+  "level": "Intermediário",
+  "mechanic": "Composto",
+  "steps": [
+   "Agache e apoie as mãos no chão.",
+   "Jogue os pés para trás em prancha.",
+   "Volte os pés para perto das mãos.",
+   "Salte para cima com os braços estendidos."
+  ],
+  "tip": "Versão leve: sem o salto e sem jogar os pés de uma vez.",
+  "images": [],
+  "defaultSets": 1,
+  "defaultReps": 30,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Cardio",
+  "timed": true
+ },
+ {
+  "code": "CS-20",
+  "sourceId": "Fast_Skipping",
+  "name": "Skipping (corrida parada)",
+  "equipment": "Sem equipamento",
+  "group": "Cardio",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [
+   "Abdutores",
+   "Adutores",
+   "Panturrilhas",
+   "Glúteos",
+   "Posteriores da coxa"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Corra no lugar elevando os joelhos.",
+   "Movimente os braços junto.",
+   "Fique na ponta dos pés.",
+   "Mantenha o ritmo rápido."
+  ],
+  "tip": "Ótimo para aquecer.",
+  "images": [
+   "Fast_Skipping/0.jpg",
+   "Fast_Skipping/1.jpg"
+  ],
+  "defaultSets": 1,
+  "defaultReps": 30,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Pliometria",
+  "timed": true
+ },
+ {
+  "code": "CS-21",
+  "sourceId": "Scissors_Jump",
+  "name": "Salto tesoura",
+  "equipment": "Sem equipamento",
+  "group": "Cardio",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [
+   "Glúteos",
+   "Posteriores da coxa"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Fique em posição de afundo.",
+   "Salte trocando as pernas no ar.",
+   "Aterrisse em afundo com a outra perna à frente.",
+   "Repita alternando."
+  ],
+  "tip": "Aterrisse suavemente.",
+  "images": [
+   "Scissors_Jump/0.jpg",
+   "Scissors_Jump/1.jpg"
+  ],
+  "defaultSets": 1,
+  "defaultReps": 30,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Pliometria",
+  "timed": true
+ },
+ {
+  "code": "CS-22",
+  "sourceId": "Superman",
+  "name": "Super-homem",
+  "equipment": "Sem equipamento",
+  "group": "Costas",
+  "primaryMuscles": [
+   "Lombar"
+  ],
+  "secondaryMuscles": [
+   "Glúteos",
+   "Posteriores da coxa"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Deite de barriga para baixo com braços estendidos à frente.",
+   "Eleve braços, peito e pernas ao mesmo tempo.",
+   "Segure 1–2 segundos.",
+   "Desça devagar."
+  ],
+  "tip": "Fortalece a lombar e melhora a postura.",
+  "images": [
+   "Superman/0.jpg",
+   "Superman/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Alongamento",
+  "timed": false
+ },
+ {
+  "code": "CS-23",
+  "sourceId": "One-Arm_Kettlebell_Swings",
+  "name": "Swing com kettlebell",
+  "equipment": "Kettlebell",
+  "group": "Posterior",
+  "primaryMuscles": [
+   "Posteriores da coxa"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas",
+   "Glúteos",
+   "Lombar",
+   "Ombros (deltoides)"
+  ],
+  "level": "Intermediário",
+  "mechanic": "Composto",
+  "steps": [
+   "Pés afastados, segure o kettlebell com uma ou duas mãos.",
+   "Leve o peso entre as pernas jogando o quadril para trás.",
+   "Projete o quadril à frente, levando o peso até a altura do peito.",
+   "Deixe o peso voltar e repita."
+  ],
+  "tip": "A força vem do quadril, não dos braços.",
+  "images": [
+   "One-Arm_Kettlebell_Swings/0.jpg",
+   "One-Arm_Kettlebell_Swings/1.jpg"
+  ],
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "equipmentType": "Kettlebell",
+  "home": true,
+  "category": "Força",
+  "timed": false
+ },
+ {
+  "code": "ALO-01",
+  "sourceId": "Cat_Stretch",
+  "name": "Gato-vaca",
+  "equipment": "Colchonete",
+  "group": "Alongamento",
+  "primaryMuscles": [
+   "Lombar"
+  ],
+  "secondaryMuscles": [
+   "Meio das costas",
+   "Trapézio"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Fique em quatro apoios.",
+   "Arredonde as costas olhando para o umbigo.",
+   "Depois arqueie suavemente olhando para frente.",
+   "Alterne devagar, acompanhando a respiração."
+  ],
+  "tip": "Mobiliza toda a coluna.",
+  "images": [
+   "Cat_Stretch/0.jpg",
+   "Cat_Stretch/1.jpg"
+  ],
+  "defaultSets": 1,
+  "defaultReps": 30,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Alongamento",
+  "timed": true
+ },
+ {
+  "code": "ALO-02",
+  "sourceId": "Childs_Pose",
+  "name": "Postura da criança",
+  "equipment": "Colchonete",
+  "group": "Alongamento",
+  "primaryMuscles": [
+   "Lombar"
+  ],
+  "secondaryMuscles": [
+   "Glúteos",
+   "Meio das costas"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Ajoelhe e sente sobre os calcanhares.",
+   "Leve o tronco à frente com os braços estendidos.",
+   "Apoie a testa no chão.",
+   "Respire fundo e relaxe."
+  ],
+  "tip": "Ótima para relaxar a lombar.",
+  "images": [
+   "Childs_Pose/0.jpg",
+   "Childs_Pose/1.jpg"
+  ],
+  "defaultSets": 1,
+  "defaultReps": 30,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Alongamento",
+  "timed": true
+ },
+ {
+  "code": "ALO-03",
+  "sourceId": "Worlds_Greatest_Stretch",
+  "name": "Alongamento completo",
+  "equipment": "Sem equipamento",
+  "group": "Alongamento",
+  "primaryMuscles": [
+   "Posteriores da coxa"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas",
+   "Glúteos",
+   "Quadríceps"
+  ],
+  "level": "Intermediário",
+  "mechanic": "Composto",
+  "steps": [
+   "Dê um passo à frente em afundo profundo.",
+   "Apoie a mão do mesmo lado no chão.",
+   "Gire o tronco abrindo o outro braço para o teto.",
+   "Volte e troque de lado."
+  ],
+  "tip": "Alonga quadril, posterior e tronco ao mesmo tempo.",
+  "images": [
+   "Worlds_Greatest_Stretch/0.jpg",
+   "Worlds_Greatest_Stretch/1.jpg"
+  ],
+  "defaultSets": 1,
+  "defaultReps": 30,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Alongamento",
+  "timed": true
+ },
+ {
+  "code": "ALO-04",
+  "sourceId": "Runners_Stretch",
+  "name": "Alongamento de posteriores",
+  "equipment": "Sem equipamento",
+  "group": "Alongamento",
+  "primaryMuscles": [
+   "Posteriores da coxa"
+  ],
+  "secondaryMuscles": [
+   "Panturrilhas"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Com uma perna à frente estendida, apoie as mãos no chão.",
+   "Leve o quadril para trás.",
+   "Sinta alongar a parte de trás da coxa.",
+   "Troque de lado."
+  ],
+  "tip": "Não force além do confortável.",
+  "images": [
+   "Runners_Stretch/0.jpg",
+   "Runners_Stretch/1.jpg"
+  ],
+  "defaultSets": 1,
+  "defaultReps": 30,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Alongamento",
+  "timed": true
+ },
+ {
+  "code": "ALO-05",
+  "sourceId": "Kneeling_Hip_Flexor",
+  "name": "Alongamento do quadril",
+  "equipment": "Colchonete",
+  "group": "Alongamento",
+  "primaryMuscles": [
+   "Quadríceps"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Ajoelhe com uma perna à frente.",
+   "Projete o quadril para frente.",
+   "Mantenha o tronco ereto.",
+   "Troque de lado."
+  ],
+  "tip": "Bom para quem passa muito tempo sentado.",
+  "images": [
+   "Kneeling_Hip_Flexor/0.jpg",
+   "Kneeling_Hip_Flexor/1.jpg"
+  ],
+  "defaultSets": 1,
+  "defaultReps": 30,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Alongamento",
+  "timed": true
+ },
+ {
+  "code": "ALO-06",
+  "sourceId": "Hug_Knees_To_Chest",
+  "name": "Joelhos ao peito",
+  "equipment": "Colchonete",
+  "group": "Alongamento",
+  "primaryMuscles": [
+   "Lombar"
+  ],
+  "secondaryMuscles": [
+   "Glúteos"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Deite de costas.",
+   "Abrace os joelhos trazendo-os ao peito.",
+   "Relaxe ombros e pescoço.",
+   "Respire profundamente."
+  ],
+  "tip": "Alivia a tensão da lombar.",
+  "images": [
+   "Hug_Knees_To_Chest/0.jpg",
+   "Hug_Knees_To_Chest/1.jpg"
+  ],
+  "defaultSets": 1,
+  "defaultReps": 30,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Alongamento",
+  "timed": true
+ },
+ {
+  "code": "ALO-07",
+  "sourceId": "Upper_Back_Stretch",
+  "name": "Alongamento das costas",
+  "equipment": "Sem equipamento",
+  "group": "Alongamento",
+  "primaryMuscles": [
+   "Meio das costas"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Entrelace as mãos à frente do peito.",
+   "Empurre as mãos para frente arredondando as costas.",
+   "Afaste as escápulas.",
+   "Segure respirando."
+  ],
+  "tip": "Pode ser feito sentado.",
+  "images": [
+   "Upper_Back_Stretch/0.jpg",
+   "Upper_Back_Stretch/1.jpg"
+  ],
+  "defaultSets": 1,
+  "defaultReps": 30,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Alongamento",
+  "timed": true
+ },
+ {
+  "code": "ALO-08",
+  "sourceId": "Triceps_Stretch",
+  "name": "Alongamento de tríceps",
+  "equipment": "Sem equipamento",
+  "group": "Alongamento",
+  "primaryMuscles": [
+   "Tríceps"
+  ],
+  "secondaryMuscles": [
+   "Dorsais (latíssimo)"
+  ],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Leve um braço acima da cabeça e dobre o cotovelo.",
+   "Com a outra mão, puxe o cotovelo suavemente.",
+   "Segure a posição.",
+   "Troque de braço."
+  ],
+  "tip": "Mantenha o tronco ereto.",
+  "images": [
+   "Triceps_Stretch/0.jpg",
+   "Triceps_Stretch/1.jpg"
+  ],
+  "defaultSets": 1,
+  "defaultReps": 30,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Alongamento",
+  "timed": true
+ },
+ {
+  "code": "ALO-09",
+  "sourceId": "Standing_Lateral_Stretch",
+  "name": "Alongamento lateral",
+  "equipment": "Sem equipamento",
+  "group": "Alongamento",
+  "primaryMuscles": [
+   "Abdômen"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Isolado",
+  "steps": [
+   "Em pé, eleve um braço acima da cabeça.",
+   "Incline o tronco para o lado oposto.",
+   "Sinta alongar a lateral do corpo.",
+   "Troque de lado."
+  ],
+  "tip": "Movimento lento.",
+  "images": [
+   "Standing_Lateral_Stretch/0.jpg",
+   "Standing_Lateral_Stretch/1.jpg"
+  ],
+  "defaultSets": 1,
+  "defaultReps": 30,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Alongamento",
+  "timed": true
+ },
+ {
+  "code": "ALO-10",
+  "sourceId": "Inchworm",
+  "name": "Inchworm (caminhada com as mãos)",
+  "equipment": "Sem equipamento",
+  "group": "Alongamento",
+  "primaryMuscles": [
+   "Posteriores da coxa"
+  ],
+  "secondaryMuscles": [],
+  "level": "Iniciante",
+  "mechanic": "Composto",
+  "steps": [
+   "Em pé, flexione o tronco e apoie as mãos no chão.",
+   "Caminhe com as mãos até a posição de prancha.",
+   "Volte caminhando com as mãos até os pés.",
+   "Suba e repita."
+  ],
+  "tip": "Aquece e alonga o corpo inteiro.",
+  "images": [
+   "Inchworm/0.jpg",
+   "Inchworm/1.jpg"
+  ],
+  "defaultSets": 1,
+  "defaultReps": 30,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Alongamento",
+  "timed": true
+ },
+ {
+  "code": "ALO-11",
+  "sourceId": "Pelvic_Tilt_Into_Bridge",
+  "name": "Báscula pélvica (pilates)",
+  "equipment": "Colchonete",
+  "group": "Alongamento",
+  "primaryMuscles": [
+   "Lombar"
+  ],
+  "secondaryMuscles": [],
+  "level": "Intermediário",
+  "mechanic": "Composto",
+  "steps": [
+   "Deite com os joelhos flexionados.",
+   "Encaixe o quadril encostando a lombar no chão.",
+   "Eleve o quadril vértebra por vértebra.",
+   "Desça devagar na ordem inversa."
+  ],
+  "tip": "Clássico do pilates para coluna e glúteos.",
+  "images": [
+   "Pelvic_Tilt_Into_Bridge/0.jpg",
+   "Pelvic_Tilt_Into_Bridge/1.jpg"
+  ],
+  "defaultSets": 1,
+  "defaultReps": 30,
+  "equipmentType": "Sem equipamento",
+  "home": true,
+  "category": "Alongamento",
+  "timed": true
  }
 ]

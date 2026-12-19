@@ -31,6 +31,7 @@ fun fmtWeight(w: Float): String = if (w % 1f == 0f) w.toInt().toString() else St
 fun groupIcon(group: String): ImageVector = when (group) {
     "Cardio" -> Icons.Filled.DirectionsRun
     "Abdômen" -> Icons.Filled.SelfImprovement
+    "Alongamento" -> Icons.Filled.AccessibilityNew
     "Pernas", "Posterior", "Glúteos", "Panturrilha" -> Icons.Filled.AirlineSeatLegroomExtra
     else -> Icons.Filled.FitnessCenter
 }
@@ -48,6 +49,7 @@ fun groupColor(group: String): Color = when (group) {
     "Panturrilha" -> Color(0xFF9AD35B)
     "Abdômen" -> Color(0xFFFFE066)
     "Cardio" -> Color(0xFFFF5D5D)
+    "Alongamento" -> Color(0xFF8FD3C8)
     else -> MaterialTheme.colorScheme.primary
 }
 

@@ -171,8 +171,86 @@ X = [
  ["Suba no equipamento e segure levemente as alças.","Selecione a velocidade.","Suba os degraus mantendo postura ereta.","Reduza a velocidade para finalizar."],"Evite apoiar o peso do corpo nas alças."),
 ("CAR-05","Swimming_Freestyle","Natação (nado livre)","Piscina","Cardio",
  ["Aqueça com alguns minutos de nado leve.","Mantenha o corpo alinhado na horizontal, com o rosto na água.","Alterne as braçadas e faça a pernada contínua, respirando lateralmente.","Alterne períodos de nado e pausas conforme o seu ritmo, e finalize com nado tranquilo."],"Priorize técnica e conforto; nas repetições, informe os minutos."),
+
+# ===== EM CASA (peso do corpo / pouco equipamento) =====
+("CS-01","Bodyweight_Squat","Agachamento livre","Sem equipamento","Pernas",
+ ["Fique em pé com os pés na largura dos ombros e os braços à frente.","Leve o quadril para trás e para baixo, como se fosse sentar.","Desça até as coxas ficarem paralelas ao chão, com o peito aberto.","Suba empurrando o chão com os calcanhares."],"Joelhos acompanham a direção dos pés."),
+("CS-02","Freehand_Jump_Squat","Agachamento com salto","Sem equipamento","Pernas",
+ ["Comece em posição de agachamento.","Salte para cima o mais alto que conseguir, estendendo o corpo.","Aterrisse suavemente, já descendo para o próximo agachamento.","Mantenha o ritmo constante."],"Aterrisse na ponta dos pés e amorteça com os joelhos."),
+("CS-03","Bodyweight_Walking_Lunge","Afundo alternado","Sem equipamento","Pernas",
+ ["Em pé, dê um passo largo à frente.","Desça até os dois joelhos formarem 90°.","Empurre com a perna da frente e volte (ou avance) com a outra.","Alterne as pernas."],"Tronco ereto e joelho da frente sem passar muito da ponta do pé."),
+("CS-04","Split_Squats","Afundo estático","Sem equipamento","Pernas",
+ ["Fique com uma perna à frente e outra atrás, pés afastados.","Desça o joelho de trás em direção ao chão.","Suba sem mudar os pés de lugar.","Faça todas as repetições e troque de perna."],"Mantenha o peso na perna da frente."),
+("CS-05","Butt_Lift_Bridge","Elevação pélvica","Sem equipamento","Glúteos",
+ ["Deite de barriga para cima com os joelhos flexionados e pés no chão.","Contraia os glúteos e eleve o quadril.","Forme uma linha reta dos ombros aos joelhos.","Desça devagar sem encostar totalmente."],"Segure 1 segundo no topo apertando os glúteos."),
+("CS-06","Single_Leg_Glute_Bridge","Elevação pélvica unilateral","Sem equipamento","Glúteos",
+ ["Deite com um pé no chão e a outra perna estendida no ar.","Eleve o quadril empurrando com o calcanhar apoiado.","Mantenha o quadril alinhado, sem girar.","Desça devagar e troque de lado na série seguinte."],"Versão mais difícil da elevação pélvica."),
+("CS-07","Glute_Kickback","Coice de glúteo no solo","Sem equipamento","Glúteos",
+ ["Fique em quatro apoios, mãos sob os ombros.","Com o joelho flexionado, empurre um pé em direção ao teto.","Contraia o glúteo no alto sem arquear a lombar.","Volte e repita; depois troque de perna."],"Movimento controlado, sem balanço."),
+("CS-08","Step-up_with_Knee_Raise","Subida no degrau com joelho","Degrau / cadeira firme","Glúteos",
+ ["Fique de frente para um degrau ou banco firme.","Suba com uma perna e eleve o joelho da outra.","Desça com controle.","Alterne as pernas."],"Use um apoio estável e da altura do joelho."),
+("CS-09","Incline_Push-Up","Flexão inclinada","Sofá / banco","Peito",
+ ["Apoie as mãos num sofá, banco ou mesa firme.","Corpo reto, dos ombros aos calcanhares.","Desça o peito até perto do apoio.","Empurre de volta estendendo os braços."],"Ótima para iniciantes; quanto mais alto o apoio, mais fácil."),
+("CS-10","Push-Ups_-_Close_Triceps_Position","Flexão fechada","Sem equipamento","Tríceps",
+ ["Em posição de flexão, mãos próximas sob o peito.","Desça mantendo os cotovelos junto ao corpo.","Empurre de volta até estender os braços.","Se precisar, apoie os joelhos."],"Foco no tríceps."),
+("CS-11","Side_Bridge","Prancha lateral","Sem equipamento","Abdômen",
+ ["Deite de lado apoiado no antebraço.","Eleve o quadril formando uma linha reta.","Segure a posição respirando normalmente.","Troque de lado."],"Não deixe o quadril cair."),
+("CS-12","Air_Bike","Abdominal bicicleta","Sem equipamento","Abdômen",
+ ["Deite de costas com as mãos atrás da cabeça.","Leve um cotovelo em direção ao joelho oposto.","Estenda a outra perna ao mesmo tempo.","Alterne os lados como se pedalasse."],"Movimento controlado, sem puxar o pescoço."),
+("CS-13","Reverse_Crunch","Abdominal infra","Sem equipamento","Abdômen",
+ ["Deite de costas com os joelhos flexionados no ar.","Leve os joelhos em direção ao peito, tirando o quadril do chão.","Volte devagar.","Mantenha os braços apoiados ao lado do corpo."],"Foco na parte inferior do abdômen."),
+("CS-14","Flutter_Kicks","Tesoura de pernas","Sem equipamento","Abdômen",
+ ["Deite de costas com as mãos sob o quadril.","Eleve as pernas estendidas um pouco do chão.","Alterne pequenos chutes para cima e para baixo.","Mantenha a lombar apoiada."],"Quanto mais baixas as pernas, mais difícil."),
+("CS-15","Dead_Bug","Dead bug","Sem equipamento","Abdômen",
+ ["Deite de costas com braços para cima e joelhos a 90°.","Estenda um braço e a perna oposta, aproximando do chão.","Volte ao centro.","Alterne os lados."],"Lombar sempre encostada no chão."),
+("CS-16","Bent-Knee_Hip_Raise","Elevação de quadril (abdominal)","Sem equipamento","Abdômen",
+ ["Deite de costas com joelhos flexionados e pés no ar.","Contraia o abdômen e eleve o quadril do chão.","Desça devagar.","Evite usar impulso."],"Expire ao subir."),
+("CS-17","Mountain_Climbers","Escalador","Sem equipamento","Cardio",
+ ["Fique em posição de prancha alta.","Leve um joelho em direção ao peito.","Troque as pernas rapidamente.","Mantenha o quadril baixo e o abdômen firme."],"Ritmo forte para elevar os batimentos."),
+("CS-18","Star_Jump","Polichinelo","Sem equipamento","Cardio",
+ ["Em pé, pés juntos e braços ao lado do corpo.","Salte abrindo pernas e braços.","Salte de volta à posição inicial.","Mantenha um ritmo contínuo."],"Aterrisse na ponta dos pés."),
+("CS-19","Burpees","Burpee","Sem equipamento","Cardio",
+ ["Agache e apoie as mãos no chão.","Jogue os pés para trás em prancha.","Volte os pés para perto das mãos.","Salte para cima com os braços estendidos."],"Versão leve: sem o salto e sem jogar os pés de uma vez."),
+("CS-20","Fast_Skipping","Skipping (corrida parada)","Sem equipamento","Cardio",
+ ["Corra no lugar elevando os joelhos.","Movimente os braços junto.","Fique na ponta dos pés.","Mantenha o ritmo rápido."],"Ótimo para aquecer."),
+("CS-21","Scissors_Jump","Salto tesoura","Sem equipamento","Cardio",
+ ["Fique em posição de afundo.","Salte trocando as pernas no ar.","Aterrisse em afundo com a outra perna à frente.","Repita alternando."],"Aterrisse suavemente."),
+("CS-22","Superman","Super-homem","Sem equipamento","Costas",
+ ["Deite de barriga para baixo com braços estendidos à frente.","Eleve braços, peito e pernas ao mesmo tempo.","Segure 1–2 segundos.","Desça devagar."],"Fortalece a lombar e melhora a postura."),
+("CS-23","One-Arm_Kettlebell_Swings","Swing com kettlebell","Kettlebell","Posterior",
+ ["Pés afastados, segure o kettlebell com uma ou duas mãos.","Leve o peso entre as pernas jogando o quadril para trás.","Projete o quadril à frente, levando o peso até a altura do peito.","Deixe o peso voltar e repita."],"A força vem do quadril, não dos braços."),
+# ===== ALONGAMENTO / MOBILIDADE / PILATES =====
+("ALO-01","Cat_Stretch","Gato-vaca","Colchonete","Alongamento",
+ ["Fique em quatro apoios.","Arredonde as costas olhando para o umbigo.","Depois arqueie suavemente olhando para frente.","Alterne devagar, acompanhando a respiração."],"Mobiliza toda a coluna."),
+("ALO-02","Childs_Pose","Postura da criança","Colchonete","Alongamento",
+ ["Ajoelhe e sente sobre os calcanhares.","Leve o tronco à frente com os braços estendidos.","Apoie a testa no chão.","Respire fundo e relaxe."],"Ótima para relaxar a lombar."),
+("ALO-03","Worlds_Greatest_Stretch","Alongamento completo","Sem equipamento","Alongamento",
+ ["Dê um passo à frente em afundo profundo.","Apoie a mão do mesmo lado no chão.","Gire o tronco abrindo o outro braço para o teto.","Volte e troque de lado."],"Alonga quadril, posterior e tronco ao mesmo tempo."),
+("ALO-04","Runners_Stretch","Alongamento de posteriores","Sem equipamento","Alongamento",
+ ["Com uma perna à frente estendida, apoie as mãos no chão.","Leve o quadril para trás.","Sinta alongar a parte de trás da coxa.","Troque de lado."],"Não force além do confortável."),
+("ALO-05","Kneeling_Hip_Flexor","Alongamento do quadril","Colchonete","Alongamento",
+ ["Ajoelhe com uma perna à frente.","Projete o quadril para frente.","Mantenha o tronco ereto.","Troque de lado."],"Bom para quem passa muito tempo sentado."),
+("ALO-06","Hug_Knees_To_Chest","Joelhos ao peito","Colchonete","Alongamento",
+ ["Deite de costas.","Abrace os joelhos trazendo-os ao peito.","Relaxe ombros e pescoço.","Respire profundamente."],"Alivia a tensão da lombar."),
+("ALO-07","Upper_Back_Stretch","Alongamento das costas","Sem equipamento","Alongamento",
+ ["Entrelace as mãos à frente do peito.","Empurre as mãos para frente arredondando as costas.","Afaste as escápulas.","Segure respirando."],"Pode ser feito sentado."),
+("ALO-08","Triceps_Stretch","Alongamento de tríceps","Sem equipamento","Alongamento",
+ ["Leve um braço acima da cabeça e dobre o cotovelo.","Com a outra mão, puxe o cotovelo suavemente.","Segure a posição.","Troque de braço."],"Mantenha o tronco ereto."),
+("ALO-09","Standing_Lateral_Stretch","Alongamento lateral","Sem equipamento","Alongamento",
+ ["Em pé, eleve um braço acima da cabeça.","Incline o tronco para o lado oposto.","Sinta alongar a lateral do corpo.","Troque de lado."],"Movimento lento."),
+("ALO-10","Inchworm","Inchworm (caminhada com as mãos)","Sem equipamento","Alongamento",
+ ["Em pé, flexione o tronco e apoie as mãos no chão.","Caminhe com as mãos até a posição de prancha.","Volte caminhando com as mãos até os pés.","Suba e repita."],"Aquece e alonga o corpo inteiro."),
+("ALO-11","Pelvic_Tilt_Into_Bridge","Báscula pélvica (pilates)","Colchonete","Alongamento",
+ ["Deite com os joelhos flexionados.","Encaixe o quadril encostando a lombar no chão.","Eleve o quadril vértebra por vértebra.","Desça devagar na ordem inversa."],"Clássico do pilates para coluna e glúteos."),
 ]
-DEF = {"Cardio":(1,20,0.0),"Abdômen":(3,15,0.0)}
+DEF = {"Cardio":(1,20,0.0),"Abdômen":(3,15,0.0),"Alongamento":(1,30,0.0)}
+# Exercícios feitos por tempo (repetições = segundos)
+TIMED = {"ABD-02","CS-11","CS-14","CS-17","CS-18","CS-19","CS-20","CS-21"} | {f"ALO-{i:02d}" for i in range(1,12)}
+EQ = {'body only':'Sem equipamento','dumbbell':'Halteres','kettlebells':'Kettlebell','bands':'Elástico','exercise ball':'Bola suíça',
+      'foam roll':'Rolo','medicine ball':'Medicine ball','machine':'Máquina','barbell':'Barra','cable':'Polia','e-z curl bar':'Barra W','other':'Outro',None:'Sem equipamento'}
+HOME_EQ = {'body only','dumbbell','kettlebells','bands','exercise ball','foam roll','medicine ball',None}
+CAT = {'strength':'Força','stretching':'Alongamento','plyometrics':'Pliometria','cardio':'Cardio','powerlifting':'Força',
+       'olympic weightlifting':'Força','strongman':'Força'}
 out=[]; codes=set()
 for code,dbid,name,equip,group,steps,tip in X:
     assert dbid in db, dbid
@@ -184,6 +262,9 @@ for code,dbid,name,equip,group,steps,tip in X:
         secondaryMuscles=[MUS[m] for m in e['secondaryMuscles'] if m not in e['primaryMuscles']],
         level={'beginner':'Iniciante','intermediate':'Intermediário','expert':'Avançado'}[e['level']],
         mechanic={'compound':'Composto','isolation':'Isolado',None:'—'}[e.get('mechanic')],
-        steps=steps,tip=tip,images=e['images'],defaultSets=s,defaultReps=r))
+        steps=steps,tip=tip,images=e['images'],defaultSets=s,defaultReps=(30 if code in TIMED else r),
+        equipmentType=EQ.get(e.get('equipment'),'Outro'),
+        home=(code.startswith(('CS-','ALO-')) or (e.get('equipment') in HOME_EQ and group!='Cardio')) and code not in ('CAR-05','COS-06','ABD-03','TRI-06'),
+        category=CAT.get(e.get('category'),'Força'), timed=code in TIMED))
 json.dump(out,open(sys.argv[2],'w'),ensure_ascii=False,indent=1)
 print(len(out))

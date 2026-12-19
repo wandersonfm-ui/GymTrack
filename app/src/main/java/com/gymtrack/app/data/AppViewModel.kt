@@ -179,6 +179,53 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         d.copy(plans = plans)
     }
 
+    // ---------- Treinos guiados, planos e estatísticas ----------
+    fun setPlace(p: Place) = repo.update { it.copy(trainPlace = p.label) }
+
+    fun startProgram(id: String) = repo.update { it.copy(program = ProgramProgress(id, LocalDate.now().toString())) }
+    fun leaveProgram() = repo.update { it.copy(program = null) }
+
+    /** Próximo dia (índice) do plano ativo, ou null se concluído. */
+    fun nextProgramDay(d: AppData = data.value): Int? {
+        val pp = d.program ?: return null
+        val prog = Library.program(pp.programId) ?: return null
+        return prog.days.indices.firstOrNull { it !in pp.done }
+    }
+
+    /** Resolve o treino a abrir no player: biblioteca, dia de plano ou ficha ("ficha:<dia>"). */
+    fun workout(id: String): Workout? =
+        if (id.startsWith("ficha:")) Library.fromPlan(data.value.planFor(id.removePrefix("ficha:").toInt()), ::exercise)
+        else Library.workout(id)
+
+    /** Salva um treino concluído no player. */
+    fun completeWorkout(w: Workout, durationSec: Int, kcal: Int, exercises: Int) = repo.update { d ->
+        val today = LocalDate.now()
+        val source = when {
+            w.id.startsWith("ficha:") -> "ficha"
+            w.id.contains(':') -> "programa"
+            else -> "rapido"
+        }
+        val session = WorkoutSession(UUID.randomUUID().toString(), today.toString(), w.title, durationSec, kcal, exercises, w.place.label, source)
+        var nd = d.copy(sessions = d.sessions + session)
+        // Dia do plano concluído
+        if (source == "programa") {
+            val pid = w.id.substringBefore(':')
+            val idx = w.id.substringAfter(':').toIntOrNull()
+            nd.program?.takeIf { it.programId == pid && idx != null }?.let { pp -> nd = nd.copy(program = pp.copy(done = pp.done + idx!!)) }
+        }
+        // Ficha do dia: marca na agenda como feito
+        if (source == "ficha") {
+            val k = today.toString()
+            val items = nd.planFor(today.dayOfWeek.value).items
+            nd = nd.copy(logs = nd.logs + (k to DayLog(k, DayStatus.DONE, items.map { it.id }.toSet())))
+        }
+        nd
+    }
+
+    /** Dias com treino (ficha concluída ou treino guiado). */
+    fun activeDays(d: AppData): Set<LocalDate> =
+        (d.sessions.map { LocalDate.parse(it.date) } + d.logs.values.filter { it.status == DayStatus.DONE }.map { LocalDate.parse(it.date) }).toSet()
+
     // ---------- Agenda ----------
     fun setStatus(date: LocalDate, status: DayStatus) = repo.update { d ->
         val k = date.toString()
@@ -208,15 +255,19 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     fun hasWorkout(date: LocalDate): Boolean = data.value.planFor(date.dayOfWeek.value).items.isNotEmpty()
 
     /** Sequência de dias com treino concluído (ignora dias sem treino programado). */
+    /**
+     * Sequência de dias de treino. Com ficha semanal, dias sem treino programado não quebram a sequência;
+     * sem ficha (só treinos guiados), conta dias consecutivos com treino.
+     */
     fun streak(d: AppData): Int {
+        val active = activeDays(d)
+        val hasSheet = (1..7).any { d.planFor(it).items.isNotEmpty() }
         var day = LocalDate.now()
+        if (day !in active) day = day.minusDays(1)
         var count = 0
-        if (d.logs[day.toString()]?.status != DayStatus.DONE) day = day.minusDays(1)
-        repeat(365) {
-            val planned = d.planFor(day.dayOfWeek.value).items.isNotEmpty()
-            val st = d.logs[day.toString()]?.status
-            if (st == DayStatus.DONE) count++
-            else if (planned) return count
+        repeat(366) {
+            if (day in active) count++
+            else if (!hasSheet || d.planFor(day.dayOfWeek.value).items.isNotEmpty()) return count
             day = day.minusDays(1)
         }
         return count

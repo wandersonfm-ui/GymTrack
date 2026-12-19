@@ -89,8 +89,8 @@ fun SettingsScreen(vm: AppViewModel, store: Store, onBack: () -> Unit) {
 
             SectionTitle("Sobre")
             AppCard {
-                Text("GymTrack 3.0", style = MaterialTheme.typography.titleSmall)
-                Text("${vm.exercises.size} exercícios · ${vm.templates.size} modelos prontos. Imagens e dados musculares: Free Exercise DB (domínio público). " +
+                Text("GymTrack 4.0", style = MaterialTheme.typography.titleSmall)
+                Text("${vm.exercises.size} exercícios · ${vm.templates.size} modelos prontos · ${com.gymtrack.app.data.Library.programs.size} planos e ${com.gymtrack.app.data.Library.workouts.size} treinos guiados (casa e academia). Imagens e dados musculares: Free Exercise DB (domínio público). " +
                     "Os dados ficam no aparelho e, com a conta Google conectada, também na nuvem (Firebase).",
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }

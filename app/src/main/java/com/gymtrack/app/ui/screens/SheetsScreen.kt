@@ -37,6 +37,7 @@ fun SheetsScreen(
     onAddExercise: (Int) -> Unit,
     onHowTo: (String) -> Unit,
     onOpenSettings: () -> Unit,
+    onStartWorkout: (Int) -> Unit = {},
 ) {
     var editing by remember { mutableStateOf<WorkoutItem?>(null) }
     var menu by remember { mutableStateOf(false) }
@@ -139,8 +140,13 @@ fun SheetsScreen(
                     }
                     if (plan.items.isNotEmpty()) {
                         Spacer(Modifier.height(8.dp))
-                        AssistChip(onClick = { moveDialog = true }, label = { Text("Mover para outro dia") },
-                            leadingIcon = { Icon(Icons.Filled.MoveDown, null, Modifier.size(18.dp)) })
+                        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                            Button(onClick = { onStartWorkout(selectedDay) }) {
+                                Icon(Icons.Filled.PlayArrow, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); Text("Iniciar treino")
+                            }
+                            AssistChip(onClick = { moveDialog = true }, label = { Text("Mover de dia") },
+                                leadingIcon = { Icon(Icons.Filled.MoveDown, null, Modifier.size(18.dp)) })
+                        }
                     }
                 }
                 if (plan.items.isEmpty()) item {

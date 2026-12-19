@@ -39,6 +39,9 @@ fun HomeScreen(
     onOpenCatalog: () -> Unit,
     store: com.gymtrack.app.data.Store,
     onOpenSettings: () -> Unit = {},
+    onOpenTrain: () -> Unit = {},
+    onOpenProgram: (String) -> Unit = {},
+    onOpenWorkout: (String) -> Unit = {},
 ) {
     val cloudState = vm.cloud?.state?.collectAsState()?.value
     var bannerHidden by remember { mutableStateOf(vm.cloudBannerDismissed) }
@@ -94,7 +97,7 @@ fun HomeScreen(
         // Cartão de destaque
         Box(
             Modifier.fillMaxWidth().clip(RoundedCornerShape(28.dp))
-                .background(Brush.linearGradient(listOf(Color(0xFF2E4A0E), Color(0xFF1C2A55))))
+                .background(Brush.linearGradient(com.gymtrack.app.ui.theme.HeroGradient))
                 .padding(20.dp),
         ) {
             Column {
@@ -179,6 +182,21 @@ fun HomeScreen(
                         color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.weight(1f))
                     Text("Meta ${fmtWeight(p.goalWeight)} kg", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
+            }
+        }
+
+        Spacer(Modifier.height(16.dp))
+        if (data.program != null) ActivePlanCard(vm, data, onOpenProgram, onOpenWorkout)
+        else AppCard(onClick = onOpenTrain) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Icon(Icons.Filled.SportsGymnastics, null, tint = MaterialTheme.colorScheme.primary)
+                Spacer(Modifier.width(12.dp))
+                Column(Modifier.weight(1f)) {
+                    Text("Treinos guiados — casa ou academia", style = MaterialTheme.typography.titleMedium)
+                    Text("Planos por semana, HIIT, pilates, alongamento e mais, com cronômetro",
+                        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+                Icon(Icons.Filled.ChevronRight, null)
             }
         }
 

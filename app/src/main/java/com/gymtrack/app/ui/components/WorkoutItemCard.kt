@@ -16,8 +16,9 @@ import androidx.compose.ui.unit.dp
 import com.gymtrack.app.data.Exercise
 import com.gymtrack.app.data.WorkoutItem
 
-fun seriesText(ex: Exercise?, item: WorkoutItem): String = when (ex?.group) {
-    "Cardio" -> "${item.reps} min"
+fun seriesText(ex: Exercise?, item: WorkoutItem): String = when {
+    ex?.group == "Cardio" -> "${item.reps} min"
+    ex?.timed == true -> "${item.sets} × ${item.reps} s"
     else -> "${item.sets} × ${item.reps}"
 }
 

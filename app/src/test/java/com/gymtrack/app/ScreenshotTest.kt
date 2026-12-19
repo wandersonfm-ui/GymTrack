@@ -65,8 +65,8 @@ class ScreenshotTest {
         rule.onAllNodesWithText("Fichas")[0].performClick(); shot("v2_2_fichas")
         rule.runOnUiThread { vm.applyTemplate(vm.templates.first { it.name.startsWith("Push") }, listOf(1, 2, 3, 4, 5)) }
         rule.mainClock.advanceTimeBy(500)
-        rule.onNodeWithText("Ter", useUnmergedTree = true).performClick(); rule.mainClock.advanceTimeBy(500)
-        rule.onNodeWithText("Mover para outro dia").performClick(); shot("v2_5_mover")
+        tap(rule.onNode(hasClickAction() and hasText("Ter"))); rule.mainClock.advanceTimeBy(1000)
+        tap(rule.onNodeWithText("Mover de dia")); shot("v2_5_mover")
         rule.onNodeWithText("Quarta-feira").performClick(); shot("v2_6_movido")
         rule.onNodeWithContentDescription("Organizar semana").performClick(); shot("v2_7_organizar")
         // verificações de lógica
