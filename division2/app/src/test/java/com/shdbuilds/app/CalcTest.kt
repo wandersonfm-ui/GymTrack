@@ -7,6 +7,7 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class CalcTest {
+    init { Catalog.load(java.io.File("src/main/assets/catalog.json").readText()) }
     private val profile = Profile(name = "A", shd = ShdWatch(1000, Watch.allMaxed))
     private fun piece(set: String, vararg l: StatLine) = GearEntry(set, set, armor = 100000.0, cores = l.toList())
 
@@ -47,6 +48,9 @@ class CalcTest {
         assertEquals(Catalog.weapons.size, Catalog.weapons.map { it.name }.toSet().size)
         assertEquals(6, Catalog.weapons.count { it.cls == WeaponClass.SIGNATURE })
         assertEquals(Catalog.brands.size + Catalog.gearSets.size, Catalog.setByName.size)
-        assertTrue(Catalog.exoticGear.isNotEmpty())
+        assertEquals("todo espaço tem exótico", GearSlot.entries.toSet(), Catalog.exoticGear.map { it.slot }.toSet())
+        assertTrue(Catalog.specializations.all { s -> Catalog.weapons.any { it.name == s.weapon && it.cls == WeaponClass.SIGNATURE } })
+        assertTrue(Catalog.brands.all { b -> b.bonuses.map { it.pieces }.toSet() == setOf(1, 2, 3) })
+        assertTrue(Catalog.imageUrl("Coyote's Mask#MASK")!!.startsWith("https://"))
     }
 }

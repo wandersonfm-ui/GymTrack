@@ -6,7 +6,7 @@ object Watch {
     val maxBonus: Map<Stat, Double> = linkedMapOf(
         Stat.WEAPON_DAMAGE to 10.0, Stat.CRIT_CHANCE to 10.0, Stat.CRIT_DAMAGE to 20.0, Stat.HEADSHOT to 20.0,
         Stat.TOTAL_ARMOR to 10.0, Stat.HEALTH_PCT to 10.0, Stat.EXPLOSIVE_RES to 10.0, Stat.HAZARD to 10.0,
-        Stat.SKILL_DAMAGE to 10.0, Stat.SKILL_HASTE to 10.0, Stat.SKILL_DURATION to 20.0, Stat.REPAIR_SKILLS to 10.0,
+        Stat.SKILL_HEALTH to 10.0, Stat.SKILL_DAMAGE to 10.0, Stat.REPAIR_SKILLS to 10.0, Stat.SKILL_HASTE to 10.0,
         Stat.ACCURACY to 10.0, Stat.STABILITY to 10.0, Stat.RELOAD to 10.0, Stat.AMMO to 20.0,
     )
     val categories: Map<StatGroup, List<Stat>> = maxBonus.keys.groupBy { it.group }
@@ -30,7 +30,7 @@ object Calc {
     const val BASE_CRIT_DAMAGE = 25.0
     const val MAX_TIER = 6
 
-    fun bonusesOf(set: String, store: Store): List<SetBonus> = store.setOverrides[set] ?: Catalog.setByName[set]?.bonuses.orEmpty()
+    fun bonusesOf(set: String, store: Store): List<SetBonus> = store.setOverrides[set] ?: Catalog.setByName[set]?.bonuses.orEmpty().map { SetBonus(it.pieces, StatLine(it.stat, it.value)) }
 
     fun stats(build: Build, profile: Profile, store: Store): BuildStats {
         val t = HashMap<Stat, Double>()

@@ -1,0 +1,4124 @@
+{
+ "weapons": [
+  {
+   "name": "ACR",
+   "cls": "AR",
+   "rarity": "HIGH_END",
+   "rpm": 650.0,
+   "magazine": 30.0,
+   "reload": 1.91,
+   "damage": 58886,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/8/80/ACR_TD2.png/revision/latest/scale-to-width-down/500?cb=20201228201541"
+  },
+  {
+   "name": "AK-M",
+   "cls": "AR",
+   "rarity": "HIGH_END",
+   "rpm": 600.0,
+   "magazine": 30.0,
+   "reload": 2.26,
+   "damage": 67161,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/fc/AK-M_TD2.png/revision/latest/scale-to-width-down/500?cb=20201228203401"
+  },
+  {
+   "name": "First Sight",
+   "cls": "AR",
+   "rarity": "NAMED",
+   "rpm": 600.0,
+   "magazine": 30.0,
+   "reload": 2.26,
+   "damage": 67161,
+   "talent": "Steady Handed",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/fc/AK-M_TD2.png/revision/latest/scale-to-width-down/500?cb=20201228203401"
+  },
+  {
+   "name": "Manic",
+   "cls": "AR",
+   "rarity": "NAMED",
+   "rpm": 600.0,
+   "magazine": 30.0,
+   "reload": 2.3,
+   "damage": 64703,
+   "talent": "Overflowing",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/bf/Black_Market_AK-M_TD2.png/revision/latest/scale-to-width-down/500?cb=20201228203414"
+  },
+  {
+   "name": "FAL",
+   "cls": "AR",
+   "rarity": "HIGH_END",
+   "rpm": 700.0,
+   "magazine": 20.0,
+   "reload": 2.13,
+   "damage": 57634,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/e8/FAL_TD2.png/revision/latest/scale-to-width-down/500?cb=20201228204032"
+  },
+  {
+   "name": "Goalie",
+   "cls": "AR",
+   "rarity": "NAMED",
+   "rpm": 700.0,
+   "magazine": 20.0,
+   "reload": 2.13,
+   "damage": 57634,
+   "talent": "Pressure Point",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/e8/FAL_TD2.png/revision/latest/scale-to-width-down/500?cb=20201228204032"
+  },
+  {
+   "name": "Strega",
+   "cls": "AR",
+   "rarity": "EXOTIC",
+   "rpm": 700.0,
+   "magazine": 40.0,
+   "reload": 2.3,
+   "damage": 57634,
+   "talent": "Unnerve",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/3/31/Strega.png/revision/latest/scale-to-width-down/500?cb=20241112041255"
+  },
+  {
+   "name": "Police M4",
+   "cls": "AR",
+   "rarity": "HIGH_END",
+   "rpm": 850.0,
+   "magazine": 30.0,
+   "reload": 2.24,
+   "damage": 46908,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d4/Police_M4_TD2.png/revision/latest/scale-to-width-down/500?cb=20201228204324"
+  },
+  {
+   "name": "Lexington",
+   "cls": "AR",
+   "rarity": "NAMED",
+   "rpm": 850.0,
+   "magazine": 30.0,
+   "reload": 2.24,
+   "damage": 48690,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/1f/LVOA-C_TD2.png/revision/latest/scale-to-width-down/500?cb=20241108192022"
+  },
+  {
+   "name": "Pyromaniac",
+   "cls": "AR",
+   "rarity": "NAMED",
+   "rpm": 850.0,
+   "magazine": 30.0,
+   "reload": 2.24,
+   "damage": 46908,
+   "talent": "Ignited",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d4/Police_M4_TD2.png/revision/latest/scale-to-width-down/500?cb=20201228204324"
+  },
+  {
+   "name": "P416",
+   "cls": "AR",
+   "rarity": "HIGH_END",
+   "rpm": 850.0,
+   "magazine": 30.0,
+   "reload": 2.34,
+   "damage": 47356,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/3/33/Military_P416_TD2.png/revision/latest/scale-to-width-down/500?cb=20201228204705"
+  },
+  {
+   "name": "Eagle Bearer",
+   "cls": "AR",
+   "rarity": "EXOTIC",
+   "rpm": 850.0,
+   "magazine": 30.0,
+   "reload": 2.34,
+   "damage": 47356,
+   "talent": "Eagle's Strike",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/4/4b/Eagle_Bearer.png/revision/latest/scale-to-width-down/500?cb=20241111091116"
+  },
+  {
+   "name": "Glory Daze",
+   "cls": "AR",
+   "rarity": "NAMED",
+   "rpm": 850.0,
+   "magazine": 30.0,
+   "reload": 2.34,
+   "damage": 47356,
+   "talent": "Near Sighted",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/72/Glory_Daze.png/revision/latest/scale-to-width-down/500?cb=20201228204720"
+  },
+  {
+   "name": "Mk16",
+   "cls": "AR",
+   "rarity": "HIGH_END",
+   "rpm": 650.0,
+   "magazine": 30.0,
+   "reload": 2.02,
+   "damage": 59210,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/67/Mk16_TD2.png/revision/latest/scale-to-width-down/500?cb=20201228195859"
+  },
+  {
+   "name": "G36",
+   "cls": "AR",
+   "rarity": "HIGH_END",
+   "rpm": 750.0,
+   "magazine": 30.0,
+   "reload": 2.34,
+   "damage": 52552,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/b5/G36V_TD2.png/revision/latest/scale-to-width-down/500?cb=20201228194957"
+  },
+  {
+   "name": "Born Great",
+   "cls": "AR",
+   "rarity": "NAMED",
+   "rpm": 750.0,
+   "magazine": 30.0,
+   "reload": 2.34,
+   "damage": 52552,
+   "talent": "Stabilize",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/b5/G36V_TD2.png/revision/latest/scale-to-width-down/500?cb=20201228194957"
+  },
+  {
+   "name": "FAMAS 2010",
+   "cls": "AR",
+   "rarity": "HIGH_END",
+   "rpm": 900.0,
+   "magazine": 30.0,
+   "reload": 2.49,
+   "damage": 45263,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/7d/FAMAS_2010_TD2.png/revision/latest/scale-to-width-down/500?cb=20201228205033"
+  },
+  {
+   "name": "Burn Out",
+   "cls": "AR",
+   "rarity": "NAMED",
+   "rpm": 900.0,
+   "magazine": 30.0,
+   "reload": 2.49,
+   "damage": 45263,
+   "talent": "On Empty",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/7d/FAMAS_2010_TD2.png/revision/latest/scale-to-width-down/500?cb=20201228205033"
+  },
+  {
+   "name": "PDR-C",
+   "cls": "AR",
+   "rarity": "HIGH_END",
+   "rpm": 700.0,
+   "magazine": 30.0,
+   "reload": 2.04,
+   "damage": 57606,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/50/PDR.png/revision/latest/scale-to-width-down/500?cb=20241114021744"
+  },
+  {
+   "name": "Capacitor",
+   "cls": "AR",
+   "rarity": "EXOTIC",
+   "rpm": 700.0,
+   "magazine": 40.0,
+   "reload": 2.04,
+   "damage": 57606,
+   "talent": "Capacitance",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/b5/Capacitor.png/revision/latest/scale-to-width-down/500?cb=20241114021722"
+  },
+  {
+   "name": "Test Subject",
+   "cls": "AR",
+   "rarity": "NAMED",
+   "rpm": 700.0,
+   "magazine": 30.0,
+   "reload": 2.04,
+   "damage": 57606,
+   "talent": "In Sync",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/50/PDR.png/revision/latest/scale-to-width-down/500?cb=20241114021744"
+  },
+  {
+   "name": "CTAR-21",
+   "cls": "AR",
+   "rarity": "HIGH_END",
+   "rpm": 900.0,
+   "magazine": 30.0,
+   "reload": 2.39,
+   "damage": 44793,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/f3/CTAR-21.png/revision/latest/scale-to-width-down/500?cb=20201228210641"
+  },
+  {
+   "name": "The Railsplitter",
+   "cls": "AR",
+   "rarity": "NAMED",
+   "rpm": 900.0,
+   "magazine": 30.0,
+   "reload": 2.39,
+   "damage": 44793,
+   "talent": "Accurate",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/16/The_Railspliter.png/revision/latest/scale-to-width-down/500?cb=20201228210621"
+  },
+  {
+   "name": "AUG A3-CQC",
+   "cls": "AR",
+   "rarity": "HIGH_END",
+   "rpm": 680.0,
+   "magazine": 42.0,
+   "reload": 2.16,
+   "damage": 57206,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/09/AUG_A3-CQC.png/revision/latest/scale-to-width-down/500?cb=20241114184512"
+  },
+  {
+   "name": "The Bighorn",
+   "cls": "AR",
+   "rarity": "EXOTIC",
+   "rpm": 800.0,
+   "magazine": 42.0,
+   "reload": 2.16,
+   "damage": 57206,
+   "talent": "Big Game Hunter",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/50/TheBighorn.png/revision/latest/scale-to-width-down/500?cb=20241114184640"
+  },
+  {
+   "name": "Invisible Hand",
+   "cls": "AR",
+   "rarity": "NAMED",
+   "rpm": 782.0,
+   "magazine": 42.0,
+   "reload": 2.16,
+   "damage": 57206,
+   "talent": "Allegro",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/6b/Invisible_Hand.png/revision/latest/scale-to-width-down/500?cb=20241114184553"
+  },
+  {
+   "name": "F2000",
+   "cls": "AR",
+   "rarity": "HIGH_END",
+   "rpm": 850.0,
+   "magazine": 30.0,
+   "reload": 2.4,
+   "damage": 49095,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/29/F2000.png/revision/latest/scale-to-width-down/500?cb=20201228205731"
+  },
+  {
+   "name": "Shield Splinterer",
+   "cls": "AR",
+   "rarity": "NAMED",
+   "rpm": 850.0,
+   "magazine": 30.0,
+   "reload": 2.4,
+   "damage": 49095,
+   "talent": "Optimist",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d5/Shield_Splinter.png/revision/latest/scale-to-width-down/500?cb=20241115084339"
+  },
+  {
+   "name": "Honey Badger",
+   "cls": "AR",
+   "rarity": "HIGH_END",
+   "rpm": 800.0,
+   "magazine": 30.0,
+   "reload": 2.06,
+   "damage": 51261,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/04/Honey_Badger.png/revision/latest/scale-to-width-down/500?cb=20201228205413"
+  },
+  {
+   "name": "Savage Wolverine",
+   "cls": "AR",
+   "rarity": "NAMED",
+   "rpm": 800.0,
+   "magazine": 30.0,
+   "reload": 2.06,
+   "damage": 51261,
+   "talent": "Close & Personal",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/04/Honey_Badger.png/revision/latest/scale-to-width-down/500?cb=20201228205413"
+  },
+  {
+   "name": "Carbine 7",
+   "cls": "AR",
+   "rarity": "HIGH_END",
+   "rpm": 790.0,
+   "magazine": 30.0,
+   "reload": 2.02,
+   "damage": 49790,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/10/Carbine_7.png/revision/latest/scale-to-width-down/500?cb=20201228205240"
+  },
+  {
+   "name": "The Drill",
+   "cls": "AR",
+   "rarity": "NAMED",
+   "rpm": 790.0,
+   "magazine": 30.0,
+   "reload": 2.02,
+   "damage": 49790,
+   "talent": "Precision Strike",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/10/Carbine_7.png/revision/latest/scale-to-width-down/500?cb=20201228205240"
+  },
+  {
+   "name": "SIG 556",
+   "cls": "AR",
+   "rarity": "HIGH_END",
+   "rpm": 700.0,
+   "magazine": 30.0,
+   "reload": 2.17,
+   "damage": 55922,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/e1/SIG_556_TD2.png/revision/latest/scale-to-width-down/500?cb=20210710063347"
+  },
+  {
+   "name": "Mechanical Animal",
+   "cls": "AR",
+   "rarity": "NAMED",
+   "rpm": 700.0,
+   "magazine": 30.0,
+   "reload": 2.17,
+   "damage": 55922,
+   "talent": "Future Perfect",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/e1/SIG_556_TD2.png/revision/latest/scale-to-width-down/500?cb=20210710063347"
+  },
+  {
+   "name": "Chameleon",
+   "cls": "AR",
+   "rarity": "EXOTIC",
+   "rpm": 900.0,
+   "magazine": 30.0,
+   "reload": 2.4,
+   "damage": 44660,
+   "talent": "Adaptive Instincts",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/f5/Chameleon.png/revision/latest/scale-to-width-down/500?cb=20201228210110"
+  },
+  {
+   "name": "TKB-408",
+   "cls": "AR",
+   "rarity": "HIGH_END",
+   "rpm": 600.0,
+   "magazine": 30.0,
+   "reload": 1.87,
+   "damage": 63493,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/2e/TKB-408.png/revision/latest/scale-to-width-down/500?cb=20241117223125"
+  },
+  {
+   "name": "Kingbreaker",
+   "cls": "AR",
+   "rarity": "NAMED",
+   "rpm": 600.0,
+   "magazine": 30.0,
+   "reload": 1.87,
+   "damage": 63493,
+   "talent": "Flatline",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/2e/TKB-408.png/revision/latest/scale-to-width-down/500?cb=20241117223125"
+  },
+  {
+   "name": "St. Elmo's Engine",
+   "cls": "AR",
+   "rarity": "EXOTIC",
+   "rpm": 850.0,
+   "magazine": 70.0,
+   "reload": 2.24,
+   "damage": 46908,
+   "talent": "Actum Est",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/f5/St._Elmo%27s_Engine.png/revision/latest/scale-to-width-down/500?cb=20241108192112"
+  },
+  {
+   "name": "ACR SS",
+   "cls": "RIFLE",
+   "rarity": "HIGH_END",
+   "rpm": 420.0,
+   "magazine": 30.0,
+   "reload": 2.63,
+   "damage": 92344,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/b3/ACR_SS.png/revision/latest/scale-to-width-down/500?cb=20241108080826"
+  },
+  {
+   "name": "LVOA-C",
+   "cls": "RIFLE",
+   "rarity": "HIGH_END",
+   "rpm": 380.0,
+   "magazine": 30.0,
+   "reload": 2.08,
+   "damage": 100590,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/1f/LVOA-C_TD2.png/revision/latest/scale-to-width-down/500?cb=20241108192022"
+  },
+  {
+   "name": "Lightweight M4",
+   "cls": "RIFLE",
+   "rarity": "HIGH_END",
+   "rpm": 360.0,
+   "magazine": 30.0,
+   "reload": 2.03,
+   "damage": 107234,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/55/Lightweight_M4_TD2.png/revision/latest/scale-to-width-down/500?cb=20241108185044"
+  },
+  {
+   "name": "Surge",
+   "cls": "RIFLE",
+   "rarity": "NAMED",
+   "rpm": 380.0,
+   "magazine": 30.0,
+   "reload": 2.08,
+   "damage": 100590,
+   "talent": "Spike",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/1f/LVOA-C_TD2.png/revision/latest/scale-to-width-down/500?cb=20241108192022"
+  },
+  {
+   "name": "M1A",
+   "cls": "RIFLE",
+   "rarity": "HIGH_END",
+   "rpm": 180.0,
+   "magazine": 10.0,
+   "reload": 2.6,
+   "damage": 231290,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/f2/M1A_TD2.png/revision/latest/scale-to-width-down/500?cb=20241108085751"
+  },
+  {
+   "name": "Baker's Dozen",
+   "cls": "RIFLE",
+   "rarity": "NAMED",
+   "rpm": 180.0,
+   "magazine": 10.0,
+   "reload": 2.6,
+   "damage": 231290,
+   "talent": "Lucky Shot",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/f2/M1A_TD2.png/revision/latest/scale-to-width-down/500?cb=20241108085751"
+  },
+  {
+   "name": "Cooler",
+   "cls": "RIFLE",
+   "rarity": "NAMED",
+   "rpm": 320.0,
+   "magazine": 15.0,
+   "reload": 0,
+   "damage": 0,
+   "talent": "Refreshing",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/62/Cooler.png/revision/latest/scale-to-width-down/500?cb=20250304235530"
+  },
+  {
+   "name": "Lichtenberg",
+   "cls": "RIFLE",
+   "rarity": "NAMED",
+   "rpm": 180.0,
+   "magazine": 11.0,
+   "reload": 2.6,
+   "damage": 0,
+   "talent": "",
+   "image": ""
+  },
+  {
+   "name": "Doctor Home",
+   "cls": "RIFLE",
+   "rarity": "EXOTIC",
+   "rpm": 320.0,
+   "magazine": 10.0,
+   "reload": 1.93,
+   "damage": 129150,
+   "talent": "Doctor Home",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/78/Doctor_Home_Rifle.png/revision/latest/scale-to-width-down/500?cb=20241108092024"
+  },
+  {
+   "name": "Stage Left",
+   "cls": "RIFLE",
+   "rarity": "NAMED",
+   "rpm": 320.0,
+   "magazine": 10.0,
+   "reload": 2.32,
+   "damage": 129150,
+   "talent": "Sledgehammer",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/fa/Stage_Left.png/revision/latest/scale-to-width-down/500?cb=20241108085834"
+  },
+  {
+   "name": "M16A2",
+   "cls": "RIFLE",
+   "rarity": "HIGH_END",
+   "rpm": 400.0,
+   "magazine": 30.0,
+   "reload": 2.44,
+   "damage": 106948,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/ee/M16A2.png/revision/latest/scale-to-width-down/500?cb=20241108194222"
+  },
+  {
+   "name": "Whisper",
+   "cls": "RIFLE",
+   "rarity": "NAMED",
+   "rpm": 400.0,
+   "magazine": 30.0,
+   "reload": 2.44,
+   "damage": 106948,
+   "talent": "Behind You",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/ee/M16A2.png/revision/latest/scale-to-width-down/500?cb=20241108194222"
+  },
+  {
+   "name": "Resolute Mk47",
+   "cls": "RIFLE",
+   "rarity": "HIGH_END",
+   "rpm": 300.0,
+   "magazine": 30.0,
+   "reload": 1.94,
+   "damage": 124870,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/00/Resolute_Mk47.png/revision/latest/scale-to-width-down/500?cb=20241109023332"
+  },
+  {
+   "name": "Harmony",
+   "cls": "RIFLE",
+   "rarity": "NAMED",
+   "rpm": 300.0,
+   "magazine": 30.0,
+   "reload": 1.94,
+   "damage": 124870,
+   "talent": "In Sync",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/00/Resolute_Mk47.png/revision/latest/scale-to-width-down/500?cb=20241109023332"
+  },
+  {
+   "name": "Mk17",
+   "cls": "RIFLE",
+   "rarity": "HIGH_END",
+   "rpm": 275.0,
+   "magazine": 10.0,
+   "reload": 2.45,
+   "damage": 145815,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/fb/SCAR-H_TD2.png/revision/latest/scale-to-width-down/500?cb=20241109060347"
+  },
+  {
+   "name": "Everlasting Gaze",
+   "cls": "RIFLE",
+   "rarity": "NAMED",
+   "rpm": 275.0,
+   "magazine": 10.0,
+   "reload": 2.45,
+   "damage": 145815,
+   "talent": "Perpetuation",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/be/Police_Mk17_TD2.png/revision/latest/scale-to-width-down/500?cb=20241109060450"
+  },
+  {
+   "name": "SIG 716",
+   "cls": "RIFLE",
+   "rarity": "HIGH_END",
+   "rpm": 320.0,
+   "magazine": 20.0,
+   "reload": 2.68,
+   "damage": 121228,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/e2/SIG_716.png/revision/latest/scale-to-width-down/500?cb=20241109064148"
+  },
+  {
+   "name": "Artist's Tool",
+   "cls": "RIFLE",
+   "rarity": "NAMED",
+   "rpm": 320.0,
+   "magazine": 20.0,
+   "reload": 2.63,
+   "damage": 125834,
+   "talent": "Rifleman",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/90/Artist%27s_Tool.png/revision/latest/scale-to-width-down/500?cb=20241029003400"
+  },
+  {
+   "name": "UIC15 MOD2",
+   "cls": "RIFLE",
+   "rarity": "HIGH_END",
+   "rpm": 240.0,
+   "magazine": 30.0,
+   "reload": 1.73,
+   "damage": 150280,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/4/46/UIC15_MOD2.png/revision/latest/scale-to-width-down/500?cb=20241109082055"
+  },
+  {
+   "name": "Urban MDR",
+   "cls": "RIFLE",
+   "rarity": "HIGH_END",
+   "rpm": 380.0,
+   "magazine": 20.0,
+   "reload": 2.85,
+   "damage": 102947,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/1d/Dmr_div2.jpg/revision/latest/scale-to-width-down/500?cb=20241013170825"
+  },
+  {
+   "name": "Vindicator",
+   "cls": "RIFLE",
+   "rarity": "EXOTIC",
+   "rpm": 380.0,
+   "magazine": 40.0,
+   "reload": 2.85,
+   "damage": 102947,
+   "talent": "Ortiz Assault Interface",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/bb/Vindicator.png/revision/latest/scale-to-width-down/500?cb=20241109035000"
+  },
+  {
+   "name": "USC.45 ACP",
+   "cls": "RIFLE",
+   "rarity": "HIGH_END",
+   "rpm": 420.0,
+   "magazine": 20.0,
+   "reload": 2.88,
+   "damage": 97719,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/fe/USC.45_ACP.png/revision/latest/scale-to-width-down/500?cb=20241109090734"
+  },
+  {
+   "name": "1886",
+   "cls": "RIFLE",
+   "rarity": "HIGH_END",
+   "rpm": 100.0,
+   "magazine": 8.0,
+   "reload": 3.47,
+   "damage": 386892,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/e2/1886.png/revision/latest/scale-to-width-down/500?cb=20230624102951"
+  },
+  {
+   "name": "Diamondback",
+   "cls": "RIFLE",
+   "rarity": "EXOTIC",
+   "rpm": 100.0,
+   "magazine": 8.0,
+   "reload": 3.47,
+   "damage": 386892,
+   "talent": "Agonizing Bite",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/c5/Diamondback.png/revision/latest/scale-to-width-down/500?cb=20241109093652"
+  },
+  {
+   "name": "The Virginian",
+   "cls": "RIFLE",
+   "rarity": "NAMED",
+   "rpm": 100.0,
+   "magazine": 8.0,
+   "reload": 3.47,
+   "damage": 386892,
+   "talent": "Boomerang",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/e7/The_Virginian.png/revision/latest/scale-to-width-down/500?cb=20230612090717"
+  },
+  {
+   "name": "Ruthless",
+   "cls": "RIFLE",
+   "rarity": "EXOTIC",
+   "rpm": 400.0,
+   "magazine": 30.0,
+   "reload": 2.17,
+   "damage": 102143,
+   "talent": "Binary Trigger",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/10/Ruthless.png/revision/latest/scale-to-width-down/500?cb=20241110011106"
+  },
+  {
+   "name": "Merciless",
+   "cls": "RIFLE",
+   "rarity": "EXOTIC",
+   "rpm": 400.0,
+   "magazine": 30.0,
+   "reload": 2.17,
+   "damage": 102143,
+   "talent": "Binary Trigger",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/4/44/Merciless.png/revision/latest/scale-to-width-down/500?cb=20241110002303"
+  },
+  {
+   "name": "The Ravenous",
+   "cls": "RIFLE",
+   "rarity": "EXOTIC",
+   "rpm": 240.0,
+   "magazine": 60.0,
+   "reload": 2.4,
+   "damage": 134360,
+   "talent": "Geri and Freki",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/a/a5/Ravenous.png/revision/latest/scale-to-width-down/500?cb=20241112040719"
+  },
+  {
+   "name": "L86 LSW",
+   "cls": "LMG",
+   "rarity": "HIGH_END",
+   "rpm": 700.0,
+   "magazine": 30.0,
+   "reload": 3.18,
+   "damage": 61084,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/ec/Military_L86_LSW_TD2.png/revision/latest/scale-to-width-down/500?cb=20241028204108"
+  },
+  {
+   "name": "Tabula Rasa",
+   "cls": "LMG",
+   "rarity": "NAMED",
+   "rpm": 700.0,
+   "magazine": 30.0,
+   "reload": 3.18,
+   "damage": 61084,
+   "talent": "Steady Handed",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/52/Tabula_rasa.png/revision/latest/scale-to-width-down/500?cb=20241028204501"
+  },
+  {
+   "name": "M60",
+   "cls": "LMG",
+   "rarity": "HIGH_END",
+   "rpm": 600.0,
+   "magazine": 100.0,
+   "reload": 3.75,
+   "damage": 67698,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/a/a7/Classic_M60_TD2.png/revision/latest/scale-to-width-down/500?cb=20201229071801"
+  },
+  {
+   "name": "Good Times",
+   "cls": "LMG",
+   "rarity": "NAMED",
+   "rpm": 600.0,
+   "magazine": 100.0,
+   "reload": 3.75,
+   "damage": 65220,
+   "talent": "Fast Hands",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/fb/Black_Market_M60_E6_TD2.png/revision/latest/scale-to-width-down/500?cb=20201229071725"
+  },
+  {
+   "name": "The Headline-grabber",
+   "cls": "LMG",
+   "rarity": "NAMED",
+   "rpm": 600.0,
+   "magazine": 100.0,
+   "reload": 3.85,
+   "damage": 67698,
+   "talent": "Perfect Strained",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/57/The_Headline-grabber.png/revision/latest/scale-to-width-down/500?cb=20260513201042"
+  },
+  {
+   "name": "RPK-74",
+   "cls": "LMG",
+   "rarity": "HIGH_END",
+   "rpm": 600.0,
+   "magazine": 40.0,
+   "reload": 4.0,
+   "damage": 71524,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/ce/Classic_RPK-74_TD2.png/revision/latest/scale-to-width-down/500?cb=20201229064553"
+  },
+  {
+   "name": "New Reliable",
+   "cls": "LMG",
+   "rarity": "NAMED",
+   "rpm": 600.0,
+   "magazine": 40.0,
+   "reload": 2.86,
+   "damage": 71524,
+   "talent": "Optimized",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/0d/New_Reliable.png/revision/latest/scale-to-width-down/500?cb=20201229064634"
+  },
+  {
+   "name": "Rusty",
+   "cls": "LMG",
+   "rarity": "NAMED",
+   "rpm": 600.0,
+   "magazine": 40.0,
+   "reload": 4.0,
+   "damage": 71524,
+   "talent": "Pressure Point",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/ce/Classic_RPK-74_TD2.png/revision/latest/scale-to-width-down/500?cb=20201229064553"
+  },
+  {
+   "name": "M249 B",
+   "cls": "LMG",
+   "rarity": "HIGH_END",
+   "rpm": 850.0,
+   "magazine": 100.0,
+   "reload": 4.54,
+   "damage": 48289,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/3/36/M249_B_TD2.png/revision/latest/scale-to-width-down/500?cb=20201229065201"
+  },
+  {
+   "name": "Black Friday",
+   "cls": "LMG",
+   "rarity": "NAMED",
+   "rpm": 850.0,
+   "magazine": 100.0,
+   "reload": 4.54,
+   "damage": 58913,
+   "talent": "Unhinged",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/7e/Black_Friday.png/revision/latest/scale-to-width-down/500?cb=20201229065718"
+  },
+  {
+   "name": "Pestilence",
+   "cls": "LMG",
+   "rarity": "EXOTIC",
+   "rpm": 850.0,
+   "magazine": 100.0,
+   "reload": 4.54,
+   "damage": 48289,
+   "talent": "Plague of the Outcasts",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/dc/Pestilence-0.png/revision/latest/scale-to-width-down/500?cb=20201229064428"
+  },
+  {
+   "name": "The Stinger",
+   "cls": "LMG",
+   "rarity": "NAMED",
+   "rpm": 850.0,
+   "magazine": 100.0,
+   "reload": 4.54,
+   "damage": 48289,
+   "talent": "Swift",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/03/Stinger_LMG.png/revision/latest/scale-to-width-down/500?cb=20241105035546"
+  },
+  {
+   "name": "MG5",
+   "cls": "LMG",
+   "rarity": "HIGH_END",
+   "rpm": 800.0,
+   "magazine": 50.0,
+   "reload": 2.96,
+   "damage": 54310,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d0/MG5_TD2.png/revision/latest/scale-to-width-down/500?cb=20201229075522"
+  },
+  {
+   "name": "Big Show",
+   "cls": "LMG",
+   "rarity": "NAMED",
+   "rpm": 800.0,
+   "magazine": 50.0,
+   "reload": 2.96,
+   "damage": 54310,
+   "talent": "Thunder Strike",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d0/MG5_TD2.png/revision/latest/scale-to-width-down/500?cb=20201229075522"
+  },
+  {
+   "name": "Iron Lung",
+   "cls": "LMG",
+   "rarity": "EXOTIC",
+   "rpm": 800.0,
+   "magazine": 50.0,
+   "reload": 2.96,
+   "damage": 54310,
+   "talent": "Ardent",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/9f/Iron_Lung.png/revision/latest/scale-to-width-down/500?cb=20241105061307"
+  },
+  {
+   "name": "Sleipnir",
+   "cls": "LMG",
+   "rarity": "NAMED",
+   "rpm": 800.0,
+   "magazine": 50.0,
+   "reload": 2.96,
+   "damage": 54310,
+   "talent": "Frenzy",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d0/MG5_TD2.png/revision/latest/scale-to-width-down/500?cb=20201229075522"
+  },
+  {
+   "name": "IMI Negev",
+   "cls": "LMG",
+   "rarity": "HIGH_END",
+   "rpm": 750.0,
+   "magazine": 100.0,
+   "reload": 4.0,
+   "damage": 54595,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/01/IMI_Negev.png/revision/latest/scale-to-width-down/500?cb=20201229080046"
+  },
+  {
+   "name": "Bullet King",
+   "cls": "LMG",
+   "rarity": "EXOTIC",
+   "rpm": 750.0,
+   "magazine": 1000.0,
+   "reload": 0,
+   "damage": 54595,
+   "talent": "Bullet Hell",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/77/BulletKingLMG.png/revision/latest/scale-to-width-down/500?cb=20201229075653"
+  },
+  {
+   "name": "Carnage",
+   "cls": "LMG",
+   "rarity": "NAMED",
+   "rpm": 750.0,
+   "magazine": 100.0,
+   "reload": 4.0,
+   "damage": 54595,
+   "talent": "Sadist",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/01/IMI_Negev.png/revision/latest/scale-to-width-down/500?cb=20201229080046"
+  },
+  {
+   "name": "Stoner LAMG",
+   "cls": "LMG",
+   "rarity": "HIGH_END",
+   "rpm": 580.0,
+   "magazine": 200.0,
+   "reload": 3.0,
+   "damage": 62347,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/60/Stoner_LAMG.png/revision/latest/scale-to-width-down/500?cb=20241105193944"
+  },
+  {
+   "name": "Bluescreen",
+   "cls": "LMG",
+   "rarity": "EXOTIC",
+   "rpm": 580.0,
+   "magazine": 200.0,
+   "reload": 3.0,
+   "damage": 62347,
+   "talent": "Disruptor Rounds",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d3/Bluescreen.png/revision/latest/scale-to-width-down/500?cb=20241105194012"
+  },
+  {
+   "name": "Quiet Roar",
+   "cls": "LMG",
+   "rarity": "NAMED",
+   "rpm": 580.0,
+   "magazine": 200.0,
+   "reload": 3.0,
+   "damage": 62347,
+   "talent": "Overwhelm",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/60/Stoner_LAMG.png/revision/latest/scale-to-width-down/500?cb=20241105193944"
+  },
+  {
+   "name": "GR9",
+   "cls": "LMG",
+   "rarity": "HIGH_END",
+   "rpm": 750.0,
+   "magazine": 200.0,
+   "reload": 3.63,
+   "damage": 49469,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/c6/Dare.png/revision/latest/scale-to-width-down/500?cb=20241028202359"
+  },
+  {
+   "name": "Cricket",
+   "cls": "LMG",
+   "rarity": "NAMED",
+   "rpm": 750.0,
+   "magazine": 200.0,
+   "reload": 3.63,
+   "damage": 49469,
+   "talent": "Precision Strike",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/c6/Dare.png/revision/latest/scale-to-width-down/500?cb=20241028202359"
+  },
+  {
+   "name": "Dare",
+   "cls": "LMG",
+   "rarity": "NAMED",
+   "rpm": 750.0,
+   "magazine": 200.0,
+   "reload": 3.63,
+   "damage": 49469,
+   "talent": "Flatline",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/c6/Dare.png/revision/latest/scale-to-width-down/500?cb=20241028202359"
+  },
+  {
+   "name": "CETME Ameli",
+   "cls": "LMG",
+   "rarity": "HIGH_END",
+   "rpm": 1000.0,
+   "magazine": 55.0,
+   "reload": 5.5,
+   "damage": 0,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/16/Big_Alejandro.png/revision/latest/scale-to-width-down/500?cb=20211028162337"
+  },
+  {
+   "name": "Big Alejandro",
+   "cls": "LMG",
+   "rarity": "EXOTIC",
+   "rpm": 1100.0,
+   "magazine": 200.0,
+   "reload": 4.03,
+   "damage": 0,
+   "talent": "Cover Shooter",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/23/TD2_Big_Alejandro.png/revision/latest/scale-to-width-down/500?cb=20260307181400"
+  },
+  {
+   "name": "M44",
+   "cls": "MMR",
+   "rarity": "HIGH_END",
+   "rpm": 55.0,
+   "magazine": 5.0,
+   "reload": 4.92,
+   "damage": 433456,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/9a/Classic_M44_Carbine_TD2.png/revision/latest/scale-to-width-down/500?cb=20241031205907"
+  },
+  {
+   "name": "Oh Carol",
+   "cls": "MMR",
+   "rarity": "NAMED",
+   "rpm": 55.0,
+   "magazine": 5.0,
+   "reload": 4.92,
+   "damage": 433456,
+   "talent": "Twinkling Lights",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/f6/Oh_carol.png/revision/latest/scale-to-width-down/500?cb=20241031233450"
+  },
+  {
+   "name": "The White Death",
+   "cls": "MMR",
+   "rarity": "NAMED",
+   "rpm": 55.0,
+   "magazine": 5.0,
+   "reload": 4.92,
+   "damage": 433456,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/9a/Classic_M44_Carbine_TD2.png/revision/latest/scale-to-width-down/500?cb=20241031205907"
+  },
+  {
+   "name": "SRS",
+   "cls": "MMR",
+   "rarity": "HIGH_END",
+   "rpm": 60.0,
+   "magazine": 7.0,
+   "reload": 4.29,
+   "damage": 409255,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/7f/SRS_A1_TD2.png/revision/latest/scale-to-width-down/500?cb=20241031220540"
+  },
+  {
+   "name": "Mantis",
+   "cls": "MMR",
+   "rarity": "EXOTIC",
+   "rpm": 60.0,
+   "magazine": 7.0,
+   "reload": 4.29,
+   "damage": 409255,
+   "talent": "In Plain Sight",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d8/Mantis_%28Sniper%29.png/revision/latest/scale-to-width-down/500?cb=20241031214045"
+  },
+  {
+   "name": "Pinprick",
+   "cls": "MMR",
+   "rarity": "NAMED",
+   "rpm": 60.0,
+   "magazine": 7.0,
+   "reload": 4.29,
+   "damage": 409255,
+   "talent": "First Blood",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/cc/Pinprick.png/revision/latest/scale-to-width-down/500?cb=20241031214126"
+  },
+  {
+   "name": "SVD",
+   "cls": "MMR",
+   "rarity": "HIGH_END",
+   "rpm": 260.0,
+   "magazine": 10.0,
+   "reload": 2.85,
+   "damage": 156626,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/cd/Surplus_SVD_TD2.png/revision/latest/scale-to-width-down/500?cb=20241031222051"
+  },
+  {
+   "name": "Commando",
+   "cls": "MMR",
+   "rarity": "NAMED",
+   "rpm": 260.0,
+   "magazine": 10.0,
+   "reload": 2.85,
+   "damage": 156626,
+   "talent": "Naked",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/50/Commando.png/revision/latest/scale-to-width-down/500?cb=20241031222139"
+  },
+  {
+   "name": "Dread Edict",
+   "cls": "MMR",
+   "rarity": "EXOTIC",
+   "rpm": 260.0,
+   "magazine": 10.0,
+   "reload": 2.48,
+   "damage": 156626,
+   "talent": "Full Stop",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/b4/Dead_Edict_new.png/revision/latest/scale-to-width-down/500?cb=20241031222207"
+  },
+  {
+   "name": "M700",
+   "cls": "MMR",
+   "rarity": "HIGH_END",
+   "rpm": 55.0,
+   "magazine": 7.0,
+   "reload": 7.05,
+   "damage": 441461,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/7c/M700_Classic_TD2.png/revision/latest/scale-to-width-down/500?cb=20190718190836"
+  },
+  {
+   "name": "Brutus",
+   "cls": "MMR",
+   "rarity": "NAMED",
+   "rpm": 55.0,
+   "magazine": 7.0,
+   "reload": 3.98,
+   "damage": 412412,
+   "talent": "Behind You",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/64/M700_Carbon_TD2.png/revision/latest/scale-to-width-down/500?cb=20190718190813"
+  },
+  {
+   "name": "Ekim's Long Stick",
+   "cls": "MMR",
+   "rarity": "NAMED",
+   "rpm": 55.0,
+   "magazine": 7.0,
+   "reload": 7.05,
+   "damage": 441461,
+   "talent": "Ranger",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/7c/M700_Classic_TD2.png/revision/latest/scale-to-width-down/500?cb=20190718190836"
+  },
+  {
+   "name": "SR-1",
+   "cls": "MMR",
+   "rarity": "HIGH_END",
+   "rpm": 60.0,
+   "magazine": 5.0,
+   "reload": 3.15,
+   "damage": 409255,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/58/DRS-1_TD2.png/revision/latest/scale-to-width-down/500?cb=20241028222437"
+  },
+  {
+   "name": "Adrestia",
+   "cls": "MMR",
+   "rarity": "NAMED",
+   "rpm": 60.0,
+   "magazine": 5.0,
+   "reload": 3.15,
+   "damage": 409255,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/58/DRS-1_TD2.png/revision/latest/scale-to-width-down/500?cb=20241028222437"
+  },
+  {
+   "name": "Designated Hitter",
+   "cls": "MMR",
+   "rarity": "NAMED",
+   "rpm": 60.0,
+   "magazine": 5.0,
+   "reload": 3.15,
+   "damage": 409255,
+   "talent": "Reformation",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/8/8f/Designated_Hitter.png/revision/latest/scale-to-width-down/500?cb=20241028222538"
+  },
+  {
+   "name": "SOCOM Mk20 SSR",
+   "cls": "MMR",
+   "rarity": "HIGH_END",
+   "rpm": 275.0,
+   "magazine": 20.0,
+   "reload": 4.99,
+   "damage": 145815,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/6d/SOCOM_Mk12_SSR_TD2.png/revision/latest/scale-to-width-down/500?cb=20241031222807"
+  },
+  {
+   "name": "The Darkness",
+   "cls": "MMR",
+   "rarity": "NAMED",
+   "rpm": 275.0,
+   "magazine": 20.0,
+   "reload": 4.99,
+   "damage": 145815,
+   "talent": "Eyeless",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/6d/SOCOM_Mk12_SSR_TD2.png/revision/latest/scale-to-width-down/500?cb=20241031222807"
+  },
+  {
+   "name": "Tactical .308",
+   "cls": "MMR",
+   "rarity": "HIGH_END",
+   "rpm": 70.0,
+   "magazine": 7.0,
+   "reload": 3.04,
+   "damage": 403709,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/2c/Scalpel.png/revision/latest/scale-to-width-down/500?cb=20241028224740"
+  },
+  {
+   "name": "Scalpel",
+   "cls": "MMR",
+   "rarity": "NAMED",
+   "rpm": 70.0,
+   "magazine": 7.0,
+   "reload": 3.04,
+   "damage": 403709,
+   "talent": "Future Perfection",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/2c/Scalpel.png/revision/latest/scale-to-width-down/500?cb=20241028224740"
+  },
+  {
+   "name": "G28",
+   "cls": "MMR",
+   "rarity": "HIGH_END",
+   "rpm": 180.0,
+   "magazine": 20.0,
+   "reload": 3.6,
+   "damage": 206376,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d3/G28.png/revision/latest/scale-to-width-down/500?cb=20241103035632"
+  },
+  {
+   "name": "Relic",
+   "cls": "MMR",
+   "rarity": "NAMED",
+   "rpm": 180.0,
+   "magazine": 20.0,
+   "reload": 3.6,
+   "damage": 206376,
+   "talent": "Determined",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d3/G28.png/revision/latest/scale-to-width-down/500?cb=20241103035632"
+  },
+  {
+   "name": "Sacrum Imperium",
+   "cls": "MMR",
+   "rarity": "EXOTIC",
+   "rpm": 180.0,
+   "magazine": 20.0,
+   "reload": 3.6,
+   "damage": 206376,
+   "talent": "The Trap",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/91/Sacrum_imperium.png/revision/latest/scale-to-width-down/500?cb=20241103035604"
+  },
+  {
+   "name": "Nemesis",
+   "cls": "MMR",
+   "rarity": "EXOTIC",
+   "rpm": 50.0,
+   "magazine": 5.0,
+   "reload": 3.2,
+   "damage": 940240,
+   "talent": "Electromagnetic Accelerator",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/65/Nemmy.png/revision/latest/scale-to-width-down/500?cb=20241103035849"
+  },
+  {
+   "name": "T821",
+   "cls": "SMG",
+   "rarity": "HIGH_END",
+   "rpm": 550.0,
+   "magazine": 32.0,
+   "reload": 1.47,
+   "damage": 76899,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/2a/Police_T821_TD2.png/revision/latest/scale-to-width-down/500?cb=20201217133311"
+  },
+  {
+   "name": "MP5",
+   "cls": "SMG",
+   "rarity": "HIGH_END",
+   "rpm": 800.0,
+   "magazine": 30.0,
+   "reload": 1.79,
+   "damage": 53893,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/f4/MP5A2_TD2.png/revision/latest/scale-to-width-down/500?cb=20201217134319"
+  },
+  {
+   "name": "Cabaret",
+   "cls": "SMG",
+   "rarity": "NAMED",
+   "rpm": 800.0,
+   "magazine": 30.0,
+   "reload": 1.79,
+   "damage": 53893,
+   "talent": "Thunder Strike",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/03/MP5_ST_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217134318"
+  },
+  {
+   "name": "MP7",
+   "cls": "SMG",
+   "rarity": "HIGH_END",
+   "rpm": 950.0,
+   "magazine": 40.0,
+   "reload": 1.6,
+   "damage": 46395,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/f3/Tom_Clancy%27s_The_Division_2_Screenshot_2020.12.15_-_13.15.21.71.png/revision/latest/scale-to-width-down/500?cb=20201217123710"
+  },
+  {
+   "name": "Oxpecker",
+   "cls": "SMG",
+   "rarity": "EXOTIC",
+   "rpm": 950.0,
+   "magazine": 50.0,
+   "reload": 1.6,
+   "damage": 46395,
+   "talent": "Symbiosis",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/6d/Oxpecker.png/revision/latest/scale-to-width-down/500?cb=20250312051955"
+  },
+  {
+   "name": "Swap Chain",
+   "cls": "SMG",
+   "rarity": "NAMED",
+   "rpm": 950.0,
+   "magazine": 40.0,
+   "reload": 1.6,
+   "damage": 46395,
+   "talent": "Unwavering",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/62/Swap_Chain.png/revision/latest/scale-to-width-down/500?cb=20250301105137"
+  },
+  {
+   "name": "Vector",
+   "cls": "SMG",
+   "rarity": "HIGH_END",
+   "rpm": 1200.0,
+   "magazine": 25.0,
+   "reload": 2.38,
+   "damage": 38295,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/cf/First_Wave_Vector_45_ACP_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217124528"
+  },
+  {
+   "name": "Dark Winter",
+   "cls": "SMG",
+   "rarity": "NAMED",
+   "rpm": 1200.0,
+   "magazine": 25.0,
+   "reload": 2.38,
+   "damage": 40430,
+   "talent": "Killer",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/b6/Dark_Winter.png/revision/latest/scale-to-width-down/500?cb=20241027231753"
+  },
+  {
+   "name": "Ouroboros",
+   "cls": "SMG",
+   "rarity": "EXOTIC",
+   "rpm": 1.403,
+   "magazine": 50.0,
+   "reload": 2.06,
+   "damage": 38295,
+   "talent": "Rule Them All",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/dc/Ouroboros_Screenshot.png/revision/latest/scale-to-width-down/500?cb=20241022064801"
+  },
+  {
+   "name": "SMG-9",
+   "cls": "SMG",
+   "rarity": "HIGH_END",
+   "rpm": 1000.0,
+   "magazine": 32.0,
+   "reload": 2.3,
+   "damage": 48501,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d0/Converted_SMG-9_A2_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217145308"
+  },
+  {
+   "name": "AUG-A3",
+   "cls": "SMG",
+   "rarity": "HIGH_END",
+   "rpm": 725.0,
+   "magazine": 25.0,
+   "reload": 2.31,
+   "damage": 58651,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/ec/AUG_A3_Para_XS_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217122645"
+  },
+  {
+   "name": "PP-19",
+   "cls": "SMG",
+   "rarity": "HIGH_END",
+   "rpm": 700.0,
+   "magazine": 53.0,
+   "reload": 1.46,
+   "damage": 63579,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/74/PP-19_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217161605"
+  },
+  {
+   "name": "Cold Relations",
+   "cls": "SMG",
+   "rarity": "NAMED",
+   "rpm": 700.0,
+   "magazine": 53.0,
+   "reload": 1.46,
+   "damage": 63579,
+   "talent": "Strained",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/ec/Enhanced_PP-19_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217162040"
+  },
+  {
+   "name": "UMP-45",
+   "cls": "SMG",
+   "rarity": "HIGH_END",
+   "rpm": 650.0,
+   "magazine": 25.0,
+   "reload": 1.67,
+   "damage": 63677,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/c3/Police_UMP45_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217134545"
+  },
+  {
+   "name": "M1928",
+   "cls": "SMG",
+   "rarity": "HIGH_END",
+   "rpm": 600.0,
+   "magazine": 30.0,
+   "reload": 1.46,
+   "damage": 78399,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/26/M1928_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217133005"
+  },
+  {
+   "name": "Tommy Gun",
+   "cls": "SMG",
+   "rarity": "HIGH_END",
+   "rpm": 900.0,
+   "magazine": 50.0,
+   "reload": 1.54,
+   "damage": 50616,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/b9/Tommy_Gun_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217133021"
+  },
+  {
+   "name": "Grown Great",
+   "cls": "SMG",
+   "rarity": "NAMED",
+   "rpm": 900.0,
+   "magazine": 50.0,
+   "reload": 1.54,
+   "damage": 50616,
+   "talent": "Stabilize",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/0d/Grown_Great.png/revision/latest/scale-to-width-down/500?cb=20240929152827"
+  },
+  {
+   "name": "The Sleigher",
+   "cls": "SMG",
+   "rarity": "NAMED",
+   "rpm": 250.0,
+   "magazine": 50.0,
+   "reload": 2.3,
+   "damage": 90897,
+   "talent": "Hidden Rock",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/7d/The_Sleigher.png/revision/latest/scale-to-width-down/500?cb=20201217133021"
+  },
+  {
+   "name": "MPX",
+   "cls": "SMG",
+   "rarity": "HIGH_END",
+   "rpm": 850.0,
+   "magazine": 30.0,
+   "reload": 2.09,
+   "damage": 50989,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/95/SIG_MPX.png/revision/latest/scale-to-width-down/500?cb=20201217152112"
+  },
+  {
+   "name": "The Apartment",
+   "cls": "SMG",
+   "rarity": "NAMED",
+   "rpm": 850.0,
+   "magazine": 30.0,
+   "reload": 2.09,
+   "damage": 50989,
+   "talent": "Measured",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/95/SIG_MPX.png/revision/latest/scale-to-width-down/500?cb=20201217152112"
+  },
+  {
+   "name": "Backfire",
+   "cls": "SMG",
+   "rarity": "EXOTIC",
+   "rpm": 850.0,
+   "magazine": 56.0,
+   "reload": 2.09,
+   "damage": 50550,
+   "talent": "Payment in Kind",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/1e/Backfire.png/revision/latest/scale-to-width-down/500?cb=20241022094254"
+  },
+  {
+   "name": "Safety Distance",
+   "cls": "SMG",
+   "rarity": "NAMED",
+   "rpm": 850.0,
+   "magazine": 30.0,
+   "reload": 2.09,
+   "damage": 50989,
+   "talent": "Outsider",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/fa/Safety_Distance.png/revision/latest/scale-to-width-down/500?cb=20201217152104"
+  },
+  {
+   "name": "CMMG Banshee",
+   "cls": "SMG",
+   "rarity": "HIGH_END",
+   "rpm": 900.0,
+   "magazine": 32.0,
+   "reload": 1.92,
+   "damage": 47838,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/3/3b/CMMG_Banshee.png/revision/latest/scale-to-width-down/500?cb=20241028212123"
+  },
+  {
+   "name": "The Grudge",
+   "cls": "SMG",
+   "rarity": "NAMED",
+   "rpm": 900.0,
+   "magazine": 32.0,
+   "reload": 1.92,
+   "damage": 47838,
+   "talent": "Vindictive",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/3/3b/CMMG_Banshee.png/revision/latest/scale-to-width-down/500?cb=20241028212123"
+  },
+  {
+   "name": "Lady Death",
+   "cls": "SMG",
+   "rarity": "EXOTIC",
+   "rpm": 900.0,
+   "magazine": 32.0,
+   "reload": 1.92,
+   "damage": 40440,
+   "talent": "Breathe Free",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/a/a7/Lady_Death.png/revision/latest/scale-to-width-down/500?cb=20241028212216"
+  },
+  {
+   "name": "P90",
+   "cls": "SMG",
+   "rarity": "HIGH_END",
+   "rpm": 1100.0,
+   "magazine": 50.0,
+   "reload": 1.57,
+   "damage": 39449,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/c2/P90.png/revision/latest/scale-to-width-down/500?cb=20201217130203"
+  },
+  {
+   "name": "The Chatterbox",
+   "cls": "SMG",
+   "rarity": "EXOTIC",
+   "rpm": 850.0,
+   "magazine": 50.0,
+   "reload": 1.57,
+   "damage": 39449,
+   "talent": "Incessant Chatter",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/2a/The_Chatterbox.png/revision/latest/scale-to-width-down/500?cb=20241022094623"
+  },
+  {
+   "name": "Emeline's Guard",
+   "cls": "SMG",
+   "rarity": "NAMED",
+   "rpm": 1100.0,
+   "magazine": 50.0,
+   "reload": 1.57,
+   "damage": 39449,
+   "talent": "Preservation",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/8/84/Emeline%27s_Guard.png/revision/latest/scale-to-width-down/500?cb=20201217130217"
+  },
+  {
+   "name": "Double Barrel Sawed Off",
+   "cls": "SHOTGUN",
+   "rarity": "HIGH_END",
+   "rpm": 200.0,
+   "magazine": 2.0,
+   "reload": 2.51,
+   "damage": 79463,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/11/Double_Barrel_Sawed_Off_TD2.png/revision/latest/scale-to-width-down/500?cb=20241018045052"
+  },
+  {
+   "name": "Backup Boomstick",
+   "cls": "SHOTGUN",
+   "rarity": "NAMED",
+   "rpm": 200.0,
+   "magazine": 2.0,
+   "reload": 2.51,
+   "damage": 79463,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/11/Double_Barrel_Sawed_Off_TD2.png/revision/latest/scale-to-width-down/500?cb=20241018045052"
+  },
+  {
+   "name": "Firestarter",
+   "cls": "SHOTGUN",
+   "rarity": "NAMED",
+   "rpm": 200.0,
+   "magazine": 2.0,
+   "reload": 2.51,
+   "damage": 79463,
+   "talent": "Primer Rounds",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/11/Firestarter.png/revision/latest/scale-to-width-down/500?cb=20241018045132"
+  },
+  {
+   "name": "Double Barrel Shotgun",
+   "cls": "SHOTGUN",
+   "rarity": "HIGH_END",
+   "rpm": 200.0,
+   "magazine": 2.0,
+   "reload": 3.89,
+   "damage": 84747,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/69/Double_Barrel_Shotgun_Div2.png/revision/latest/scale-to-width-down/500?cb=20241021070943"
+  },
+  {
+   "name": "Boomstick",
+   "cls": "SHOTGUN",
+   "rarity": "NAMED",
+   "rpm": 200.0,
+   "magazine": 2.0,
+   "reload": 3.89,
+   "damage": 84747,
+   "talent": "Pumped Up",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/e4/Boomstick_Div2.png/revision/latest/scale-to-width-down/500?cb=20241021071018"
+  },
+  {
+   "name": "M870",
+   "cls": "SHOTGUN",
+   "rarity": "HIGH_END",
+   "rpm": 75.0,
+   "magazine": 5.0,
+   "reload": 3.35,
+   "damage": 87941,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/93/Remington_870_Express.png/revision/latest/scale-to-width-down/500?cb=20241025201548"
+  },
+  {
+   "name": "Cuélebre",
+   "cls": "SHOTGUN",
+   "rarity": "NAMED",
+   "rpm": 75.0,
+   "magazine": 5.0,
+   "reload": 3.35,
+   "damage": 87941,
+   "talent": "Jazz Hands",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/79/Cuelebre.png/revision/latest/scale-to-width-down/500?cb=20241025201743"
+  },
+  {
+   "name": "SASG-12",
+   "cls": "SHOTGUN",
+   "rarity": "HIGH_END",
+   "rpm": 180.0,
+   "magazine": 7.0,
+   "reload": 3.05,
+   "damage": 43718,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/2c/SASG-12d2.png/revision/latest/scale-to-width-down/500?cb=20241022030509"
+  },
+  {
+   "name": "Tsunami",
+   "cls": "SHOTGUN",
+   "rarity": "NAMED",
+   "rpm": 180.0,
+   "magazine": 7.0,
+   "reload": 3.05,
+   "damage": 43718,
+   "talent": "Pummel",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/c4/Tsunami.png/revision/latest/scale-to-width-down/500?cb=20241025202102"
+  },
+  {
+   "name": "Super 90",
+   "cls": "SHOTGUN",
+   "rarity": "HIGH_END",
+   "rpm": 160.0,
+   "magazine": 8.0,
+   "reload": 4.65,
+   "damage": 48733,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/53/Super_90_TD2.png/revision/latest/scale-to-width-down/500?cb=20241022034357"
+  },
+  {
+   "name": "Sheriff",
+   "cls": "SHOTGUN",
+   "rarity": "EXOTIC",
+   "rpm": 160.0,
+   "magazine": 8.0,
+   "reload": 2.92,
+   "damage": 939650,
+   "talent": "Autentico",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d3/SheriffExotic.png/revision/latest/scale-to-width-down/500?cb=20260217150553"
+  },
+  {
+   "name": "Enforcer",
+   "cls": "SHOTGUN",
+   "rarity": "NAMED",
+   "rpm": 160.0,
+   "magazine": 8.0,
+   "reload": 4.65,
+   "damage": 48733,
+   "talent": "Pummel",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/a/a7/Enforcer-shotgun.png/revision/latest/scale-to-width-down/500?cb=20241022161456"
+  },
+  {
+   "name": "Like Glue",
+   "cls": "SHOTGUN",
+   "rarity": "NAMED",
+   "rpm": 160.0,
+   "magazine": 8.0,
+   "reload": 4.65,
+   "damage": 48733,
+   "talent": "Brazen",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/53/Super_90_TD2.png/revision/latest/scale-to-width-down/500?cb=20241022034357"
+  },
+  {
+   "name": "ACS-12",
+   "cls": "SHOTGUN",
+   "rarity": "HIGH_END",
+   "rpm": 300.0,
+   "magazine": 20.0,
+   "reload": 3.35,
+   "damage": 22592,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/f4/ACS-12.png/revision/latest/scale-to-width-down/500?cb=20241022045353"
+  },
+  {
+   "name": "Lefty",
+   "cls": "SHOTGUN",
+   "rarity": "NAMED",
+   "rpm": 300.0,
+   "magazine": 20.0,
+   "reload": 3.35,
+   "damage": 22592,
+   "talent": "Sledgehammer",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/03/Lefty.png/revision/latest/scale-to-width-down/500?cb=20241022054235"
+  },
+  {
+   "name": "Stack Broker",
+   "cls": "SHOTGUN",
+   "rarity": "NAMED",
+   "rpm": 468.0,
+   "magazine": 20.0,
+   "reload": 2.75,
+   "damage": 364440,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d8/Stack_Broker.png/revision/latest/scale-to-width-down/500?cb=20251128135246"
+  },
+  {
+   "name": "Rock n' Roll",
+   "cls": "SHOTGUN",
+   "rarity": "NAMED",
+   "rpm": 300.0,
+   "magazine": 30.0,
+   "reload": 3.35,
+   "damage": 22592,
+   "talent": "Extra",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/1f/Rock-n-roll-500x500.png/revision/latest/scale-to-width-down/500?cb=20241022053813"
+  },
+  {
+   "name": "SPAS-12",
+   "cls": "SHOTGUN",
+   "rarity": "HIGH_END",
+   "rpm": 70.0,
+   "magazine": 8.0,
+   "reload": 5.5,
+   "damage": 89479,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/a/a3/SPAS-12_TD2.png/revision/latest/scale-to-width-down/500?cb=20241022053545"
+  },
+  {
+   "name": "The Lullaby",
+   "cls": "SHOTGUN",
+   "rarity": "EXOTIC",
+   "rpm": 70.0,
+   "magazine": 8.0,
+   "reload": 5.5,
+   "damage": 89479,
+   "talent": "Sandman",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/3/3d/Lullaby_Div2.png/revision/latest/scale-to-width-down/500?cb=20241022054957"
+  },
+  {
+   "name": "Sweet Dreams",
+   "cls": "SHOTGUN",
+   "rarity": "EXOTIC",
+   "rpm": 70.0,
+   "magazine": 8.0,
+   "reload": 5.5,
+   "damage": 89479,
+   "talent": "Sandman",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d1/Sweet_dreams_Div2.png/revision/latest/scale-to-width-down/500?cb=20241022055500"
+  },
+  {
+   "name": "Thorn",
+   "cls": "SHOTGUN",
+   "rarity": "NAMED",
+   "rpm": 70.0,
+   "magazine": 8.0,
+   "reload": 5.5,
+   "damage": 89479,
+   "talent": "Brazen",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/a/a3/SPAS-12_TD2.png/revision/latest/scale-to-width-down/500?cb=20241022053545"
+  },
+  {
+   "name": "SIX12",
+   "cls": "SHOTGUN",
+   "rarity": "HIGH_END",
+   "rpm": 130.0,
+   "magazine": 7.0,
+   "reload": 3.0,
+   "damage": 51184,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/53/SIX12.png/revision/latest/scale-to-width-down/500?cb=20241022065939"
+  },
+  {
+   "name": "The Mop",
+   "cls": "SHOTGUN",
+   "rarity": "NAMED",
+   "rpm": 130.0,
+   "magazine": 7.0,
+   "reload": 3.0,
+   "damage": 51184,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/53/SIX12.png/revision/latest/scale-to-width-down/500?cb=20241022065939"
+  },
+  {
+   "name": "Scorpio",
+   "cls": "SHOTGUN",
+   "rarity": "EXOTIC",
+   "rpm": 130.0,
+   "magazine": 7.0,
+   "reload": 3.0,
+   "damage": 51184,
+   "talent": "Septic Shock",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/69/Scorpio.png/revision/latest/scale-to-width-down/500?cb=20241022070409"
+  },
+  {
+   "name": "KSG",
+   "cls": "SHOTGUN",
+   "rarity": "HIGH_END",
+   "rpm": 70.0,
+   "magazine": 12.0,
+   "reload": 7.99,
+   "damage": 84845,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/b6/KSG-Ingame.png/revision/latest/scale-to-width-down/500?cb=20241022082035"
+  },
+  {
+   "name": "Overlord",
+   "cls": "SHOTGUN",
+   "rarity": "EXOTIC",
+   "rpm": 70.0,
+   "magazine": 12.0,
+   "reload": 7.99,
+   "damage": 84845,
+   "talent": "Capitulate",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/2d/Overlord-shotgun.png/revision/latest/scale-to-width-down/500?cb=20241022082105"
+  },
+  {
+   "name": "The Send-Off",
+   "cls": "SHOTGUN",
+   "rarity": "NAMED",
+   "rpm": 70.0,
+   "magazine": 12.0,
+   "reload": 7.99,
+   "damage": 84845,
+   "talent": "Distance",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/b6/KSG-Ingame.png/revision/latest/scale-to-width-down/500?cb=20241022082035"
+  },
+  {
+   "name": "686 Magnum",
+   "cls": "PISTOL",
+   "rarity": "HIGH_END",
+   "rpm": 160.0,
+   "magazine": 6.0,
+   "reload": 2.54,
+   "damage": 256545,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/4/49/Model_686_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217173622"
+  },
+  {
+   "name": "The Harvest",
+   "cls": "PISTOL",
+   "rarity": "NAMED",
+   "rpm": 149.0,
+   "magazine": 6.0,
+   "reload": 2.54,
+   "damage": 256545,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/4/49/Model_686_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217173622"
+  },
+  {
+   "name": "Orbit",
+   "cls": "PISTOL",
+   "rarity": "NAMED",
+   "rpm": 160.0,
+   "magazine": 6.0,
+   "reload": 2.54,
+   "damage": 256545,
+   "talent": "Finisher",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/a/a2/Orbit.png/revision/latest/scale-to-width-down/500?cb=20241018043641"
+  },
+  {
+   "name": "Prophet",
+   "cls": "PISTOL",
+   "rarity": "NAMED",
+   "rpm": 160.0,
+   "magazine": 6.0,
+   "reload": 2.54,
+   "damage": 256545,
+   "talent": "Determined",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/4/49/Model_686_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217173622"
+  },
+  {
+   "name": "Regulus",
+   "cls": "PISTOL",
+   "rarity": "EXOTIC",
+   "rpm": 160.0,
+   "magazine": 6.0,
+   "reload": 2.54,
+   "damage": 282072,
+   "talent": "Regicide",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/05/Regulus.png/revision/latest/scale-to-width-down/500?cb=20241022064649"
+  },
+  {
+   "name": "M1911",
+   "cls": "PISTOL",
+   "rarity": "HIGH_END",
+   "rpm": 310.0,
+   "magazine": 7.0,
+   "reload": 2.24,
+   "damage": 129854,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/b8/M1911_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217174209"
+  },
+  {
+   "name": "Mozambique Special",
+   "cls": "PISTOL",
+   "rarity": "NAMED",
+   "rpm": 310.0,
+   "magazine": 7.0,
+   "reload": 2.33,
+   "damage": 117409,
+   "talent": "Breadbasket",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/eb/M45A1_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217174223"
+  },
+  {
+   "name": "Quickstep",
+   "cls": "PISTOL",
+   "rarity": "NAMED",
+   "rpm": 388.0,
+   "magazine": 7.0,
+   "reload": 2.12,
+   "damage": 0,
+   "talent": "Sport Mode",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/b6/Quickstep.png/revision/latest?cb=20251023172907"
+  },
+  {
+   "name": "M9",
+   "cls": "PISTOL",
+   "rarity": "HIGH_END",
+   "rpm": 350.0,
+   "magazine": 15.0,
+   "reload": 1.9,
+   "damage": 102563,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/15/Military_M9_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217174619"
+  },
+  {
+   "name": "Mosquito",
+   "cls": "PISTOL",
+   "rarity": "EXOTIC",
+   "rpm": 350.0,
+   "magazine": 15.0,
+   "reload": 1.9,
+   "damage": 102563,
+   "talent": "Mosquito Song",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/0a/Mosquito_Exotic.png/revision/latest/scale-to-width-down/500?cb=20241016225452"
+  },
+  {
+   "name": "PF45",
+   "cls": "PISTOL",
+   "rarity": "HIGH_END",
+   "rpm": 370.0,
+   "magazine": 10.0,
+   "reload": 1.74,
+   "damage": 100704,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/3/34/First_wave_PF45_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217174950"
+  },
+  {
+   "name": "Busy Little Bee",
+   "cls": "PISTOL",
+   "rarity": "EXOTIC",
+   "rpm": 400.0,
+   "magazine": 30.0,
+   "reload": 1.77,
+   "damage": 100704,
+   "talent": "Busy Little Bee",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/f6/Busy_little_bee.jpg/revision/latest/scale-to-width-down/500?cb=20241017015927"
+  },
+  {
+   "name": "Lightning Rod",
+   "cls": "PISTOL",
+   "rarity": "NAMED",
+   "rpm": 370.0,
+   "magazine": 10.0,
+   "reload": 1.77,
+   "damage": 93941,
+   "talent": "Salvage",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/62/Lightning_Rod.png/revision/latest/scale-to-width-down/500?cb=20201217174959"
+  },
+  {
+   "name": "Px4 Storm",
+   "cls": "PISTOL",
+   "rarity": "HIGH_END",
+   "rpm": 380.0,
+   "magazine": 14.0,
+   "reload": 1.63,
+   "damage": 91670,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/5b/Px4_storm_type_F_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217175937"
+  },
+  {
+   "name": "X-45",
+   "cls": "PISTOL",
+   "rarity": "HIGH_END",
+   "rpm": 400.0,
+   "magazine": 15.0,
+   "reload": 1.99,
+   "damage": 88301,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/14/X-45_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217180114"
+  },
+  {
+   "name": "93R",
+   "cls": "PISTOL",
+   "rarity": "HIGH_END",
+   "rpm": 700.0,
+   "magazine": 20.0,
+   "reload": 1.71,
+   "damage": 52965,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/58/93R_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217175131"
+  },
+  {
+   "name": "Tempest",
+   "cls": "PISTOL",
+   "rarity": "EXOTIC",
+   "rpm": 700.0,
+   "magazine": 15.0,
+   "reload": 2.38,
+   "damage": 62714,
+   "talent": "Restrained",
+   "image": ""
+  },
+  {
+   "name": "Sharpshooter 93R",
+   "cls": "PISTOL",
+   "rarity": "NAMED",
+   "rpm": 700.0,
+   "magazine": 20.0,
+   "reload": 1.71,
+   "damage": 52965,
+   "talent": "Unwavering",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/58/93R_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217175131"
+  },
+  {
+   "name": "Diceros",
+   "cls": "PISTOL",
+   "rarity": "HIGH_END",
+   "rpm": 180.0,
+   "magazine": 6.0,
+   "reload": 2.0,
+   "damage": 204752,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/f3/Diceros_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217175435"
+  },
+  {
+   "name": "Diceros Special",
+   "cls": "PISTOL",
+   "rarity": "NAMED",
+   "rpm": 180.0,
+   "magazine": 6.0,
+   "reload": 1.93,
+   "damage": 198258,
+   "talent": "Optimist",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/a/a7/Diceros_Special_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217175418"
+  },
+  {
+   "name": "D50",
+   "cls": "PISTOL",
+   "rarity": "HIGH_END",
+   "rpm": 200.0,
+   "magazine": 8.0,
+   "reload": 2.24,
+   "damage": 189126,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/6d/D50_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217175608"
+  },
+  {
+   "name": "Liberty",
+   "cls": "PISTOL",
+   "rarity": "EXOTIC",
+   "rpm": 200.0,
+   "magazine": 8.0,
+   "reload": 2.24,
+   "damage": 189126,
+   "talent": "Liberty or Death",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/54/Liberty.png/revision/latest/scale-to-width-down/500?cb=20201215061916"
+  },
+  {
+   "name": "Survivalist D50",
+   "cls": "PISTOL",
+   "rarity": "NAMED",
+   "rpm": 200.0,
+   "magazine": 8.0,
+   "reload": 2.24,
+   "damage": 189126,
+   "talent": "Sadist",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/6d/D50_Div2.png/revision/latest/scale-to-width-down/500?cb=20201217175608"
+  },
+  {
+   "name": "P320 XCompact",
+   "cls": "PISTOL",
+   "rarity": "HIGH_END",
+   "rpm": 380.0,
+   "magazine": 17.0,
+   "reload": 1.77,
+   "damage": 87522,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/19/P320_XCompact.png/revision/latest/scale-to-width-down/500?cb=20201215071828"
+  },
+  {
+   "name": "Maxim 9",
+   "cls": "PISTOL",
+   "rarity": "HIGH_END",
+   "rpm": 280.0,
+   "magazine": 17.0,
+   "reload": 1.39,
+   "damage": 125385,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/de/Maxim_9.png/revision/latest/scale-to-width-down/500?cb=20201215093003"
+  },
+  {
+   "name": "KARD",
+   "cls": "PISTOL",
+   "rarity": "HIGH_END",
+   "rpm": 310.0,
+   "magazine": 10.0,
+   "reload": 1.71,
+   "damage": 114300,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/99/KARD.png/revision/latest/scale-to-width-down/500?cb=20201217180317"
+  },
+  {
+   "name": "TDI \"Kard\" Custom",
+   "cls": "PISTOL",
+   "rarity": "NAMED",
+   "rpm": 310.0,
+   "magazine": 10.0,
+   "reload": 1.71,
+   "damage": 114300,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/99/KARD.png/revision/latest/scale-to-width-down/500?cb=20201217180317"
+  },
+  {
+   "name": "Agitator",
+   "cls": "AR",
+   "rarity": "EXOTIC",
+   "rpm": 850.0,
+   "magazine": 50.0,
+   "reload": 2.4,
+   "damage": 49104,
+   "talent": "Perturb",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/3/34/Agitator.png/revision/latest/scale-to-width-down/500?cb=20260617030330"
+  },
+  {
+   "name": "August",
+   "cls": "AR",
+   "rarity": "EXOTIC",
+   "rpm": 0,
+   "magazine": 0,
+   "reload": 0,
+   "damage": 0,
+   "talent": "",
+   "image": ""
+  },
+  {
+   "name": "Fafnir",
+   "cls": "SHOTGUN",
+   "rarity": "EXOTIC",
+   "rpm": 79.0,
+   "magazine": 10.0,
+   "reload": 4.73,
+   "damage": 703700,
+   "talent": "Dragon's Breath",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/8/83/Fafnir.png/revision/latest/scale-to-width-down/500?cb=20260827192440"
+  },
+  {
+   "name": "Shroud",
+   "cls": "MMR",
+   "rarity": "EXOTIC",
+   "rpm": 72.0,
+   "magazine": 7.0,
+   "reload": 2.74,
+   "damage": 732140,
+   "talent": "High Priority Target",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/9f/TCTD2_ExoticWeapon_SHROUD_3840x2160_NoTags.png/revision/latest/scale-to-width-down/500?cb=20250916174505"
+  },
+  {
+   "name": "Steel & Sons ACR",
+   "cls": "RIFLE",
+   "rarity": "EXOTIC",
+   "rpm": 420.0,
+   "magazine": 40.0,
+   "reload": 1.64,
+   "damage": 0,
+   "talent": "Confirm & Execute",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/20/-TD2-_News_-_-TUY8S2.3-_New_Broken_Rain-4._Broken_Rain_Exotic.jpg/revision/latest/scale-to-width-down/500?cb=20260810171003"
+  },
+  {
+   "name": "The Ratel",
+   "cls": "AR",
+   "rarity": "EXOTIC",
+   "rpm": 0,
+   "magazine": 0,
+   "reload": 0,
+   "damage": 0,
+   "talent": "",
+   "image": ""
+  },
+  {
+   "name": "Vertigo",
+   "cls": "LMG",
+   "rarity": "EXOTIC",
+   "rpm": 825.0,
+   "magazine": 250.0,
+   "reload": 2.9,
+   "damage": 49469,
+   "talent": "Startling",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/91/-TD2-_News_-_-TUY8S3.1-_Red_Moon_Rising-Vertigo_Exotic.jpg/revision/latest/scale-to-width-down/500?cb=20260923171334"
+  },
+  {
+   "name": "Whiplash",
+   "cls": "PISTOL",
+   "rarity": "EXOTIC",
+   "rpm": 180.0,
+   "magazine": 6.0,
+   "reload": 1.93,
+   "damage": 0,
+   "talent": "Faster than Reloading",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/3/32/Whiplash.jpeg/revision/latest/scale-to-width-down/500?cb=20260525170757"
+  },
+  {
+   "name": "TAC-50 C",
+   "cls": "SIGNATURE",
+   "rarity": "HIGH_END",
+   "rpm": 41.0,
+   "magazine": 6.0,
+   "reload": 0,
+   "damage": 0,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/93/TAC-50_C_Rifle_TD2.png/revision/latest/scale-to-width-down/500?cb=20221013185557"
+  },
+  {
+   "name": "Besta explosiva (Crossbow)",
+   "cls": "SIGNATURE",
+   "rarity": "HIGH_END",
+   "rpm": 98.0,
+   "magazine": 1.0,
+   "reload": 0,
+   "damage": 0,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/90/Crossbow_-_Explosive_Bolts_TD2.png/revision/latest/scale-to-width-down/500?cb=20221013185550"
+  },
+  {
+   "name": "Lança-granadas M32A1",
+   "cls": "SIGNATURE",
+   "rarity": "HIGH_END",
+   "rpm": 98.0,
+   "magazine": 6.0,
+   "reload": 0,
+   "damage": 0,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d9/M32A1_Multi-shot_Grenade_Launcher_TD2.png/revision/latest/scale-to-width-down/500?cb=20221013185612"
+  },
+  {
+   "name": "Minigun M134",
+   "cls": "SIGNATURE",
+   "rarity": "HIGH_END",
+   "rpm": 1000.0,
+   "magazine": 150.0,
+   "reload": 0,
+   "damage": 0,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/eb/Minigun.png/revision/latest/scale-to-width-down/500?cb=20221013185543"
+  },
+  {
+   "name": "Lança-mísseis P-017",
+   "cls": "SIGNATURE",
+   "rarity": "HIGH_END",
+   "rpm": 98.0,
+   "magazine": 6.0,
+   "reload": 0,
+   "damage": 0,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/02/P-017_Missile_Launcher.png/revision/latest/scale-to-width-down/500?cb=20221013185618"
+  },
+  {
+   "name": "Lança-chamas K8-JetStream",
+   "cls": "SIGNATURE",
+   "rarity": "HIGH_END",
+   "rpm": 500.0,
+   "magazine": 50.0,
+   "reload": 0,
+   "damage": 0,
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/24/K8-JetStream_Flamethrower.png/revision/latest/scale-to-width-down/500?cb=20221013185605"
+  }
+ ],
+ "exoticGear": [
+  {
+   "name": "Acosta's Go-Bag",
+   "slot": "BACKPACK",
+   "talent": "One in Hand...",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/8/8c/Acosta1.png/revision/latest?cb=20230324201305"
+  },
+  {
+   "name": "BTSU Datagloves",
+   "slot": "GLOVES",
+   "talent": "Transference Overclock",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/61/BTSU_Datagloves.png/revision/latest/scale-to-width-down/500?cb=20230222114018"
+  },
+  {
+   "name": "Birdie's Quick Fix Pack",
+   "slot": "BACKPACK",
+   "talent": "Combat Medic",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/3/37/Birdie_s_Quick_Fix_Exotic_Backpack.jpg/revision/latest/scale-to-width-down/500?cb=20250224181939"
+  },
+  {
+   "name": "Blacklisters",
+   "slot": "KNEEPADS",
+   "talent": "Ostracize",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/1d/Blacklisters_kneepads.png/revision/latest?cb=20260806224243"
+  },
+  {
+   "name": "Bloody Knuckles",
+   "slot": "GLOVES",
+   "talent": "Over the Top",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/52/Bloody_Knuckles.png/revision/latest?cb=20230626084825"
+  },
+  {
+   "name": "Catharsis",
+   "slot": "MASK",
+   "talent": "Vicious Cycle",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/b4/Catharsist35.webp/revision/latest?cb=20230320192349"
+  },
+  {
+   "name": "Centurion's Scabbard",
+   "slot": "HOLSTER",
+   "talent": "Counter",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/f8/Image_2024-11-30_181540828.png/revision/latest?cb=20241201001611"
+  },
+  {
+   "name": "Coyote's Mask",
+   "slot": "MASK",
+   "talent": "Pack Instincts",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/9b/The-division-2-warlords-of-new-york-exotic-coyotes-mask-perk_c1cw.1200.webp/revision/latest/scale-to-width-down/500?cb=20230222124016"
+  },
+  {
+   "name": "Dodge City Gunslinger's Holster",
+   "slot": "HOLSTER",
+   "talent": "Quick Draw",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/ef/DCGHExotic.png/revision/latest/scale-to-width-down/500?cb=20190722183433"
+  },
+  {
+   "name": "Forward Observer",
+   "slot": "MASK",
+   "talent": "Strike Order",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/8/8e/-TD2-_News_-_The_Division_2_-_Spearfall_-_7._Forward_Observer_Exotic_Mask.jpg/revision/latest/scale-to-width-down/500?cb=20261125181543"
+  },
+  {
+   "name": "Harrier Pride",
+   "slot": "BACKPACK",
+   "talent": "Rebalance",
+   "image": ""
+  },
+  {
+   "name": "Imperial Dynasty",
+   "slot": "HOLSTER",
+   "talent": "Dragon's Glare",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/df/Dynasty.jpg/revision/latest?cb=20230222125829"
+  },
+  {
+   "name": "Investor",
+   "slot": "MASK",
+   "talent": "Slotted",
+   "image": ""
+  },
+  {
+   "name": "Iron Will",
+   "slot": "CHEST",
+   "talent": "Resolved",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/7f/Iron_Will.png/revision/latest?cb=20260827192558"
+  },
+  {
+   "name": "Loaded for Bear",
+   "slot": "GLOVES",
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/c6/3.Loaded_for_Bear_Exotic_Gloves.jpg/revision/latest/scale-to-width-down/500?cb=20261103100403"
+  },
+  {
+   "name": "Memento",
+   "slot": "BACKPACK",
+   "talent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/5f/Memento.jpg/revision/latest/scale-to-width-down/500?cb=20200902201141"
+  },
+  {
+   "name": "Nimble Holster",
+   "slot": "HOLSTER",
+   "talent": "Bob and Weave",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/77/Nimble_Holster_Exotic.png/revision/latest/scale-to-width-down/500?cb=20250821192409"
+  },
+  {
+   "name": "NinjaBike Messenger Bag",
+   "slot": "BACKPACK",
+   "talent": "Ninjabike Messenger Bag",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/ca/NinjaBike_Messenger_Bag.png/revision/latest/scale-to-width-down/500?cb=20210226191205"
+  },
+  {
+   "name": "NinjaBike Messenger Kneepads",
+   "slot": "KNEEPADS",
+   "talent": "Parkour!",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/26/Guaranteed-ninja-bike-messenger-kneepads-300x300.png/revision/latest?cb=20230222124459"
+  },
+  {
+   "name": "Nurse's Kneepads",
+   "slot": "KNEEPADS",
+   "talent": "Impervious",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/69/Nurse%27s-Kneepads.jpg/revision/latest/scale-to-width-down/500?cb=20260615153158"
+  },
+  {
+   "name": "Overdogs",
+   "slot": "GLOVES",
+   "talent": "Weakest Link",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/7c/TCTD2_ExoticGear_Overdogs_3840x2160_NoTags.png/revision/latest/scale-to-width-down/500?cb=20250916173016"
+  },
+  {
+   "name": "Provocator",
+   "slot": "CHEST",
+   "talent": "Challenger",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/3/30/Provocator.jpeg/revision/latest/scale-to-width-down/500?cb=20241028170928"
+  },
+  {
+   "name": "Ridgeway's Pride",
+   "slot": "CHEST",
+   "talent": "Bleeding Edge",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/c6/BgnR3TNv46LWzr8U6tYnZE.jpeg/revision/latest/scale-to-width-down/500?cb=20220710065904"
+  },
+  {
+   "name": "Rugged Gauntlets",
+   "slot": "GLOVES",
+   "talent": "Iron Grip",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/a/ad/Rugged_Gauntlets.jpg/revision/latest/scale-to-width-down/500?cb=20260801173635"
+  },
+  {
+   "name": "Sarru",
+   "slot": "BACKPACK",
+   "talent": "Decoy King",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/8/81/-TD2-_News_-_-TUY8S3.1-_Red_Moon_Rising-Sarru_Exotic.jpg/revision/latest/scale-to-width-down/500?cb=20260923171443"
+  },
+  {
+   "name": "Sawyer's Kneepads",
+   "slot": "KNEEPADS",
+   "talent": "Stand Your Ground",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/a/aa/C8C8FDD5-4A7C-400D-B9F0-CCF3AE53ACF0.jpeg/revision/latest/scale-to-width-down/500?cb=20191015094711"
+  },
+  {
+   "name": "Shocker Punch",
+   "slot": "HOLSTER",
+   "talent": "Defibrillator",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/f7/Shocker_Punch.png/revision/latest/scale-to-width-down/500?cb=20230705103437"
+  },
+  {
+   "name": "Tardigrade Armor System",
+   "slot": "CHEST",
+   "talent": "Ablative Nano-Plating",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/f5/Tardigrade_Armor_System.png/revision/latest/scale-to-width-down/500?cb=20230626080211"
+  },
+  {
+   "name": "Tinkerer",
+   "slot": "MASK",
+   "talent": "Abridged",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/21/Tinkerer_Mask_Exotic.jpg/revision/latest/scale-to-width-down/500?cb=20250821192424"
+  },
+  {
+   "name": "Vile",
+   "slot": "MASK",
+   "talent": "Toxic Delivery",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/8/88/Vile.png/revision/latest/scale-to-width-down/500?cb=20230704045317"
+  },
+  {
+   "name": "Waveform",
+   "slot": "HOLSTER",
+   "talent": "Alternating Current",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/11/3nq6NuYH.png/revision/latest?cb=20230318012350"
+  },
+  {
+   "name": "Collector",
+   "slot": "CHEST",
+   "talent": "",
+   "image": ""
+  }
+ ],
+ "skills": [
+  {
+   "platform": "Pulse",
+   "name": "Scanner",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d3/Scanner_Pulse_icon.png/revision/latest?cb=20231125141842"
+  },
+  {
+   "platform": "Pulse",
+   "name": "Remote",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/e8/Remote_Pulse_icon.png/revision/latest?cb=20231125141824"
+  },
+  {
+   "platform": "Pulse",
+   "name": "Jammer",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/4/46/Jammer_Pulse_icon.png/revision/latest?cb=20231125141832"
+  },
+  {
+   "platform": "Pulse",
+   "name": "Banshee",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/0a/Banshee_Pulse_icon.png/revision/latest?cb=20231125141853"
+  },
+  {
+   "platform": "Pulse",
+   "name": "Achilles",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/b7/Achilles_Pulse_icon.png/revision/latest?cb=20231125141814"
+  },
+  {
+   "platform": "Turret",
+   "name": "Assault",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/8/84/Assault_Turret_icon.png/revision/latest?cb=20231125142824"
+  },
+  {
+   "platform": "Turret",
+   "name": "Incinerator",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/c1/Incinerator_Turret_icon.png/revision/latest?cb=20231125142834"
+  },
+  {
+   "platform": "Turret",
+   "name": "Sniper",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/98/Sniper_Turret_icon.png/revision/latest?cb=20231125142845"
+  },
+  {
+   "platform": "Turret",
+   "name": "Artillery",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/4/4f/Artillery_Turret_icon.png/revision/latest?cb=20231125142815"
+  },
+  {
+   "platform": "Seeker Mine",
+   "name": "Explosive",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/e0/Explosive_Seeker_Mine_icon.png/revision/latest?cb=20231125142128"
+  },
+  {
+   "platform": "Seeker Mine",
+   "name": "Airburst",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/24/Airburst_Seeker_Mine_icon.png/revision/latest?cb=20231125142112"
+  },
+  {
+   "platform": "Seeker Mine",
+   "name": "Cluster",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d4/Cluster_Seeker_Mine_icon.png/revision/latest?cb=20231125142120"
+  },
+  {
+   "platform": "Seeker Mine",
+   "name": "Mender",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/a/aa/Mender_Seeker_Mine_icon.png/revision/latest?cb=20231125142136"
+  },
+  {
+   "platform": "Ballistic Shield",
+   "name": "Bulwark",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/b6/Bulwark_Ballistic_Shield_icon.png/revision/latest?cb=20231125143109"
+  },
+  {
+   "platform": "Ballistic Shield",
+   "name": "Crusader",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/91/Crusader_Ballistic_Shield_icon.png/revision/latest?cb=20231125143047"
+  },
+  {
+   "platform": "Ballistic Shield",
+   "name": "Deflector",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/b6/Deflector_Ballistic_Shield_icon.png/revision/latest?cb=20231125143100"
+  },
+  {
+   "platform": "Ballistic Shield",
+   "name": "Striker",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/96/Striker_Ballistic_Shield_icon.png/revision/latest?cb=20231125143120"
+  },
+  {
+   "platform": "Chem Launcher",
+   "name": "Reinforcer",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/19/Reinforcer_Chem_Launcher_icon.png/revision/latest?cb=20231125143344"
+  },
+  {
+   "platform": "Chem Launcher",
+   "name": "Firestarter",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/f0/Firestarter_Chem_Launcher_icon.png/revision/latest?cb=20231125143322"
+  },
+  {
+   "platform": "Chem Launcher",
+   "name": "Riot Foam",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/cb/Riot_Foam_Chem_Launcher_icon.png/revision/latest?cb=20231125143353"
+  },
+  {
+   "platform": "Chem Launcher",
+   "name": "Oxidizer",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/8/84/Oxidizer_Chem_Launcher_icon.png/revision/latest?cb=20231125143331"
+  },
+  {
+   "platform": "Drone",
+   "name": "Striker",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/4/48/Striker_Drone_icon.png/revision/latest?cb=20231125141245"
+  },
+  {
+   "platform": "Drone",
+   "name": "Defender",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/68/Defender_Drone_icon.png/revision/latest?cb=20231125141255"
+  },
+  {
+   "platform": "Drone",
+   "name": "Bombardier",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/cd/Bombardier_Drone_icon.png/revision/latest?cb=20231125141310"
+  },
+  {
+   "platform": "Drone",
+   "name": "Fixer",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/7e/Fixer_Drone_icon.png/revision/latest?cb=20231125141320"
+  },
+  {
+   "platform": "Drone",
+   "name": "Tactician",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/da/Tactician_Drone_icon.png/revision/latest?cb=20231125141333"
+  },
+  {
+   "platform": "Firefly",
+   "name": "Blinder",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/7b/Blinder_Firefly_icon.png/revision/latest?cb=20231125143906"
+  },
+  {
+   "platform": "Firefly",
+   "name": "Burster",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/3/32/Buster_Firefly_icon.png/revision/latest?cb=20231125143912"
+  },
+  {
+   "platform": "Firefly",
+   "name": "Demolisher",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/b2/Demolisher_Firefly_icon.png/revision/latest?cb=20231125143920"
+  },
+  {
+   "platform": "Hive",
+   "name": "Restorer",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/a/a0/Restorer_Hive_icon.png/revision/latest?cb=20231125144311"
+  },
+  {
+   "platform": "Hive",
+   "name": "Stinger",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/ea/Stinger_Hive_icon.png/revision/latest?cb=20231125144255"
+  },
+  {
+   "platform": "Hive",
+   "name": "Reviver",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/f1/Reviver_Hive_icon.png/revision/latest?cb=20231125144320"
+  },
+  {
+   "platform": "Hive",
+   "name": "Booster",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/8/8a/Booster_Hive_icon.png/revision/latest?cb=20231125144245"
+  },
+  {
+   "platform": "Hive",
+   "name": "Artificer",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/ce/Artificer_Hive_icon.png/revision/latest?cb=20231125144234"
+  },
+  {
+   "platform": "Sticky Bomb",
+   "name": "Explosive",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/06/Explosive_Sticky_Bomb_icon.png/revision/latest?cb=20231125145647"
+  },
+  {
+   "platform": "Sticky Bomb",
+   "name": "Burn",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d8/Burn_Sticky_Bomb_icon.png/revision/latest?cb=20231125145621"
+  },
+  {
+   "platform": "Sticky Bomb",
+   "name": "EMP",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/6f/EMP_Sticky_Bomb_icon.png/revision/latest?cb=20231125145639"
+  },
+  {
+   "platform": "Trap",
+   "name": "Shock",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/8/83/Shock_Trap_icon.png/revision/latest?cb=20231125145728"
+  },
+  {
+   "platform": "Trap",
+   "name": "Repair",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d5/Repair_Trap_icon.png/revision/latest?cb=20231125145710"
+  },
+  {
+   "platform": "Trap",
+   "name": "Shrapnel",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/07/Shrapnel_Trap_icon.png/revision/latest?cb=20231125145738"
+  },
+  {
+   "platform": "Decoy",
+   "name": "Holographic Distraction",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/e9/Holographic_Distraction_Decoy_icon.png/revision/latest?cb=20231125145703"
+  }
+ ],
+ "sets": [
+  {
+   "name": "5.11 Tactical",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "PROT_ELITES",
+     "value": 12.0
+    },
+    {
+     "pieces": 2,
+     "stat": "THREAT",
+     "value": 100.0
+    },
+    {
+     "pieces": 3,
+     "stat": "HAZARD",
+     "value": 30.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/79/5.11_gear.png/revision/latest/scale-to-width-down/300?cb=20220112113556"
+  },
+  {
+   "name": "Airaldi Holdings",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "MMR_DAMAGE",
+     "value": 12.0
+    },
+    {
+     "pieces": 2,
+     "stat": "HEADSHOT",
+     "value": 26.0
+    },
+    {
+     "pieces": 3,
+     "stat": "DMG_TO_ARMOR",
+     "value": 5.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/55/Airaldi_Holdings_gear.png/revision/latest/scale-to-width-down/300?cb=20220112113738"
+  },
+  {
+   "name": "Alps Summit Armament",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "REPAIR_SKILLS",
+     "value": 18.0
+    },
+    {
+     "pieces": 2,
+     "stat": "SKILL_DURATION",
+     "value": 30.0
+    },
+    {
+     "pieces": 3,
+     "stat": "SKILL_HASTE",
+     "value": 30.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/65/Alps_gear.png/revision/latest/scale-to-width-down/300?cb=20220112132448"
+  },
+  {
+   "name": "Badger Tuff",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "SHOTGUN_DAMAGE",
+     "value": 12.0
+    },
+    {
+     "pieces": 2,
+     "stat": "ARMOR_ON_KILL_PCT",
+     "value": 10.0
+    },
+    {
+     "pieces": 3,
+     "stat": "TOTAL_ARMOR",
+     "value": 15.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/1b/Badger_Tuff_gear.png/revision/latest/scale-to-width-down/300?cb=20220113092528"
+  },
+  {
+   "name": "Belstone Armory",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "ARMOR_REGEN_PCT",
+     "value": 1.0
+    },
+    {
+     "pieces": 2,
+     "stat": "THREAT",
+     "value": 100.0
+    },
+    {
+     "pieces": 3,
+     "stat": "PROT_ELITES",
+     "value": 36.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/bf/Belstone_Armory_gear.png/revision/latest/scale-to-width-down/300?cb=20220113092637"
+  },
+  {
+   "name": "Brazos de Arcabuz",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "SKILL_HASTE",
+     "value": 10.0
+    },
+    {
+     "pieces": 2,
+     "stat": "SKILL_TIER",
+     "value": 1.0
+    },
+    {
+     "pieces": 3,
+     "stat": "MAGAZINE",
+     "value": 50.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": ""
+  },
+  {
+   "name": "Česká Výroba S.R.O.",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "CRIT_CHANCE",
+     "value": 8.0
+    },
+    {
+     "pieces": 2,
+     "stat": "SHOTGUN_DAMAGE",
+     "value": 24.0
+    },
+    {
+     "pieces": 3,
+     "stat": "HAZARD",
+     "value": 30.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/29/Ceska.png/revision/latest/scale-to-width-down/500?cb=20220403175158"
+  },
+  {
+   "name": "China Light Industries Corporation",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "EXPLOSIVE_DAMAGE",
+     "value": 15.0
+    },
+    {
+     "pieces": 2,
+     "stat": "STATUS_EFFECTS",
+     "value": 20.0
+    },
+    {
+     "pieces": 3,
+     "stat": "SKILL_HASTE",
+     "value": 30.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/14/China_Light_Industries_Corporation_gear.png/revision/latest/scale-to-width-down/300?cb=20220113191256"
+  },
+  {
+   "name": "Douglas & Harding",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "PISTOL_DAMAGE",
+     "value": 24.0
+    },
+    {
+     "pieces": 2,
+     "stat": "SKILL_HEALTH",
+     "value": 20.0
+    },
+    {
+     "pieces": 3,
+     "stat": "ACCURACY",
+     "value": 50.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/52/Douglas_%26_Harding_gear.png/revision/latest/scale-to-width-down/300?cb=20220113191335"
+  },
+  {
+   "name": "Electrique",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "STATUS_EFFECTS",
+     "value": 10.0
+    },
+    {
+     "pieces": 2,
+     "stat": "HAZARD",
+     "value": 20.0
+    },
+    {
+     "pieces": 3,
+     "stat": "SKILL_EFFICIENCY",
+     "value": 8.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d7/Electrique.png/revision/latest/scale-to-width-down/500?cb=20230704102010"
+  },
+  {
+   "name": "Empress International",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "SKILL_HEALTH",
+     "value": 10.0
+    },
+    {
+     "pieces": 2,
+     "stat": "SKILL_DAMAGE",
+     "value": 13.0
+    },
+    {
+     "pieces": 3,
+     "stat": "SKILL_EFFICIENCY",
+     "value": 8.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d6/Empress_International_gear.png/revision/latest/scale-to-width-down/300?cb=20220114074513"
+  },
+  {
+   "name": "Fenris Group AB",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "AR_DAMAGE",
+     "value": 12.0
+    },
+    {
+     "pieces": 2,
+     "stat": "MAGAZINE",
+     "value": 30.0
+    },
+    {
+     "pieces": 3,
+     "stat": "STABILITY",
+     "value": 50.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d9/Fenris_Group_AB_gear.png/revision/latest/scale-to-width-down/300?cb=20220114090936"
+  },
+  {
+   "name": "Gila Guard",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "TOTAL_ARMOR",
+     "value": 5.0
+    },
+    {
+     "pieces": 2,
+     "stat": "HAZARD",
+     "value": 20.0
+    },
+    {
+     "pieces": 3,
+     "stat": "ARMOR_REGEN_PCT",
+     "value": 2.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/d3/Gila_Guard_gear.png/revision/latest/scale-to-width-down/300?cb=20220114134344"
+  },
+  {
+   "name": "Grupo Sombra S.A.",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "CRIT_DAMAGE",
+     "value": 13.0
+    },
+    {
+     "pieces": 2,
+     "stat": "EXPLOSIVE_DAMAGE",
+     "value": 20.0
+    },
+    {
+     "pieces": 3,
+     "stat": "HEADSHOT",
+     "value": 39.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/4/4d/Grupo.png/revision/latest/scale-to-width-down/500?cb=20220403175150"
+  },
+  {
+   "name": "Golan Gear",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "EXPLOSIVE_RES",
+     "value": 20.0
+    },
+    {
+     "pieces": 2,
+     "stat": "ARMOR_REGEN_PCT",
+     "value": 1.5
+    },
+    {
+     "pieces": 3,
+     "stat": "THREAT",
+     "value": 100.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/63/Golan.png/revision/latest/scale-to-width-down/500?cb=20220403154311"
+  },
+  {
+   "name": "Habsburg Guard",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "HEADSHOT",
+     "value": 13.0
+    },
+    {
+     "pieces": 2,
+     "stat": "MMR_DAMAGE",
+     "value": 24.0
+    },
+    {
+     "pieces": 3,
+     "stat": "STATUS_EFFECTS",
+     "value": 25.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/ea/IMG_2911.jpeg/revision/latest/scale-to-width-down/500?cb=20230415190604"
+  },
+  {
+   "name": "Hana-U Corporation",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "SKILL_HASTE",
+     "value": 10.0
+    },
+    {
+     "pieces": 2,
+     "stat": "SKILL_DAMAGE",
+     "value": 13.0
+    },
+    {
+     "pieces": 3,
+     "stat": "WEAPON_DAMAGE",
+     "value": 18.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/d/de/Hana.png/revision/latest/scale-to-width-down/500?cb=20220403180723"
+  },
+  {
+   "name": "Imminence Armaments",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "WEAPON_DAMAGE",
+     "value": 6.0
+    },
+    {
+     "pieces": 2,
+     "stat": "PISTOL_DAMAGE",
+     "value": 48.0
+    },
+    {
+     "pieces": 3,
+     "stat": "SKILL_HEALTH",
+     "value": 30.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/4/41/Imminence_Armament_Front.png/revision/latest/scale-to-width-down/500?cb=20250929182032"
+  },
+  {
+   "name": "Legatus S.p.A.",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "MAGAZINE",
+     "value": 15.0
+    },
+    {
+     "pieces": 2,
+     "stat": "SMG_DAMAGE",
+     "value": 24.0
+    },
+    {
+     "pieces": 3,
+     "stat": "OPTIMAL_RANGE",
+     "value": 105.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/04/Legatus_S.p.A..png/revision/latest/scale-to-width-down/500?cb=20241118173415"
+  },
+  {
+   "name": "Lengmo",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "RELOAD",
+     "value": 15.0
+    },
+    {
+     "pieces": 2,
+     "stat": "LMG_DAMAGE",
+     "value": 24.0
+    },
+    {
+     "pieces": 3,
+     "stat": "HANDLING",
+     "value": 30.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/74/Lengmo.png/revision/latest/scale-to-width-down/500?cb=20240114075158"
+  },
+  {
+   "name": "Murakami Industries",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "SKILL_DURATION",
+     "value": 15.0
+    },
+    {
+     "pieces": 2,
+     "stat": "REPAIR_SKILLS",
+     "value": 35.0
+    },
+    {
+     "pieces": 3,
+     "stat": "SKILL_DAMAGE",
+     "value": 18.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/7b/Murakami.png/revision/latest/scale-to-width-down/500?cb=20220403180732"
+  },
+  {
+   "name": "Overlord Armaments",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "RIFLE_DAMAGE",
+     "value": 12.0
+    },
+    {
+     "pieces": 2,
+     "stat": "ACCURACY",
+     "value": 30.0
+    },
+    {
+     "pieces": 3,
+     "stat": "HANDLING",
+     "value": 30.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/1/1e/Overlord.png/revision/latest/scale-to-width-down/500?cb=20220403153106"
+  },
+  {
+   "name": "Palisade Steelworks",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "ARMOR_ON_KILL_PCT",
+     "value": 10.0
+    },
+    {
+     "pieces": 2,
+     "stat": "PROT_ELITES",
+     "value": 24.0
+    },
+    {
+     "pieces": 3,
+     "stat": "SKILL_TIER",
+     "value": 1.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/8/82/Palisade_Steelworks.png/revision/latest/scale-to-width-down/500?cb=20240720073937"
+  },
+  {
+   "name": "Petrov Defense Group",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "LMG_DAMAGE",
+     "value": 12.0
+    },
+    {
+     "pieces": 2,
+     "stat": "HANDLING",
+     "value": 15.0
+    },
+    {
+     "pieces": 3,
+     "stat": "AMMO",
+     "value": 50.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/4/41/Petrov.png/revision/latest/scale-to-width-down/500?cb=20220403153846"
+  },
+  {
+   "name": "Providence Defense",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "HEADSHOT",
+     "value": 13.0
+    },
+    {
+     "pieces": 2,
+     "stat": "CRIT_CHANCE",
+     "value": 8.0
+    },
+    {
+     "pieces": 3,
+     "stat": "CRIT_DAMAGE",
+     "value": 13.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/22/Providence.png/revision/latest/scale-to-width-down/500?cb=20220403153122"
+  },
+  {
+   "name": "Richter & Kaiser GmbH",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "SKILL_HASTE",
+     "value": 10.0
+    },
+    {
+     "pieces": 2,
+     "stat": "EXPLOSIVE_RES",
+     "value": 40.0
+    },
+    {
+     "pieces": 3,
+     "stat": "REPAIR_SKILLS",
+     "value": 52.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/3/34/Richter.png/revision/latest/scale-to-width-down/500?cb=20220401135420"
+  },
+  {
+   "name": "Shiny Monkey Gear",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "SKILL_DURATION",
+     "value": 15.0
+    },
+    {
+     "pieces": 2,
+     "stat": "SKILL_EFFICIENCY",
+     "value": 5.0
+    },
+    {
+     "pieces": 3,
+     "stat": "REPAIR_SKILLS",
+     "value": 52.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/a/a2/Shiny_Monkey_Gear.png/revision/latest/scale-to-width-down/500?cb=20250512192804"
+  },
+  {
+   "name": "Sokolov Concern",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "SMG_DAMAGE",
+     "value": 10.0
+    },
+    {
+     "pieces": 2,
+     "stat": "CRIT_DAMAGE",
+     "value": 13.0
+    },
+    {
+     "pieces": 3,
+     "stat": "CRIT_CHANCE",
+     "value": 8.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/56/Sokolov_Concern_gear.png/revision/latest/scale-to-width-down/300?cb=20220114190631"
+  },
+  {
+   "name": "Uzina Getica",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "TOTAL_ARMOR",
+     "value": 5.0
+    },
+    {
+     "pieces": 2,
+     "stat": "ARMOR_ON_KILL_PCT",
+     "value": 10.0
+    },
+    {
+     "pieces": 3,
+     "stat": "HAZARD",
+     "value": 30.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/c9/Uzina.png/revision/latest/scale-to-width-down/500?cb=20220528080550"
+  },
+  {
+   "name": "Walker, Harris & Co.",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "WEAPON_DAMAGE",
+     "value": 6.0
+    },
+    {
+     "pieces": 2,
+     "stat": "DMG_TO_ARMOR",
+     "value": 5.0
+    },
+    {
+     "pieces": 3,
+     "stat": "DMG_TO_HEALTH",
+     "value": 10.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/a/a1/Walker.png/revision/latest/scale-to-width-down/500?cb=20220403180739"
+  },
+  {
+   "name": "Yaahl Gear",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "HAZARD",
+     "value": 10.0
+    },
+    {
+     "pieces": 2,
+     "stat": "WEAPON_DAMAGE",
+     "value": 12.0
+    },
+    {
+     "pieces": 3,
+     "stat": "PULSE_RES",
+     "value": 40.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/4/45/Yaahl.png/revision/latest/scale-to-width-down/500?cb=20220403181648"
+  },
+  {
+   "name": "Wyvern Wear",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "SKILL_DAMAGE",
+     "value": 8.0
+    },
+    {
+     "pieces": 2,
+     "stat": "STATUS_EFFECTS",
+     "value": 20.0
+    },
+    {
+     "pieces": 3,
+     "stat": "SKILL_DURATION",
+     "value": 45.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/8/8a/Wyvern_Wear_gear.png/revision/latest/scale-to-width-down/300?cb=20220114185230"
+  },
+  {
+   "name": "Zwiadowka SP. z o.o.",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "MAGAZINE",
+     "value": 15.0
+    },
+    {
+     "pieces": 2,
+     "stat": "RIFLE_DAMAGE",
+     "value": 24.0
+    },
+    {
+     "pieces": 3,
+     "stat": "HANDLING",
+     "value": 30.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/5a/Zwiadowka.png/revision/latest/scale-to-width-down/500?cb=20240720073950"
+  },
+  {
+   "name": "Urban Lookout",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "HANDLING",
+     "value": 5.0
+    },
+    {
+     "pieces": 2,
+     "stat": "MMR_DAMAGE",
+     "value": 24.0
+    },
+    {
+     "pieces": 3,
+     "stat": "SKILL_DURATION",
+     "value": 24.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/26/Urban_Lookout_Front.png/revision/latest/scale-to-width-down/500?cb=20251006154041"
+  },
+  {
+   "name": "Unit Alloys",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "RATE_OF_FIRE",
+     "value": 5.0
+    },
+    {
+     "pieces": 2,
+     "stat": "AR_DAMAGE",
+     "value": 24.0
+    },
+    {
+     "pieces": 3,
+     "stat": "MAGAZINE",
+     "value": 50.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/f/f1/Unit_Alloys.png/revision/latest/scale-to-width-down/500?cb=20260424074456"
+  },
+  {
+   "name": "Royal Works",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "HANDLING",
+     "value": 5.0
+    },
+    {
+     "pieces": 2,
+     "stat": "LMG_DAMAGE",
+     "value": 24.0
+    },
+    {
+     "pieces": 3,
+     "stat": "ACCURACY",
+     "value": 50.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/22/Royal_Works.png/revision/latest/scale-to-width-down/500?cb=20260424074742"
+  },
+  {
+   "name": "Edelweiss GPz",
+   "gearSet": false,
+   "bonuses": [
+    {
+     "pieces": 1,
+     "stat": "REPAIR_SKILLS",
+     "value": 8.0
+    },
+    {
+     "pieces": 2,
+     "stat": "SKILL_HASTE",
+     "value": 20.0
+    },
+    {
+     "pieces": 3,
+     "stat": "SKILL_EFFICIENCY",
+     "value": 8.0
+    }
+   ],
+   "talent": "",
+   "backpackTalent": "",
+   "chestTalent": "",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/4/45/Edelweiss_GPz.png/revision/latest/scale-to-width-down/500?cb=20260901172456"
+  },
+  {
+   "name": "Aces & Eights",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "MMR_DAMAGE",
+     "value": 15.0
+    },
+    {
+     "pieces": 3,
+     "stat": "HEADSHOT",
+     "value": 30.0
+    }
+   ],
+   "talent": "Dead Man's Hand",
+   "backpackTalent": "Ace in the Sleeve",
+   "chestTalent": "No Limit",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/0d/Aces_%26_Eights.png/revision/latest/scale-to-width-down/500?cb=20220415070901"
+  },
+  {
+   "name": "Aegis",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "HEALTH_PCT",
+     "value": 70.0
+    },
+    {
+     "pieces": 3,
+     "stat": "TOTAL_ARMOR",
+     "value": 15.0
+    }
+   ],
+   "talent": "Stoic",
+   "backpackTalent": "Polytheylene Plating",
+   "chestTalent": "Deceit",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/e5/Aegis.png/revision/latest/scale-to-width-down/500?cb=20240720075433"
+  },
+  {
+   "name": "Breaking Point",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "RIFLE_DAMAGE",
+     "value": 25.0
+    },
+    {
+     "pieces": 2,
+     "stat": "MMR_DAMAGE",
+     "value": 25.0
+    },
+    {
+     "pieces": 3,
+     "stat": "HEADSHOT",
+     "value": 30.0
+    },
+    {
+     "pieces": 3,
+     "stat": "HANDLING",
+     "value": 15.0
+    }
+   ],
+   "talent": "On Point",
+   "backpackTalent": "Point of Honor",
+   "chestTalent": "Point of No Return",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/91/Breaking_Point.png/revision/latest/scale-to-width-down/500?cb=20240720075550"
+  },
+  {
+   "name": "Cavalier",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "HAZARD",
+     "value": 30.0
+    },
+    {
+     "pieces": 3,
+     "stat": "REPAIR_SKILLS",
+     "value": 40.0
+    }
+   ],
+   "talent": "Charging",
+   "backpackTalent": "Safe Charging",
+   "chestTalent": "Overcharging",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/74/Cavalier.png/revision/latest/scale-to-width-down/500?cb=20230704101211"
+  },
+  {
+   "name": "Eclipse Protocol",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "STATUS_EFFECTS",
+     "value": 15.0
+    },
+    {
+     "pieces": 3,
+     "stat": "SKILL_HASTE",
+     "value": 15.0
+    },
+    {
+     "pieces": 3,
+     "stat": "HAZARD",
+     "value": 30.0
+    }
+   ],
+   "talent": "Indirect Transmission",
+   "backpackTalent": "Symptom Aggravator",
+   "chestTalent": "Proliferation",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/0/06/Eclipse_Protocol.png/revision/latest/scale-to-width-down/500?cb=20220415065131"
+  },
+  {
+   "name": "Foundry Bulwark",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "TOTAL_ARMOR",
+     "value": 10.0
+    },
+    {
+     "pieces": 3,
+     "stat": "ARMOR_REGEN_PCT",
+     "value": 1.0
+    },
+    {
+     "pieces": 3,
+     "stat": "SHIELD_HEALTH",
+     "value": 50.0
+    }
+   ],
+   "talent": "Makeshift Repairs",
+   "backpackTalent": "Improved Materials",
+   "chestTalent": "Process Refinery",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/b/bb/Foundry_Bulwark-Front.png/revision/latest/scale-to-width-down/269?cb=20261206052222"
+  },
+  {
+   "name": "Future Initiative",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "REPAIR_SKILLS",
+     "value": 30.0
+    },
+    {
+     "pieces": 3,
+     "stat": "SKILL_HASTE",
+     "value": 15.0
+    },
+    {
+     "pieces": 3,
+     "stat": "SKILL_DURATION",
+     "value": 30.0
+    }
+   ],
+   "talent": "Ground Control",
+   "backpackTalent": "Strategic Combat Support",
+   "chestTalent": "Tactical Superiority",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/5/54/Future_Initiative.png/revision/latest/scale-to-width-down/500?cb=20220415070203"
+  },
+  {
+   "name": "Hard Wired",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "SKILL_HASTE",
+     "value": 15.0
+    },
+    {
+     "pieces": 3,
+     "stat": "REPAIR_SKILLS",
+     "value": 30.0
+    },
+    {
+     "pieces": 3,
+     "stat": "SKILL_DAMAGE",
+     "value": 15.0
+    }
+   ],
+   "talent": "Feedback Loop",
+   "backpackTalent": "Short Circuit",
+   "chestTalent": "Positive Reinforcement",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/8/8c/Hard_Wired.png/revision/latest/scale-to-width-down/500?cb=20220415065143"
+  },
+  {
+   "name": "Heartbreaker",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "AR_DAMAGE",
+     "value": 15.0
+    },
+    {
+     "pieces": 2,
+     "stat": "LMG_DAMAGE",
+     "value": 15.0
+    },
+    {
+     "pieces": 3,
+     "stat": "HANDLING",
+     "value": 15.0
+    }
+   ],
+   "talent": "Heartstopper",
+   "backpackTalent": "Cold",
+   "chestTalent": "Max BPM",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/8/8e/Heartbreaker.png/revision/latest/scale-to-width-down/500?cb=20220528080338"
+  },
+  {
+   "name": "Hotshot",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "MMR_DAMAGE",
+     "value": 30.0
+    },
+    {
+     "pieces": 2,
+     "stat": "HANDLING",
+     "value": 30.0
+    },
+    {
+     "pieces": 3,
+     "stat": "HEADSHOT",
+     "value": 30.0
+    }
+   ],
+   "talent": "Headache",
+   "backpackTalent": "Blessed",
+   "chestTalent": "Daring",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/70/Hotshot.png/revision/latest/scale-to-width-down/500?cb=20230304182855"
+  },
+  {
+   "name": "Hunter's Fury",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "SHOTGUN_DAMAGE",
+     "value": 15.0
+    },
+    {
+     "pieces": 2,
+     "stat": "SMG_DAMAGE",
+     "value": 15.0
+    },
+    {
+     "pieces": 3,
+     "stat": "ARMOR_ON_KILL_PCT",
+     "value": 20.0
+    },
+    {
+     "pieces": 3,
+     "stat": "HEALTH_ON_KILL",
+     "value": 50.0
+    }
+   ],
+   "talent": "Apex Predator",
+   "backpackTalent": "Overwhelming Force",
+   "chestTalent": "Endless Hunger",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/9/90/Hunter%27s_Fury.png/revision/latest/scale-to-width-down/500?cb=20220415065152"
+  },
+  {
+   "name": "Negotiator's Dilemma",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "CRIT_CHANCE",
+     "value": 15.0
+    },
+    {
+     "pieces": 3,
+     "stat": "CRIT_DAMAGE",
+     "value": 20.0
+    }
+   ],
+   "talent": "Hostile Negotiations",
+   "backpackTalent": "Target Rich Environment",
+   "chestTalent": "Critical Measures",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/2/21/Negotiator%27s_Dilemma.png/revision/latest/scale-to-width-down/500?cb=20220415065200"
+  },
+  {
+   "name": "Ongoing Directive",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "STATUS_EFFECTS",
+     "value": 15.0
+    },
+    {
+     "pieces": 3,
+     "stat": "RELOAD",
+     "value": 30.0
+    }
+   ],
+   "talent": "Rules of Engagement",
+   "backpackTalent": "Trauma Specialist",
+   "chestTalent": "parabellum Rounds",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/4/4c/Ongoing_Directive.png/revision/latest/scale-to-width-down/500?cb=20220415065210"
+  },
+  {
+   "name": "Ortiz: Exuro",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "BURN_DURATION",
+     "value": 20.0
+    },
+    {
+     "pieces": 2,
+     "stat": "SKILL_HEALTH",
+     "value": 15.0
+    },
+    {
+     "pieces": 3,
+     "stat": "BURN_DAMAGE",
+     "value": 40.0
+    }
+   ],
+   "talent": "Ortiz Incinerator Turret Prototype",
+   "backpackTalent": "Heatstroke",
+   "chestTalent": "Chain Combustion",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/4/4d/Ortiz-_Exuro.png/revision/latest/scale-to-width-down/500?cb=20240114075148"
+  },
+  {
+   "name": "Rigger",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "SKILL_HASTE",
+     "value": 15.0
+    },
+    {
+     "pieces": 3,
+     "stat": "SKILL_DURATION",
+     "value": 15.0
+    }
+   ],
+   "talent": "Tend and Befriend",
+   "backpackTalent": "Complete Uptime",
+   "chestTalent": "Best Buds",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/8/83/Rigger_GS.png/revision/latest/scale-to-width-down/500?cb=20220528080541"
+  },
+  {
+   "name": "Striker's Battlegear",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "HANDLING",
+     "value": 15.0
+    },
+    {
+     "pieces": 3,
+     "stat": "RATE_OF_FIRE",
+     "value": 15.0
+    }
+   ],
+   "talent": "Striker's Gamble",
+   "backpackTalent": "Risk Management",
+   "chestTalent": "Press the Advantage",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/7/70/Striker%27s_Battlegear.png/revision/latest/scale-to-width-down/500?cb=20220415070212"
+  },
+  {
+   "name": "System Corruption",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "ARMOR_ON_KILL_PCT",
+     "value": 15.0
+    },
+    {
+     "pieces": 3,
+     "stat": "DISRUPT_RES",
+     "value": 40.0
+    },
+    {
+     "pieces": 3,
+     "stat": "PULSE_RES",
+     "value": 40.0
+    }
+   ],
+   "talent": "Hackstep Protocol",
+   "backpackTalent": "Multithreaded Execution",
+   "chestTalent": "Compiler Optimization",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/a/a3/System_Corruption.png/revision/latest/scale-to-width-down/500?cb=20220416082251"
+  },
+  {
+   "name": "Tip of the Spear",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "SIGNATURE_DAMAGE",
+     "value": 20.0
+    },
+    {
+     "pieces": 3,
+     "stat": "WEAPON_DAMAGE",
+     "value": 10.0
+    }
+   ],
+   "talent": "Aggressive Recon",
+   "backpackTalent": "Specialized Destruction",
+   "chestTalent": "Crossbow Expert",
+   "image": ""
+  },
+  {
+   "name": "True Patriot",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "AMMO",
+     "value": 30.0
+    },
+    {
+     "pieces": 3,
+     "stat": "MAGAZINE",
+     "value": 30.0
+    }
+   ],
+   "talent": "Red, White and Blue",
+   "backpackTalent": "Patriotic Boost",
+   "chestTalent": "Waving the Flag",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/c/c9/True_Patriot.png/revision/latest/scale-to-width-down/500?cb=20220415065259"
+  },
+  {
+   "name": "Umbra Initiative",
+   "gearSet": true,
+   "bonuses": [
+    {
+     "pieces": 2,
+     "stat": "CRIT_CHANCE",
+     "value": 15.0
+    },
+    {
+     "pieces": 3,
+     "stat": "RELOAD",
+     "value": 30.0
+    }
+   ],
+   "talent": "From the Shadows",
+   "backpackTalent": "Into the Light",
+   "chestTalent": "From the Shadows",
+   "image": "https://static.wikia.nocookie.net/thedivision/images/6/6f/Umbra_Initiative.png/revision/latest/scale-to-width-down/500?cb=20230304182907"
+  }
+ ]
+}

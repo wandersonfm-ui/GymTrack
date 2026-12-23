@@ -47,14 +47,14 @@ fun ProfilesScreen(vm: AppViewModel, store: Store, onBack: () -> Unit, onWatch: 
         return
     }
     deleting?.let { p ->
-        ConfirmDialog("Excluir ${p.name}?", "As ${p.builds.size} builds deste perfil também serão excluídas.", "Excluir", { deleting = null }) { vm.deleteProfile(p.id) }
+        ConfirmDialog("Excluir ${p.name}?", "As builds deste perfil (${p.builds.size}) também serão excluídas.", "Excluir", { deleting = null }) { vm.deleteProfile(p.id) }
     }
     Screen("Perfis", onBack, fab = { ExtendedFloatingActionButton({ creating = true }, containerColor = Orange) { Icon(Icons.Default.PersonAdd, null); Spacer(Modifier.width(8.dp)); Text("Novo perfil") } }) { pad ->
         LazyColumn(Modifier.padding(pad), contentPadding = PaddingValues(16.dp, 8.dp, 16.dp, 96.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             items(store.profiles, key = { it.id }) { p ->
                 val active = p.id == store.active?.id
                 Section(p.name, { if (active) Tag("Ativo", Orange) }) {
-                    Text("${p.platform} · SHD ${p.shd.level} · ${p.builds.size} builds", color = Muted)
+                    Text("${p.platform} · SHD ${p.shd.level} · ${buildCount(p.builds.size)}", color = Muted)
                     Row {
                         if (active) TextButton(onWatch) { Text("Relógio SHD") } else TextButton({ vm.selectProfile(p.id) }) { Text("Usar este perfil") }
                         Spacer(Modifier.weight(1f))
@@ -108,6 +108,7 @@ fun SetsScreen(vm: AppViewModel, store: Store, onBack: () -> Unit) {
         LazyColumn(Modifier.padding(pad), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             item {
                 Text("Estes bônus entram no cálculo das builds. O jogo muda valores a cada temporada: toque em um conjunto para corrigir.", color = Muted, style = MaterialTheme.typography.bodySmall)
+                Text("Dados e imagens: The Division Wiki (Fandom, CC BY-SA). Imagens © Ubisoft. App de fã, sem vínculo com a Ubisoft.", color = Muted, style = MaterialTheme.typography.bodySmall)
                 Spacer(Modifier.height(8.dp)); TextInput("Buscar", query) { query = it }
             }
             items(names, key = { it }) { n ->

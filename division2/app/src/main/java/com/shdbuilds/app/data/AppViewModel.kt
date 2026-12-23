@@ -28,6 +28,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     val store: StateFlow<Store> = _store
 
     init {
+        if (Catalog.weapons.isEmpty()) Catalog.load(app.assets.open("catalog.json").bufferedReader().use { it.readText() })
         // Remove fotos que nenhum item usa mais.
         val used = _store.value.images.values.toSet()
         imageDir.listFiles()?.filter { it.name !in used }?.forEach { it.delete() }

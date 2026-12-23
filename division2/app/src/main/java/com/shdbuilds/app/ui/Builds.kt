@@ -49,7 +49,7 @@ fun BuildsScreen(vm: AppViewModel, profile: Profile, store: Store, onOpen: (Stri
                 Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(Panel).clickable(onClick = onProfiles).padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
                     Column(Modifier.weight(1f)) {
                         Text(profile.name, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
-                        Text("${profile.platform} · ${profile.builds.size} builds", color = Muted)
+                        Text("${profile.platform} · ${buildCount(profile.builds.size)}", color = Muted)
                     }
                     Column(horizontalAlignment = Alignment.End) {
                         Text("SHD", color = Orange, style = MaterialTheme.typography.labelMedium)
@@ -264,7 +264,7 @@ private fun SkillsTab(b: Build, s: BuildStats, edit: ((Build) -> Build) -> Unit,
         val k = b.skills[i]
         if (k == null) EmptySlot("Skill $i") { onEdit("skill/$i") }
         else ItemRow("${k.variant} ${k.platform}", listOfNotNull("Skill $i", if (k.damage > 0) "Dano/cura ${k.damage.fmt()}" else null, if (k.cooldown > 0) "Recarga ${k.cooldown.fmt()} s" else null).joinToString(" · "),
-            { ItemImage(k.platform.ifBlank { k.variant }, Art.skill(), Yellow, Modifier.size(76.dp, 58.dp)) }, Yellow, { edit { it.copy(skills = it.skills - i) } }) { onEdit("skill/$i") }
+            { ItemImage(Catalog.skillKey(k.platform, k.variant), Art.skill(), Yellow, Modifier.size(76.dp, 58.dp)) }, Yellow, { edit { it.copy(skills = it.skills - i) } }) { onEdit("skill/$i") }
     }
 }
 

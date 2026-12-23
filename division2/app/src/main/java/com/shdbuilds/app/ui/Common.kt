@@ -25,6 +25,7 @@ import java.util.Locale
 
 private val ptBr = Locale("pt", "BR")
 fun Double.fmt(): String = DecimalFormat("#,##0.##", DecimalFormatSymbols(ptBr)).format(this)
+fun buildCount(n: Int) = if (n == 1) "1 build" else "$n builds"
 fun StatLine.fmt(): String = "+" + value.fmt() + stat.unit
 
 /** Aceita "170.000", "170000", "12,5" e "12.5". */

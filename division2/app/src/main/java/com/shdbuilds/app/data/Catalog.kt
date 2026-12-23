@@ -1,15 +1,29 @@
 package com.shdbuilds.app.data
 
-data class WeaponDef(val name: String, val cls: WeaponClass, val rarity: Rarity, val rpm: Double, val magazine: Double, val talent: String)
-data class SetDef(val name: String, val gearSet: Boolean, val bonuses: List<SetBonus>, val talent: String)
-data class ExoticGearDef(val name: String, val slot: GearSlot, val talent: String)
-data class SkillDef(val platform: String, val variants: List<String>)
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.Json
+
+@Serializable data class WeaponDef(
+    val name: String, val cls: WeaponClass, val rarity: Rarity, val rpm: Double, val magazine: Double,
+    val reload: Double, val damage: Double, val talent: String, val image: String,
+)
+@Serializable data class BonusDef(val pieces: Int, val stat: Stat, val value: Double)
+@Serializable data class SetDef(
+    val name: String, val gearSet: Boolean, val bonuses: List<BonusDef>, val talent: String,
+    val backpackTalent: String, val chestTalent: String, val image: String,
+) {
+    fun talentFor(slot: GearSlot) = when (slot) { GearSlot.CHEST -> chestTalent; GearSlot.BACKPACK -> backpackTalent; else -> "" }
+}
+@Serializable data class ExoticGearDef(val name: String, val slot: GearSlot, val talent: String, val image: String)
+@Serializable data class SkillDef(val platform: String, val name: String, val image: String)
+@Serializable private data class CatalogFile(
+    val weapons: List<WeaponDef>, val exoticGear: List<ExoticGearDef>, val sets: List<SetDef>, val skills: List<SkillDef>,
+)
 data class SpecDef(val name: String, val weapon: String)
 
 /**
- * Catálogo de referência (sugestões). Tudo é editável no app, e itens fora da lista podem ser digitados.
- * Formatos: arma = nome|classe|raridade|rpm|carregador|talento (0 = não informado);
- * conjunto = nome|peças:ATRIBUTO:valor,…|talento de 4 peças.
+ * Catálogo de referência (sugestões), lido de assets/catalog.json, que é gerado por tools/build_catalog.py.
+ * Tudo é editável no app, e itens fora da lista podem ser digitados.
  */
 object Catalog {
     val specializations = listOf(
@@ -21,38 +35,30 @@ object Catalog {
         SpecDef("Firewall", "Lança-chamas K8-JetStream"),
     )
 
-    val skills = listOf(
-        SkillDef("Pulse", listOf("Scanner", "Remote", "Jammer", "Banshee", "Achilles")),
-        SkillDef("Turret", listOf("Assault", "Incinerator", "Sniper", "Artillery")),
-        SkillDef("Hive", listOf("Restorer", "Stinger", "Reviver", "Booster", "Artificer")),
-        SkillDef("Chem Launcher", listOf("Firestarter", "Riot Foam", "Reinforcer", "Oxidizer")),
-        SkillDef("Firefly", listOf("Blinder", "Burster", "Demolisher")),
-        SkillDef("Seeker Mine", listOf("Explosive", "Airburst", "Mender", "Cluster")),
-        SkillDef("Drone", listOf("Striker", "Defender", "Bombardier", "Fixer", "Tactician")),
-        SkillDef("Shield", listOf("Bulwark", "Crusader", "Deflector", "Striker")),
-        SkillDef("Trap", listOf("Shock", "Shrapnel", "Repair")),
-        SkillDef("Decoy", listOf("Holographic Distraction")),
-        SkillDef("Smart Cover", listOf("Precision", "Fortified")),
-    )
+    var weapons: List<WeaponDef> = emptyList(); private set
+    var exoticGear: List<ExoticGearDef> = emptyList(); private set
+    var skills: List<SkillDef> = emptyList(); private set
+    var brands: List<SetDef> = emptyList(); private set
+    var gearSets: List<SetDef> = emptyList(); private set
+    var setByName: Map<String, SetDef> = emptyMap(); private set
+    private var images: Map<String, String> = emptyMap()
 
-    val weapons: List<WeaponDef> = WEAPONS.lines().filter { it.isNotBlank() }.map { row ->
-        val c = row.trim().split('|')
-        WeaponDef(c[0], WeaponClass.valueOf(c[1]), Rarity.valueOf(c[2]), c[3].toDouble(), c[4].toDouble(), c[5])
-    } + specializations.map { WeaponDef(it.weapon, WeaponClass.SIGNATURE, Rarity.HIGH_END, 0.0, 0.0, "") }
-
-    private fun sets(text: String, gearSet: Boolean) = text.lines().filter { it.isNotBlank() }.map { row ->
-        val c = row.trim().split('|')
-        SetDef(c[0], gearSet, c[1].split(',').filter { it.isNotBlank() }.map {
-            val (n, s, v) = it.split(':'); SetBonus(n.toInt(), StatLine(Stat.valueOf(s), v.toDouble()))
-        }, c.getOrElse(2) { "" })
+    fun load(json: String) {
+        val f = Json { ignoreUnknownKeys = true }.decodeFromString<CatalogFile>(json)
+        weapons = f.weapons.sortedWith(compareBy({ it.cls }, { it.rarity }, { it.name }))
+        exoticGear = f.exoticGear.sortedBy { it.name }
+        skills = f.skills
+        brands = f.sets.filter { !it.gearSet }.sortedBy { it.name }
+        gearSets = f.sets.filter { it.gearSet }.sortedBy { it.name }
+        setByName = f.sets.associateBy { it.name }
+        images = (f.sets.map { it.name to it.image } + f.skills.map { skillKey(it.platform, it.name) to it.image } +
+            f.exoticGear.map { it.name to it.image } + f.weapons.map { it.name to it.image }).filter { it.second.isNotEmpty() }.toMap()
     }
-    val brands = sets(BRANDS, false)
-    val gearSets = sets(GEAR_SETS, true)
-    val setByName = (brands + gearSets).associateBy { it.name }
 
-    val exoticGear = EXOTIC_GEAR.lines().filter { it.isNotBlank() }.map { row ->
-        val c = row.trim().split('|'); ExoticGearDef(c[0], GearSlot.valueOf(c[1]), c[2])
-    }
+    fun skillKey(platform: String, variant: String) = "$variant $platform".trim()
+
+    /** Endereço da imagem; a chave de equipamento é "nome#ESPAÇO". */
+    fun imageUrl(key: String): String? = images[key.substringBefore('#')]
 
     val weaponTalents = ("Allegro,Behind You,Boomerang,Breadbasket,Brazen,Close & Personal,Extra,Eyeless,Fast Hands,Finisher,Flatline," +
         "First Blood,Frenzy,Future Perfect,Ignited,In Sync,Killer,Lucky Shot,Measured,Naked,Near Sighted,On Empty,Optimist,Outsider," +

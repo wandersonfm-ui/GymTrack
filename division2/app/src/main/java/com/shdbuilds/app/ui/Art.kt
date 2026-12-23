@@ -59,8 +59,10 @@ fun ItemImage(name: String, art: Path, tint: Color, modifier: Modifier = Modifie
             .border(1.dp, tint.copy(alpha = .45f), shape),
         contentAlignment = Alignment.Center,
     ) {
-        if (photo != null) AsyncImage(photo, "Imagem de $name", Modifier.fillMaxSize(), contentScale = ContentScale.Fit)
-        else Canvas(Modifier.fillMaxSize().padding(6.dp)) {
+        // Foto do usuário, ou a da wiki (fica em cache); a silhueta aparece enquanto não houver imagem.
+        val model: Any? = photo ?: Catalog.imageUrl(name)
+        var loaded by remember(model) { mutableStateOf(false) }
+        if (!loaded) Canvas(Modifier.fillMaxSize().padding(6.dp)) {
             val k = minOf(size.width / 200f, size.height / 100f)
             translate((size.width - 200 * k) / 2, (size.height - 100 * k) / 2) {
                 scale(k, k, pivot = androidx.compose.ui.geometry.Offset.Zero) {
@@ -68,5 +70,6 @@ fun ItemImage(name: String, art: Path, tint: Color, modifier: Modifier = Modifie
                 }
             }
         }
+        if (model != null) AsyncImage(model, "Imagem de ${name.substringBefore('#')}", Modifier.fillMaxSize().padding(4.dp), onSuccess = { loaded = true }, contentScale = ContentScale.Fit)
     }
 }

@@ -71,7 +71,7 @@ fun WeaponScreen(vm: AppViewModel, b: Build, slot: WeaponSlot, onBack: () -> Uni
     var customName by remember { mutableStateOf<String?>(null) }
     fun set(n: WeaponEntry) { vm.updateBuild(b.id) { it.copy(weapons = it.weapons + (slot to n)) } }
     fun new(name: String, c: WeaponClass, def: WeaponDef? = null) {
-        set(WeaponEntry(name, c, def?.rarity ?: Rarity.HIGH_END, rpm = def?.rpm ?: 0.0, magazine = def?.magazine ?: 0.0, talent = def?.talent.orEmpty(),
+        set(WeaponEntry(name, c, def?.rarity ?: Rarity.HIGH_END, rpm = def?.rpm ?: 0.0, magazine = def?.magazine ?: 0.0, reload = def?.reload ?: 0.0, talent = def?.talent.orEmpty(),
             attributes = if (c == WeaponClass.SIGNATURE) emptyList() else listOfNotNull(StatLine(c.stat, 15.0), c.second?.let { StatLine(it) })))
         choosing = false; customName = null
     }
@@ -96,6 +96,7 @@ fun WeaponScreen(vm: AppViewModel, b: Build, slot: WeaponSlot, onBack: () -> Uni
             Section(w.cls.label) {
                 Picker("Raridade", w.rarity.label, Rarity.entries.filter { it != Rarity.GEAR_SET }, { it.label }) { set(w.copy(rarity = it)) }
                 NumberField("Dano base da arma", w.damage, Modifier.fillMaxWidth()) { set(w.copy(damage = it)) }
+                Catalog.weapons.find { it.name == w.name }?.damage?.takeIf { it > 0 && it != w.damage }?.let { ref -> TextButton({ set(w.copy(damage = ref)) }) { Text("Usar referência da wiki: ${ref.fmt()}") } }
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     NumberField("RPM", w.rpm, Modifier.weight(1f)) { set(w.copy(rpm = it)) }
                     NumberField("Carregador", w.magazine, Modifier.weight(1f)) { set(w.copy(magazine = it)) }
@@ -130,7 +131,7 @@ fun GearScreen(vm: AppViewModel, store: Store, b: Build, slot: GearSlot, onBack:
         if (choosing) BackHandler { choosing = false }
         fun img(n: String) = "$n#$slot"
         val choices = Catalog.exoticGear.filter { it.slot == slot }.map { Choice(it.name, "Exótico · ${it.talent}", Rarity.EXOTIC.color(), Art.of(slot), img(it.name), "Exóticos") { new(it.name, "", Rarity.EXOTIC, it.talent) } } +
-            Catalog.gearSets.map { Choice(it.name, bonusText(it.name, store), Rarity.GEAR_SET.color(), Art.of(slot), img(it.name), "Conjuntos") { new(it.name, it.name, Rarity.GEAR_SET) } } +
+            Catalog.gearSets.map { Choice(it.name, bonusText(it.name, store), Rarity.GEAR_SET.color(), Art.of(slot), img(it.name), "Conjuntos") { new(it.name, it.name, Rarity.GEAR_SET, it.talentFor(slot)) } } +
             Catalog.brands.map { Choice(it.name, bonusText(it.name, store), Rarity.HIGH_END.color(), Art.of(slot), img(it.name), "Marcas") { new(it.name, it.name, Rarity.HIGH_END) } }
         ChooserScreen(slot.label, choices, { new(it, "", Rarity.NAMED) }) { if (choosing) choosing = false else onBack() }
         return
@@ -168,13 +169,13 @@ fun SkillScreen(vm: AppViewModel, b: Build, slot: Int, onBack: () -> Unit) {
     fun set(n: SkillEntry) { vm.updateBuild(b.id) { it.copy(skills = it.skills + (slot to n)) } }
     if (k == null || choosing) {
         if (choosing) BackHandler { choosing = false }
-        val choices = Catalog.skills.flatMap { d -> d.variants.map { v -> Choice("$v ${d.platform}", d.platform, Yellow, Art.skill(), d.platform, d.platform) { set(SkillEntry(d.platform, v)); choosing = false } } }
+        val choices = Catalog.skills.map { d -> Catalog.skillKey(d.platform, d.name).let { n -> Choice(n, "", Yellow, Art.skill(), n, d.platform) { set(SkillEntry(d.platform, d.name)); choosing = false } } }
         ChooserScreen("Skill $slot", choices, { set(SkillEntry("", it)); choosing = false }) { if (choosing) choosing = false else onBack() }
         return
     }
     Screen("${k.variant} ${k.platform}", onBack, { TextButton({ choosing = true }) { Text("Trocar") } }) { pad ->
         EditorColumn(pad) {
-            ImageEditor(vm, k.platform.ifBlank { k.variant }, Art.skill(), Yellow)
+            ImageEditor(vm, Catalog.skillKey(k.platform, k.variant), Art.skill(), Yellow)
             Section("Dados") {
                 NumberField("Dano ou cura", k.damage, Modifier.fillMaxWidth()) { set(k.copy(damage = it)) }
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {

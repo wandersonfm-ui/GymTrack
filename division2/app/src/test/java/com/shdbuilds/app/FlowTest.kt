@@ -21,6 +21,14 @@ import java.io.File
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(sdk = [32], qualifiers = "w411dp-h891dp-night-xxhdpi")
 class FlowTest {
+    init {
+        // Sem rede: a imagem remota sempre falha e o app deve mostrar a silhueta.
+        coil3.SingletonImageLoader.setUnsafe { c ->
+            coil3.ImageLoader.Builder(c).components {
+                add(coil3.intercept.Interceptor { chain -> coil3.request.ErrorResult(null, chain.request, java.io.IOException("offline")) })
+            }.build()
+        }
+    }
     @get:Rule val rule = createAndroidComposeRule<MainActivity>()
     private val vm get() = ViewModelProvider(rule.activity)[AppViewModel::class.java]
     private fun shot(n: String) { rule.waitForIdle(); captureScreenRoboImage("../shots/$n.png") }
@@ -41,6 +49,7 @@ class FlowTest {
         shot("02_escolher_arma")
         rule.onNode(hasText("Buscar ou digitar outro nome")).performTextInput("P416"); rule.waitForIdle()
         rule.onNode(hasText("P416") and hasClickAction() and !hasSetTextAction()).performClick(); rule.waitForIdle()
+        tapScroll("Usar referência da wiki: 47.356"); assertEquals(47356.0, build().weapons[WeaponSlot.PRIMARY]!!.damage, 0.0)
         type("Dano base da arma", "62.000"); type("RPM", "750")
         assertEquals(62000.0, build().weapons[WeaponSlot.PRIMARY]!!.damage, 0.0)
         shot("03_arma")
