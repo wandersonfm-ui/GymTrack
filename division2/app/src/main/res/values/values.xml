@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SHD Builds</string>
+    <color name="bg">#FF0E1114</color>
+    <style name="Theme.ShdBuilds" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+    </style>
+</resources>

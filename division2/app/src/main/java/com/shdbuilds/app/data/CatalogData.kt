@@ -1,0 +1,117 @@
+package com.shdbuilds.app.data
+
+internal const val WEAPONS = """
+ACR|AR|HIGH_END|650|30|
+AK-M|AR|HIGH_END|600|30|
+Carbine 7|AR|HIGH_END|790|30|
+CTAR-21|AR|HIGH_END|900|30|
+F2000|AR|HIGH_END|850|30|
+FAL|AR|HIGH_END|650|20|
+FAMAS 2010|AR|HIGH_END|900|30|
+G36|AR|HIGH_END|750|30|
+Honey Badger|AR|HIGH_END|790|30|
+M4|AR|HIGH_END|850|30|
+Mk16|AR|HIGH_END|625|30|
+P416|AR|HIGH_END|750|30|
+Chameleon|AR|EXOTIC|0|0|Adaptive Instincts
+Eagle Bearer|AR|EXOTIC|0|0|Eagle's Strike
+The Bighorn|AR|EXOTIC|0|0|Big Game Hunter
+Capacitor|AR|EXOTIC|0|0|Capacitance
+St. Elmo's Engine|AR|EXOTIC|0|0|Actum Est
+Agitator|AR|EXOTIC|0|0|Perturb
+August|AR|EXOTIC|0|0|Convergent
+AUG A3-CQC|SMG|HIGH_END|0|0|
+CMMG Banshee|SMG|HIGH_END|0|0|
+M1928|SMG|HIGH_END|0|0|
+MP5|SMG|HIGH_END|0|0|
+MP7|SMG|HIGH_END|0|0|
+MPX|SMG|HIGH_END|0|0|
+P90|SMG|HIGH_END|0|0|
+PP-19|SMG|HIGH_END|0|0|
+T821|SMG|HIGH_END|0|0|
+UMP-45|SMG|HIGH_END|0|0|
+Vector 45 ACP|SMG|HIGH_END|0|0|
+The Chatterbox|SMG|EXOTIC|0|0|Incessant Chatter
+Lady Death|SMG|EXOTIC|0|0|Breathe Free
+Backfire|SMG|EXOTIC|0|0|Payment in Kind
+Ouroboros|SMG|EXOTIC|0|0|Rule Them All
+IWI NEGEV|LMG|HIGH_END|0|0|
+L86 LSW|LMG|HIGH_END|0|0|
+M249 B|LMG|HIGH_END|0|0|
+M60|LMG|HIGH_END|0|0|
+MG5|LMG|HIGH_END|0|0|
+RPK-74|LMG|HIGH_END|0|0|
+Pestilence|LMG|EXOTIC|0|0|Plague of the Outcasts
+Bullet King|LMG|EXOTIC|0|0|Bullet Hell
+Iron Lung|LMG|EXOTIC|0|0|Ardent
+Bluescreen|LMG|EXOTIC|0|0|Disruptor
+1886|RIFLE|HIGH_END|0|0|
+ACR SS|RIFLE|HIGH_END|0|0|
+LVOA-C|RIFLE|HIGH_END|0|0|
+M16A2|RIFLE|HIGH_END|0|0|
+M1A|RIFLE|HIGH_END|0|0|
+Mk17|RIFLE|HIGH_END|0|0|
+SIG 716|RIFLE|HIGH_END|0|0|
+UIC15|RIFLE|HIGH_END|0|0|
+USC .45 ACP|RIFLE|HIGH_END|0|0|
+Baker's Dozen|RIFLE|NAMED|0|0|
+Merciless|RIFLE|EXOTIC|0|0|Binary Trigger
+Ruthless|RIFLE|EXOTIC|0|0|Binary Trigger
+Diamondback|RIFLE|EXOTIC|0|0|Agonizing Bite
+The Ravenous|RIFLE|EXOTIC|0|0|Geri and Freki
+Vindicator|RIFLE|EXOTIC|0|0|Ortiz Assault Interface
+Doctor Home|RIFLE|EXOTIC|0|0|Doctor's Orders
+M700|MMR|HIGH_END|0|0|
+M44|MMR|HIGH_END|0|0|
+Model 700|MMR|HIGH_END|0|0|
+SR-1|MMR|HIGH_END|0|0|
+SRS A1|MMR|HIGH_END|0|0|
+SVD|MMR|HIGH_END|0|0|
+The White Death|MMR|NAMED|0|0|
+Nemesis|MMR|EXOTIC|0|0|Nemesis
+Mantis|MMR|EXOTIC|0|0|In Plain Sight
+Dread Edict|MMR|EXOTIC|0|0|Full Stop
+Sacrum Imperium|MMR|EXOTIC|0|0|Pyromaniac
+AA12|SHOTGUN|HIGH_END|0|0|
+Double Barrel|SHOTGUN|HIGH_END|0|0|
+KSG|SHOTGUN|HIGH_END|0|0|
+M870|SHOTGUN|HIGH_END|0|0|
+SASG-12|SHOTGUN|HIGH_END|0|0|
+SPAS-12|SHOTGUN|HIGH_END|0|0|
+Super 90|SHOTGUN|HIGH_END|0|0|
+Sweet Dreams|SHOTGUN|EXOTIC|0|0|Sandman
+Lullaby|SHOTGUN|EXOTIC|0|0|Sandman
+Scorpio|SHOTGUN|EXOTIC|0|0|Septic Shock
+Overlord|SHOTGUN|EXOTIC|0|0|Overlord
+586 Magnum|PISTOL|HIGH_END|0|0|
+93R|PISTOL|HIGH_END|0|0|
+D50|PISTOL|HIGH_END|0|0|
+M1911|PISTOL|HIGH_END|0|0|
+M9|PISTOL|HIGH_END|0|0|
+Px4 Storm|PISTOL|HIGH_END|0|0|
+Rhino|PISTOL|HIGH_END|0|0|
+X-45|PISTOL|HIGH_END|0|0|
+Liberty|PISTOL|EXOTIC|0|0|Liberty or Death
+Regulus|PISTOL|EXOTIC|0|0|Regicide
+Mosquito|PISTOL|EXOTIC|0|0|Mosquito Song
+Busy Little Bee|PISTOL|EXOTIC|0|0|Busy Little Bee
+Whiplash|PISTOL|EXOTIC|0|0|Faster Than Reloading
+"""
+
+internal const val BRANDS = """
+5.11 Tactical|1:PROT_ELITES:12,2:THREAT:100,3:HAZARD:30
+Airaldi Holdings|1:MMR_DAMAGE:12,2:HEADSHOT:26,3:DMG_TO_ARMOR:5
+Alps Summit Armament|1:REPAIR_SKILLS:18,2:SKILL_DURATION:30,3:SKILL_HASTE:30
+Badger Tuff|1:SHOTGUN_DAMAGE:12,2:ARMOR_ON_KILL_PCT:10,3:TOTAL_ARMOR:15
+Belstone Armory|1:ARMOR_REGEN_PCT:1,2:THREAT:100,3:PROT_ELITES:36
+"""
+
+internal const val GEAR_SETS = """
+Striker's Battlegear|2:HANDLING:15,3:RATE_OF_FIRE:15|Striker's Gamble
+Hunter's Fury|2:SHOTGUN_DAMAGE:15,2:SMG_DAMAGE:15,3:ARMOR_ON_KILL_PCT:20,3:HEALTH_ON_KILL:50|Apex Predator
+"""
+
+internal const val EXOTIC_GEAR = """
+Coyote's Mask|MASK|Pack Instincts
+Tardigrade Armor System|CHEST|Ablative Nano-Plating
+"""
