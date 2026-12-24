@@ -1,0 +1,10 @@
+node_modules/
+lib/
+*.log
+.gradle/
+build/
+local.properties
+.kotlin/
+.firebaserc
+google-services.json
+signing/
