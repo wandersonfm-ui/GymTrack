@@ -1,0 +1,7 @@
+<resources>
+    <color name="verde">#075130</color>
+    <color name="creme">#FFFBF3</color>
+    <style name="Theme.ToBem" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/creme</item>
+    </style>
+</resources>
