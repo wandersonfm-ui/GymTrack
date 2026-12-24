@@ -9,6 +9,7 @@ import androidx.credentials.GetCredentialRequest
 import androidx.credentials.exceptions.GetCredentialCancellationException
 import androidx.credentials.exceptions.GetCredentialException
 import androidx.credentials.exceptions.NoCredentialException
+import br.com.tobem.app.notify.FlushWorker
 import com.google.android.gms.tasks.Task
 import com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
@@ -164,6 +165,7 @@ class FirebaseRepository(private val context: Context, scope: CoroutineScope) : 
 
     /** Sem internet o Firestore guarda a gravação e o await não termina; por isso o limite de tempo. */
     private suspend fun Task<*>.reached(): Boolean = friendly { withTimeoutOrNull(8_000) { await(); true } ?: false }
+        .also { sent -> if (!sent) FlushWorker.enqueue(context) }
 
     override suspend fun createCode(id: String): String = call("createCode", mapOf("personId" to id), "code")
 
@@ -198,6 +200,7 @@ class FirebaseRepository(private val context: Context, scope: CoroutineScope) : 
         if (p.on(today).checkedInAt != null) return
         db.document("people/${p.person.id}/days/$today")
             .set(mapOf("checkedInAt" to com.google.firebase.Timestamp(now.epochSecond, now.nano)), SetOptions.merge())
+        FlushWorker.enqueue(context)
     }
 
     /** Lê o cadastro direto do servidor, para refazer os lembretes com o app fechado. */
