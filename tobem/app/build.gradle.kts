@@ -9,6 +9,17 @@ android {
     namespace = "br.com.tobem.app"
     compileSdk = 35
 
+    // Chave fixa, fora do repositório: sem ela, uma versão nova não instala por cima da antiga
+    // e o login com Google deixa de funcionar. Como criar: CONFIGURAR.md.
+    signingConfigs {
+        if (file("signing/tobem.keystore").exists()) getByName("debug") {
+            storeFile = file("signing/tobem.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
+    }
+
     defaultConfig {
         applicationId = "br.com.tobem.app"
         minSdk = 26
