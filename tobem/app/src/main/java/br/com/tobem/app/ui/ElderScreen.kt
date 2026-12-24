@@ -3,6 +3,7 @@ package br.com.tobem.app.ui
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -47,41 +48,46 @@ import kotlinx.coroutines.delay
 fun ElderScreen(
     state: PersonState, now: Instant, onCheckIn: () -> Unit, onCall: () -> Unit,
     remindersBlocked: Boolean = false, onAllowReminders: () -> Unit = {},
-) = BoxWithConstraints(Modifier.fillMaxSize()) {
-    val local = now.atZone(state.person.zone)
-    val send = state.on(local.toLocalDate()).send
-    // Metade da tela, mas nunca menos que 240dp.
-    val buttonHeight = (maxHeight * 0.5f).coerceAtLeast(240.dp)
-    Column(
-        Modifier.verticalScroll(rememberScrollState()).heightIn(min = maxHeight).padding(20.dp),
-        Arrangement.SpaceBetween,
-    ) {
-        val greeting = when (local.hour) { in 5..11 -> "Bom dia"; in 12..17 -> "Boa tarde"; else -> "Boa noite" }
-        Text("$greeting, ${state.person.name}!", fontSize = 34.sp, lineHeight = 42.sp, fontWeight = FontWeight.Bold,
-            modifier = Modifier.padding(vertical = 8.dp))
-        when (send) {
-            SendState.NONE -> Surface(onCheckIn, Modifier.fillMaxWidth().height(buttonHeight).testTag("to-bem"),
-                shape = RoundedCornerShape(40.dp), color = Green, contentColor = Color.White, shadowElevation = 6.dp) {
-                Column(Modifier.fillMaxSize(), Arrangement.Center, Alignment.CenterHorizontally) {
-                    // Já é enorme: em dp, para não estourar com a fonte do sistema aumentada.
-                    val size = with(LocalDensity.current) { 68.dp.toSp() }
-                    Text("TÔ BEM", fontSize = size, lineHeight = size, fontWeight = FontWeight.Black, maxLines = 1)
-                    Text("Toque aqui", fontSize = 26.sp, lineHeight = 34.sp, modifier = Modifier.padding(top = 12.dp))
+) = Column(Modifier.fillMaxSize()) {
+    // Ligar fica fora da rolagem, para estar sempre à vista.
+    BoxWithConstraints(Modifier.weight(1f)) {
+        val local = now.atZone(state.person.zone)
+        val send = state.on(local.toLocalDate()).send
+        // Pouco mais da metade do espaço, mas nunca menos que 240dp.
+        val buttonHeight = (maxHeight * 0.55f).coerceAtLeast(240.dp)
+        Column(
+            Modifier.verticalScroll(rememberScrollState()).heightIn(min = maxHeight).padding(horizontal = 20.dp, vertical = 12.dp),
+            Arrangement.SpaceBetween,
+        ) {
+            val greeting = when (local.hour) { in 5..11 -> "Bom dia"; in 12..17 -> "Boa tarde"; else -> "Boa noite" }
+            // Já é grande: cresce com a fonte do sistema só até 40dp, para o botão caber na tela.
+            val size = with(LocalDensity.current) { minOf(34.sp.toDp(), 40.dp).toSp() }
+            Text("$greeting, ${state.person.name}!", fontSize = size, lineHeight = size * 1.2f, fontWeight = FontWeight.Bold,
+                modifier = Modifier.padding(bottom = 12.dp))
+            when (send) {
+                SendState.NONE -> Surface(onCheckIn, Modifier.fillMaxWidth().height(buttonHeight).testTag("to-bem"),
+                    shape = RoundedCornerShape(40.dp), color = Green, contentColor = Color.White, shadowElevation = 6.dp) {
+                    Column(Modifier.fillMaxSize(), Arrangement.Center, Alignment.CenterHorizontally) {
+                        // Já é enorme: em dp, para não estourar com a fonte do sistema aumentada.
+                        val size = with(LocalDensity.current) { 68.dp.toSp() }
+                        Text("TÔ BEM", fontSize = size, lineHeight = size, fontWeight = FontWeight.Black, maxLines = 1)
+                        Text("Toque aqui", fontSize = 26.sp, lineHeight = 34.sp, modifier = Modifier.padding(top = 12.dp))
+                    }
                 }
+                SendState.PENDING -> {
+                    var slow by remember { mutableStateOf(false) }
+                    LaunchedEffect(Unit) { delay(4_000); slow = true }
+                    if (slow) Status(Icons.Rounded.CloudOff, "Sem internet. Vamos enviar assim que voltar.", Amber, AmberInk, buttonHeight)
+                    else Status(null, "Enviando…", GreenSoft, Green, buttonHeight)
+                }
+                SendState.SENT -> Status(Icons.Rounded.Check, "Pronto! Sua família sabe que você está bem.", GreenSoft, Green, buttonHeight)
             }
-            SendState.PENDING -> {
-                var slow by remember { mutableStateOf(false) }
-                LaunchedEffect(Unit) { delay(4_000); slow = true }
-                if (slow) Status(Icons.Rounded.CloudOff, "Sem internet. Vamos enviar assim que voltar.", Amber, AmberInk, buttonHeight)
-                else Status(null, "Enviando…", GreenSoft, Green, buttonHeight)
-            }
-            SendState.SENT -> Status(Icons.Rounded.Check, "Pronto! Sua família sabe que você está bem.", GreenSoft, Green, buttonHeight)
-        }
-        Column(Modifier.padding(top = 20.dp), Arrangement.spacedBy(12.dp)) {
-            if (remindersBlocked) BigOutlinedButton("Permitir lembretes", onAllowReminders, Modifier.fillMaxWidth())
-            BigOutlinedButton("Ligar para ${state.person.ownerName}", onCall, Modifier.fillMaxWidth().testTag("ligar"), Icons.Rounded.Call)
+            if (remindersBlocked) BigOutlinedButton("Permitir lembretes", onAllowReminders, Modifier.fillMaxWidth().padding(top = 12.dp))
+            else Spacer(Modifier.height(1.dp))
         }
     }
+    BigOutlinedButton("Ligar para ${state.person.ownerName}", onCall,
+        Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, bottom = 20.dp).testTag("ligar"), Icons.Rounded.Call)
 }
 
 @Composable

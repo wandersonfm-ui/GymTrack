@@ -42,6 +42,8 @@ class DemoRepository(scope: CoroutineScope, private val now: () -> Instant = Ins
     private fun edit(id: String, change: (PersonState) -> PersonState) =
         all.update { list -> list.map { if (it.person.id == id) change(it) else it } }
 
+    override val pushReady = MutableStateFlow(true)
+    override suspend fun refreshPush() = Unit
     override suspend fun signInOwner(activity: Activity) = signInOwner()
     fun signInOwner() { session.value = Session.Owner("Ana") }
 

@@ -41,4 +41,5 @@ npm --prefix functions test        # servidor, com o emulador do Firestore (JDK 
 - O toque usa a data do celular. Com o relógio errado, ele pode cair em outro dia.
 - Não há botão para excluir um cadastro ou uma conta. É preciso criar antes de publicar na loja.
 - Qualquer conta Google pode cadastrar pessoas. Antes de abrir ao público, limite isso e ative o App Check, porque cada mensagem de WhatsApp é paga.
+- O lembrete usa alarme exato. Para publicar na Play Store, a permissão `USE_EXACT_ALARM` precisa ser justificada ou trocada.
 - O app não substitui o SAMU (192).

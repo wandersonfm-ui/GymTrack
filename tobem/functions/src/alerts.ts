@@ -3,7 +3,7 @@ import { type Kind, notifyAll, type Sender } from "./notify.js";
 import { alertText, type Day, localDay, okText, type Person, shouldAlert } from "./rules.js";
 
 export interface Channels {
-  push: Sender;
+  push: (kind: Kind, p: Person) => Sender;
   /** Ausente enquanto o WhatsApp não estiver configurado. */
   whatsapp?: (kind: Kind, personName: string) => Sender;
 }
@@ -44,7 +44,7 @@ async function alertPerson(ref: DocumentReference, p: Person, now: Date, ch: Cha
   if (!shouldAlert(p, undefined, now)) return;
   const day = ref.collection("days").doc(localDay(now, p.timezone).day);
   await sendOnce(day, "alertClaimedAt", "alertedAt", now, (d) => shouldAlert(p, d, now),
-    () => notifyAll(p, alertText(p.name), ch.push, ch.whatsapp?.("alert", p.name)));
+    () => notifyAll(p, alertText(p.name), ch.push("alert", p), ch.whatsapp?.("alert", p.name)));
 }
 
 /** Roda a cada 5 minutos: avisa a família de quem passou do prazo. */
@@ -67,6 +67,18 @@ export async function sendOkIfNeeded(db: Firestore, personId: string, day: strin
   if (localDay(now, p.timezone).day !== day) return;
   const result = await sendOnce(ref.collection("days").doc(day), "okClaimedAt", "okSentAt", now,
     (d) => !!d.checkedInAt && !!d.alertedAt && !d.okSentAt,
-    () => notifyAll(p, okText(p.name), ch.push, ch.whatsapp?.("ok", p.name)));
+    () => notifyAll(p, okText(p.name), ch.push("ok", p), ch.whatsapp?.("ok", p.name)));
   if (result === "failed" || result === "busy") throw new Error(`"Está bem" pendente (${result})`);
 }
+
+/**
+ * O gatilho também dispara com as marcações que nós mesmos gravamos (okClaimedAt...). Sem este
+ * filtro, cada falha de envio criaria novos eventos e se repetiria até a meia-noite.
+ */
+export const tapOrAlertChanged = (before: DocumentData | undefined, after: DocumentData | undefined) =>
+  ["checkedInAt", "alertedAt"].some((k) => !!before?.[k] !== !!after?.[k]);
+
+/** O que muda os lembretes agendados no celular do idoso. */
+export const needsReminderSync = (before: DocumentData | undefined, after: DocumentData | undefined) =>
+  !!after?.elderUid &&
+  ["name", "deadlineMin", "timezone", "pausedUntil", "elderUid"].some((k) => before?.[k] !== after[k]);

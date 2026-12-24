@@ -1,5 +1,5 @@
 import { afterAll, beforeEach, describe, expect, it } from "vitest";
-import { alertMissed, sendOkIfNeeded, type Channels } from "../src/alerts";
+import { alertMissed, needsReminderSync, sendOkIfNeeded, tapOrAlertChanged, type Channels } from "../src/alerts";
 import { notifyAll, whatsappSender, type Sender } from "../src/notify";
 import { clearDb, closeApp, db, maria, sp } from "./helpers";
 
@@ -9,7 +9,7 @@ function recorder(fail: string[] = []) {
     if (fail.includes(to)) throw new Error("falhou");
     sent.push(`${channel}:${to}:${text}`);
   };
-  const channels: Channels = { push: sender("push"), whatsapp: (kind) => sender(`wa-${kind}`) };
+  const channels: Channels = { push: () => sender("push"), whatsapp: (kind) => sender(`wa-${kind}`) };
   return { sent, sender, channels };
 }
 const day = () => db.doc("people/p1/days/2026-03-10");
@@ -119,5 +119,30 @@ describe("sendOkIfNeeded", () => {
     const r = recorder();
     await run(r);
     expect(r.sent).toHaveLength(1);
+  });
+});
+
+describe("tapOrAlertChanged", () => {
+  const tap = { checkedInAt: 1, alertedAt: 1 };
+  it("reage ao toque e ao aviso", () => {
+    expect(tapOrAlertChanged(undefined, { checkedInAt: 1 })).toBe(true);
+    expect(tapOrAlertChanged({ checkedInAt: 1 }, tap)).toBe(true);
+  });
+  it("ignora as próprias marcações, para uma falha não virar repetição sem fim", () => {
+    expect(tapOrAlertChanged(tap, { ...tap, okClaimedAt: 1 })).toBe(false);
+    expect(tapOrAlertChanged({ ...tap, okClaimedAt: 1 }, tap)).toBe(false);
+    expect(tapOrAlertChanged(tap, { ...tap, okSentAt: 1 })).toBe(false);
+  });
+});
+
+describe("needsReminderSync", () => {
+  const p = { elderUid: "maria", name: "Maria", deadlineMin: 600, timezone: "America/Manaus" };
+  it("mudar horário, fuso, pausa ou celular refaz os lembretes", () => {
+    for (const change of [{ deadlineMin: 660 }, { timezone: "America/Sao_Paulo" }, { pausedUntil: "2026-03-20" }, { elderUid: "x" }])
+      expect(needsReminderSync(p, { ...p, ...change })).toBe(true);
+  });
+  it("outras mudanças ou pessoa sem celular não", () => {
+    expect(needsReminderSync(p, { ...p, contacts: [] })).toBe(false);
+    expect(needsReminderSync(p, { ...p, elderUid: undefined })).toBe(false);
   });
 });

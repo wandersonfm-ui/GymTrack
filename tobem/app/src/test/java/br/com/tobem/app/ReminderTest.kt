@@ -45,6 +45,19 @@ class ReminderTest {
         assertEquals(ms(at(9), at(10)), alarms)
     }
 
+    @Test fun `os lembretes sao exatos, para nao chegarem junto com o aviso da familia`() {
+        org.robolectric.shadows.ShadowAlarmManager.setCanScheduleExactAlarms(true)
+        ReminderScheduler.reschedule(context, PersonState(maria), at(8))
+        val all = shadowOf(context.getSystemService(AlarmManager::class.java)).scheduledAlarms
+        assertEquals(listOf(0L, 0L), all.map { it.windowLengthMs })
+    }
+
+    @Test fun `envio que falha tenta de novo logo`() {
+        val spec = FlushWorker.request().workSpec
+        assertEquals(androidx.work.BackoffPolicy.LINEAR, spec.backoffPolicy)
+        assertEquals(30_000L, spec.backoffDelayDuration)
+    }
+
     @Test fun `tocar cancela os lembretes de hoje`() {
         ReminderScheduler.reschedule(context, PersonState(maria), at(8))
         ReminderScheduler.reschedule(context, PersonState(maria, tapped), at(8, 1))

@@ -30,6 +30,7 @@ import com.google.firebase.functions.FirebaseFunctionsException
 import com.google.firebase.messaging.FirebaseMessaging
 import java.time.Instant
 import java.time.LocalDate
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.channels.awaitClose
@@ -55,6 +56,7 @@ class FirebaseRepository(private val context: Context, scope: CoroutineScope) : 
     private val db = FirebaseFirestore.getInstance()
     private val functions = FirebaseFunctions.getInstance("southamerica-east1")
     override val isDemo = false
+    override val pushReady = MutableStateFlow(true)
 
     private val user = callbackFlow {
         val listener = FirebaseAuth.AuthStateListener { trySend(it.currentUser) }
@@ -212,16 +214,32 @@ class FirebaseRepository(private val context: Context, scope: CoroutineScope) : 
         return PersonState(p, mapOf(today to dayFrom(db.document("people/${p.id}/days/$today").get().await())))
     }
 
+    override suspend fun refreshPush() = registerToken()
+
+    /** Só apaga se o registro for deste celular: o filho pode já ter entrado em um novo. */
+    private suspend fun unregisterToken(uid: String) {
+        val mine = FirebaseMessaging.getInstance().token.await()
+        val ref = db.document("tokens/$uid")
+        db.runTransaction { tx -> if (tx.get(ref).getString("token") == mine) tx.delete(ref); null }.await()
+    }
+
     suspend fun registerToken(token: String? = null) {
         val uid = auth.uid ?: return
-        runCatching {
-            db.document("tokens/$uid").set(mapOf("token" to (token ?: FirebaseMessaging.getInstance().token.await())))
-        }
+        pushReady.value = withTimeoutOrNull(15_000) {
+            try {
+                db.document("tokens/$uid").set(mapOf("token" to (token ?: FirebaseMessaging.getInstance().token.await()))).await()
+                true
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                false
+            }
+        } ?: false
     }
 
     override suspend fun signOut() {
         // Depois de sair, este celular não deve mais receber avisos da conta.
-        auth.uid?.let { uid -> withTimeoutOrNull(5_000) { runCatching { db.document("tokens/$uid").delete().await() } } }
+        auth.uid?.let { uid -> withTimeoutOrNull(5_000) { runCatching { unregisterToken(uid) } } }
         runCatching { FirebaseMessaging.getInstance().deleteToken() }
         auth.signOut()
         runCatching { CredentialManager.create(context).clearCredentialState(ClearCredentialStateRequest()) }

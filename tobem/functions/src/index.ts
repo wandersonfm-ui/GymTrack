@@ -1,39 +1,46 @@
 import { initializeApp } from "firebase-admin/app";
 import { getFirestore } from "firebase-admin/firestore";
 import { getMessaging } from "firebase-admin/messaging";
-import { defineSecret, defineString } from "firebase-functions/params";
+import { defineSecret } from "firebase-functions/params";
 import { setGlobalOptions } from "firebase-functions/v2";
 import { onDocumentWritten } from "firebase-functions/v2/firestore";
 import { type CallableRequest, HttpsError, onCall } from "firebase-functions/v2/https";
 import { onSchedule } from "firebase-functions/v2/scheduler";
-import { alertMissed, type Channels, sendOkIfNeeded } from "./alerts.js";
+import { alertMissed, type Channels, needsReminderSync, sendOkIfNeeded, tapOrAlertChanged } from "./alerts.js";
 import { whatsappSender } from "./notify.js";
 import * as pairing from "./pairing.js";
+import { msToMidnight } from "./rules.js";
 
 initializeApp();
 const db = getFirestore();
 setGlobalOptions({ region: "southamerica-east1", maxInstances: 5 });
 
-const phoneId = defineString("WHATSAPP_PHONE_ID", { default: "" });
-const token = defineSecret("WHATSAPP_TOKEN");
-// O segredo só é exigido na publicação quando o WhatsApp está configurado em functions/.env.
-const secrets = process.env.WHATSAPP_PHONE_ID ? [token] : [];
+// Vem de functions/.env. Sem ele a chave nem é declarada: se fosse, a publicação a exigiria.
+const phoneId = process.env.WHATSAPP_PHONE_ID ?? "";
+const token = phoneId ? defineSecret("WHATSAPP_TOKEN") : undefined;
+const secrets = token ? [token] : [];
 
-async function push(uid: string, message: { text?: string; data?: Record<string, string> }) {
+async function push(uid: string, message: { text?: string; ttl?: number; data?: Record<string, string> }) {
   const target = (await db.doc(`tokens/${uid}`).get()).get("token");
   if (!target) throw new Error(`Sem celular registrado para ${uid}`);
   await getMessaging().send({
     token: target,
     data: message.data,
     notification: message.text ? { title: "Tô bem", body: message.text } : undefined,
-    android: { priority: "high", notification: message.text ? { channelId: "avisos", sound: "default" } : undefined },
+    android: {
+      priority: "high",
+      ttl: message.ttl,
+      // Mostra a hora em que foi enviada, caso o celular só receba depois.
+      notification: message.text ? { channelId: "avisos", sound: "default", eventTimestamp: new Date() } : undefined,
+    },
   });
 }
 
 const channels = (): Channels => ({
-  push: (uid, text) => push(uid, { text }),
-  whatsapp: phoneId.value()
-    ? (kind, name) => whatsappSender({ phoneId: phoneId.value(), token: token.value() }, kind, name)
+  // "Está bem" vale só para hoje: não pode chegar amanhã como se fosse notícia nova.
+  push: (kind, p) => (uid, text) => push(uid, { text, ttl: kind === "ok" ? msToMidnight(new Date(), p.timezone) : undefined }),
+  whatsapp: token
+    ? (kind, name) => whatsappSender({ phoneId, token: token.value() }, kind, name)
     : undefined,
 });
 
@@ -53,12 +60,14 @@ export const checkMissed = onSchedule({ schedule: "every 5 minutes", secrets, ti
 
 export const onDayWritten = onDocumentWritten(
   { document: "people/{id}/days/{day}", secrets, retry: true },
-  (e) => sendOkIfNeeded(db, e.params.id, e.params.day, new Date(), channels()));
+  async (e) => {
+    if (!tapOrAlertChanged(e.data?.before.data(), e.data?.after.data())) return;
+    await sendOkIfNeeded(db, e.params.id, e.params.day, new Date(), channels());
+  });
 
-/** Quando o filho muda horário, pausa ou nome, o celular do idoso refaz os lembretes. */
+/** Quando o filho muda horário, fuso, pausa ou nome, o celular do idoso refaz os lembretes. */
 export const onPersonWritten = onDocumentWritten("people/{id}", async (e) => {
   const before = e.data?.before.data(), after = e.data?.after.data();
-  if (!after?.elderUid) return;
-  if (["name", "deadlineMin", "pausedUntil", "elderUid"].every((k) => before?.[k] === after[k])) return;
+  if (!after || !needsReminderSync(before, after)) return;
   await push(after.elderUid, { data: { type: "sync" } }).catch((err) => console.warn("Sem sincronizar lembretes:", err));
 });

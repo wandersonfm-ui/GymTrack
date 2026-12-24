@@ -43,7 +43,7 @@ private val ptBr: Locale = Locale.forLanguageTag("pt-BR")
 @Composable
 fun FamilyScreen(
     people: List<PersonState>, now: Instant, whatsappActive: Boolean, actions: FamilyActions,
-    notificationsBlocked: Boolean = false, message: String? = null,
+    notificationsBlocked: Boolean = false, message: String? = null, pushReady: Boolean = true,
 ) {
     var pausing by remember { mutableStateOf<Person?>(null) }
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(16.dp)) {
@@ -52,6 +52,7 @@ fun FamilyScreen(
             TextButton(actions.onSignOut) { Text("Sair", fontSize = 16.sp) }
         }
         if (message != null) Notice(message)
+        if (!pushReady) Notice("Este celular ainda não está pronto para receber avisos. Confira a internet e abra o app de novo.")
         if (notificationsBlocked) {
             Notice("As notificações estão desligadas. Você não vai receber os avisos.")
             Button(actions.onAllowNotifications) { Text("Ligar notificações") }

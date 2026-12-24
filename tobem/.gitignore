@@ -8,4 +8,4 @@ local.properties
 .firebaserc
 google-services.json
 signing/
-.env
+.env*

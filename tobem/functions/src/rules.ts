@@ -43,6 +43,8 @@ export function localDay(now: Date, tz: string): { day: string; minute: number }
   };
 }
 
+export const msToMidnight = (now: Date, tz: string) => (24 * 60 - localDay(now, tz).minute) * 60_000;
+
 export function shouldAlert(p: Person, d: Day | undefined, now: Date): boolean {
   if (!p.elderUid || d?.checkedInAt || d?.alertedAt) return false;
   const today = localDay(now, p.timezone);

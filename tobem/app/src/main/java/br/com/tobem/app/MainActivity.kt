@@ -47,6 +47,7 @@ class MainActivity : ComponentActivity() {
 private fun App(activity: MainActivity, repository: TobemRepository) {
     val session by repository.session.collectAsStateWithLifecycle()
     val people by repository.people.collectAsStateWithLifecycle()
+    val pushReady by repository.pushReady.collectAsStateWithLifecycle()
     val scope = rememberCoroutineScope()
     var enteringCode by remember { mutableStateOf(false) }
     var editing by remember { mutableStateOf<Person?>(null) }
@@ -58,7 +59,11 @@ private fun App(activity: MainActivity, repository: TobemRepository) {
 
     // Vira o dia e atualiza a hora com o app aberto, e ao voltar para ele.
     LaunchedEffect(Unit) { while (true) { delay(20_000); now = Instant.now() } }
-    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { now = Instant.now(); notificationsOn = canNotify(activity) }
+    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) {
+        now = Instant.now()
+        notificationsOn = canNotify(activity)
+        scope.launch { repository.refreshPush() }
+    }
 
     fun run(block: suspend () -> Unit) {
         if (busy) return
@@ -107,7 +112,7 @@ private fun App(activity: MainActivity, repository: TobemRepository) {
                     onPause = { p, until -> run { if (!repository.pause(p.id, until)) error = offline } },
                     onSignOut = { run { repository.signOut() } },
                     onAllowNotifications = allowNotifications,
-                ), !notificationsOn, error)
+                ), !notificationsOn, error, pushReady)
             }
         }
     }

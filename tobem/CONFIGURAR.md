@@ -30,6 +30,8 @@ keytool -list -v -keystore app/signing/tobem.keystore -storepass android | grep 
 
 ## 4. Publicar o servidor
 
+Não ative a limpeza automática de contas anônimas no Firebase: ela desconectaria o celular da pessoa idosa.
+
 ```
 npm --prefix functions install
 npx --prefix functions firebase login
@@ -37,9 +39,12 @@ npx --prefix functions firebase use --add
 npx --prefix functions firebase deploy --only functions,firestore:rules
 ```
 
+A primeira publicação em um projeto novo pode falhar enquanto o Google libera as permissões. Espere alguns minutos e repita o último comando.
+
 Confira com dois celulares:
 
 - [ ] Entrar como filho, cadastrar a pessoa e conectar o outro celular com o código.
+- [ ] No celular do filho, aceitar as notificações. A tela não pode mostrar nenhum aviso amarelo.
 - [ ] Tocar e ver a hora na tela do filho.
 - [ ] Tocar em modo avião, fechar o app, religar a internet e ver o toque chegar.
 - [ ] Em outro dia, com o limite às 6h, não tocar e receber o aviso às 7h. Depois tocar e receber "está bem".

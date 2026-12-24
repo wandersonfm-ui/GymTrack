@@ -87,6 +87,21 @@ class ScreensTest {
         shot("idoso_4_fonte_200")
     }
 
+    @Test @Config(qualifiers = "w360dp-h640dp-xhdpi")
+    fun `em celular pequeno com fonte em 200 por cento, os dois botoes aparecem inteiros`() {
+        val p = maria.copy(name = "Maria Aparecida", ownerName = "Ana Beatriz")
+        show(fontScale = 2f) { ElderScreen(state(p = p), now, onCheckIn = {}, onCall = {}, remindersBlocked = true) }
+        rule.onNodeWithTag("to-bem").assertHeightIsAtLeast(240.dp)
+        for (tag in listOf("to-bem", "ligar"))
+            assertTrue(tag, rule.onNodeWithTag(tag).getUnclippedBoundsInRoot().bottom <= 640.dp)
+        shot("idoso_5_pequeno_fonte_200")
+    }
+
+    @Test fun `filho sabe quando este celular nao recebe avisos`() {
+        show { FamilyScreen(listOf(state()), now, false, FamilyActions(), pushReady = false) }
+        has("Este celular ainda não está pronto para receber avisos").assertIsDisplayed()
+    }
+
     @Test fun `cores do idoso tem contraste de pelo menos 7 para 1`() {
         for ((fg, bg) in elderColorPairs) assertTrue("$fg sobre $bg: ${contrast(fg, bg)}", contrast(fg, bg) >= 7.0)
     }

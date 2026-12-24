@@ -11,6 +11,12 @@ interface TobemRepository {
     /** Filho: todas as pessoas que ele acompanha. Idoso: só ele. null enquanto carrega. */
     val people: StateFlow<List<PersonState>?>
 
+    /** false quando este celular não conseguiu se registrar para receber avisos. */
+    val pushReady: StateFlow<Boolean>
+
+    /** Confere o registro. Chamado sempre que o app volta para a tela. */
+    suspend fun refreshPush()
+
     suspend fun signInOwner(activity: Activity)
 
     /** Cria (id vazio) ou edita. Devolve false se ficou guardado para enviar quando houver internet. */

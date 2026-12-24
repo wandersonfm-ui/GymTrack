@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { alertText, localDay, okText, shouldAlert, type Person } from "../src/rules";
+import { alertText, localDay, msToMidnight, okText, shouldAlert, type Person } from "../src/rules";
 
 const maria: Person = {
   name: "Maria", ownerUid: "filho", elderUid: "maria", ownerPhone: "", timezone: "America/Sao_Paulo",
@@ -47,6 +47,12 @@ describe("shouldAlert", () => {
     const p = { ...maria, scheduleChangedAt: sp("14:00") };
     expect(shouldAlert(p, undefined, sp("14:59"))).toBe(false);
     expect(shouldAlert(p, undefined, sp("15:00"))).toBe(true);
+  });
+});
+
+describe("msToMidnight", () => {
+  it("conta até o fim do dia no fuso da pessoa", () => {
+    expect(msToMidnight(sp("23:00"), "America/Sao_Paulo")).toBe(3_600_000);
   });
 });
 

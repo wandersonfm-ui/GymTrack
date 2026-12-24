@@ -5,6 +5,7 @@ import android.app.NotificationManager
 import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
+import android.os.Build
 import androidx.core.content.edit
 import br.com.tobem.app.data.PersonState
 import br.com.tobem.app.data.REMINDER_MIN
@@ -81,8 +82,11 @@ object ReminderScheduler {
             val intent = PendingIntent.getBroadcast(context, i, Intent(context, ReminderReceiver::class.java),
                 PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
             alarms.cancel(intent)
-            // Não exige permissão de alarme exato; o Android pode atrasar alguns minutos.
-            times.getOrNull(i)?.let { alarms.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, it.toInstant().toEpochMilli(), intent) }
+            val at = times.getOrNull(i)?.toInstant()?.toEpochMilli() ?: continue
+            // O alarme comum pode atrasar até uma hora, e o lembrete chegaria junto com o aviso à família.
+            if (Build.VERSION.SDK_INT < 31 || alarms.canScheduleExactAlarms()) {
+                alarms.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, intent)
+            } else alarms.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, intent)
         }
     }
 }
