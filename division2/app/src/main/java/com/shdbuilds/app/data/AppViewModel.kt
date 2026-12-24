@@ -29,6 +29,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     init {
         if (Catalog.weapons.isEmpty()) Catalog.load(app.assets.open("catalog.json").bufferedReader().use { it.readText() })
+        if (Catalog.featured.isEmpty()) Catalog.loadFeatured(app.assets.open("featured_builds.json").bufferedReader().use { it.readText() })
         // Remove fotos que nenhum item usa mais.
         val used = _store.value.images.values.toSet()
         imageDir.listFiles()?.filter { it.name !in used }?.forEach { it.delete() }
@@ -85,8 +86,11 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     }
     fun deleteBuild(id: String) = editBuilds { l -> l.filter { it.id != id } }
 
-    fun setSetBonuses(set: String, bonuses: List<SetBonus>?) = _store.update {
-        it.copy(setOverrides = if (bonuses == null) it.setOverrides - set else it.setOverrides + (set to bonuses))
+    /** Copia uma build pronta para o perfil ativo, já editável. */
+    fun useFeatured(f: Featured): String {
+        val b = f.build.copy(id = newId(), sourceName = "${f.source} · ${f.author}", sourceUrl = f.url, updatedAt = System.currentTimeMillis())
+        editBuilds { it + b }
+        return b.id
     }
 
     /** Copia a foto para o app (reduzida); devolve false se o arquivo não for uma imagem legível. */

@@ -13,20 +13,18 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.shdbuilds.app.data.*
 
-const val MAX_LEVEL = 99999.0
-
 @Composable
 fun ProfileForm(title: String, initial: Profile?, onBack: (() -> Unit)?, onSave: (String, String, Int) -> Unit) {
     var name by remember { mutableStateOf(initial?.name.orEmpty()) }
     var platform by remember { mutableStateOf(initial?.platform ?: "PC") }
-    var level by remember { mutableStateOf((initial?.shd?.level ?: 0).toDouble()) }
+    var level by remember { mutableIntStateOf(initial?.shd?.level ?: 0) }
     Screen(title, onBack) { pad ->
         Column(Modifier.padding(pad).padding(16.dp).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(14.dp)) {
             Text("Cada perfil tem as próprias builds e o próprio nível de SHD.", color = Muted)
             TextInput("Nome do agente", name) { name = it }
             Picker("Plataforma", platform, listOf("PC", "PlayStation", "Xbox"), { it }) { platform = it }
-            NumberField("Nível de SHD", level, Modifier.fillMaxWidth(), max = MAX_LEVEL) { level = it }
-            Button({ onSave(name, platform, level.toInt()) }, Modifier.fillMaxWidth(), enabled = name.isNotBlank()) { Text(if (initial == null) "Criar perfil" else "Salvar") }
+            LevelField(level) { level = it }
+            Button({ onSave(name, platform, level) }, Modifier.fillMaxWidth(), enabled = name.isNotBlank()) { Text(if (initial == null) "Criar perfil" else "Salvar") }
         }
     }
 }
@@ -70,7 +68,7 @@ fun ProfilesScreen(vm: AppViewModel, store: Store, onBack: () -> Unit, onWatch: 
 @Composable
 fun WatchEditor(w: ShdWatch, onChange: (ShdWatch) -> Unit) {
     Section("Nível de SHD") {
-        NumberField("Nível", w.level.toDouble(), Modifier.fillMaxWidth(), max = MAX_LEVEL) { onChange(w.copy(level = it.toInt())) }
+        LevelField(w.level) { onChange(w.copy(level = it)) }
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             OutlinedButton({ onChange(w.copy(points = Watch.allMaxed)) }) { Text("Tudo no máximo") }
             TextButton({ onChange(w.copy(points = emptyMap())) }) { Text("Zerar pontos") }
@@ -95,45 +93,5 @@ fun WatchEditor(w: ShdWatch, onChange: (ShdWatch) -> Unit) {
 fun ProfileWatchScreen(vm: AppViewModel, p: Profile, onBack: () -> Unit) = Screen("Relógio SHD · ${p.name}", onBack) { pad ->
     Column(Modifier.padding(pad).verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         WatchEditor(p.shd) { w -> vm.updateProfile(p.id) { it.copy(shd = w) } }
-    }
-}
-
-@Composable
-fun SetsScreen(vm: AppViewModel, store: Store, onBack: () -> Unit) {
-    var query by remember { mutableStateOf("") }
-    var open by remember { mutableStateOf<String?>(null) }
-    val used = store.profiles.flatMap { it.builds }.flatMap { it.gear.values }.map { it.set }.filter { it.isNotBlank() }
-    val names = (Catalog.brands.map { it.name } + Catalog.gearSets.map { it.name } + store.setOverrides.keys + used).distinct().filter { it.contains(query, true) }.sorted()
-    Screen("Marcas e conjuntos", onBack) { pad ->
-        LazyColumn(Modifier.padding(pad), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            item {
-                Text("Estes bônus entram no cálculo das builds. O jogo muda valores a cada temporada: toque em um conjunto para corrigir.", color = Muted, style = MaterialTheme.typography.bodySmall)
-                Text("Dados e imagens: The Division Wiki (Fandom, CC BY-SA). Imagens © Ubisoft. App de fã, sem vínculo com a Ubisoft.", color = Muted, style = MaterialTheme.typography.bodySmall)
-                Spacer(Modifier.height(8.dp)); TextInput("Buscar", query) { query = it }
-            }
-            items(names, key = { it }) { n ->
-                val bonuses = Calc.bonusesOf(n, store)
-                val def = Catalog.setByName[n]
-                Section(n, { TextButton({ open = if (open == n) null else n }) { Text(if (open == n) "Fechar" else "Editar") } }) {
-                    if (open != n) {
-                        if (bonuses.isEmpty()) Text("Sem bônus cadastrado", color = Muted)
-                        bonuses.sortedBy { it.pieces }.forEach { StatRow("${it.pieces} pç · ${it.line.stat.label}", it.line.fmt(), it.line.stat.group.color()) }
-                        if (!def?.talent.isNullOrBlank()) StatRow("4 pç · talento", def!!.talent)
-                    } else {
-                        bonuses.forEachIndexed { i, b ->
-                            key(i, bonuses.size) {
-                                fun put(nb: SetBonus) = vm.setSetBonuses(n, bonuses.mapIndexed { j, o -> if (j == i) nb else o })
-                                Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                                    (1..4).forEach { k -> FilterChip(b.pieces == k, { put(b.copy(pieces = k)) }, { Text("$k pç") }) }
-                                }
-                                StatLineEditor(b.line, Stat.entries, { 0.0 }, { vm.setSetBonuses(n, bonuses.filterIndexed { j, _ -> j != i }) }) { put(b.copy(line = it)) }
-                            }
-                        }
-                        AddButton("Adicionar bônus") { vm.setSetBonuses(n, bonuses + SetBonus((bonuses.maxOfOrNull { it.pieces } ?: 0).plus(1).coerceAtMost(4), StatLine(Stat.WEAPON_DAMAGE))) }
-                        if (n in store.setOverrides) TextButton({ vm.setSetBonuses(n, null) }) { Text("Restaurar valores do catálogo") }
-                    }
-                }
-            }
-        }
     }
 }

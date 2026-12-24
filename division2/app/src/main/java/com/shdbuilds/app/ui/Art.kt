@@ -9,6 +9,8 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.graphics.*
 import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.graphics.drawscope.translate
@@ -49,13 +51,13 @@ object Art {
 
 val LocalImages = compositionLocalOf<(String) -> File?> { { null } }
 
-/** Imagem do item: foto do usuário ou silhueta da categoria. */
+/** Imagem do item: foto do usuário, foto da wiki ou silhueta da categoria. */
 @Composable
-fun ItemImage(name: String, art: Path, tint: Color, modifier: Modifier = Modifier) {
+fun ItemImage(name: String, art: Path, tint: Color, modifier: Modifier = Modifier, frame: Boolean = true) {
     val photo = LocalImages.current(name)
-    val shape = RoundedCornerShape(8.dp)
+    val shape = RoundedCornerShape(12.dp)
     Box(
-        modifier.clip(shape).background(Brush.linearGradient(listOf(tint.copy(alpha = .30f), Panel2, Bg)))
+        if (!frame) modifier else modifier.clip(shape).background(Brush.linearGradient(listOf(tint.copy(alpha = .26f), Panel2, Bg)))
             .border(1.dp, tint.copy(alpha = .45f), shape),
         contentAlignment = Alignment.Center,
     ) {
@@ -70,6 +72,30 @@ fun ItemImage(name: String, art: Path, tint: Color, modifier: Modifier = Modifie
                 }
             }
         }
-        if (model != null) AsyncImage(model, "Imagem de ${name.substringBefore('#')}", Modifier.fillMaxSize().padding(4.dp), onSuccess = { loaded = true }, contentScale = ContentScale.Fit)
+        val emblem = photo == null && Catalog.isEmblem(name)
+        if (model != null) AsyncImage(
+            model, "Imagem de ${name.substringBefore('#')}", Modifier.fillMaxSize().padding(4.dp), onSuccess = { loaded = true },
+            alignment = if (emblem) EmblemStart else Alignment.Center, contentScale = if (emblem) EmblemScale else ContentScale.Fit,
+        )
+        // Peça sem foto própria: emblema da marca com o ícone do espaço no canto.
+        if (emblem && loaded && '#' in name) ArtIcon(art, Color(0xFFE6ECF0), Modifier.align(Alignment.BottomEnd).padding(3.dp).fillMaxSize(.42f).background(Bg.copy(alpha = .8f), RoundedCornerShape(6.dp)).padding(2.dp))
+    }
+}
+
+/** O emblema dos conjuntos é uma faixa com o símbolo à esquerda: em espaços estreitos, mostra só o símbolo. */
+private val EmblemScale = object : ContentScale {
+    override fun computeScaleFactor(srcSize: Size, dstSize: Size) =
+        (if (srcSize.width > srcSize.height * 3 && dstSize.width < dstSize.height * 1.8f) ContentScale.Crop else ContentScale.Fit).computeScaleFactor(srcSize, dstSize)
+}
+private val EmblemStart = Alignment { size, space, _ ->
+    IntOffset(if (size.width > space.width) 0 else (space.width - size.width) / 2, (space.height - size.height) / 2)
+}
+
+/** Silhueta simples, para ícones de espaço. */
+@Composable
+fun ArtIcon(art: Path, tint: Color, modifier: Modifier = Modifier) = Canvas(modifier) {
+    val k = minOf(size.width / 100f, size.height / 100f)
+    translate((size.width - 200 * k) / 2, (size.height - 100 * k) / 2) {
+        scale(k, k, pivot = androidx.compose.ui.geometry.Offset.Zero) { drawPath(art, tint) }
     }
 }

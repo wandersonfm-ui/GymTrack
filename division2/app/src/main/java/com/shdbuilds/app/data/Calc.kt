@@ -14,58 +14,32 @@ object Watch {
     val allMaxed: Map<Stat, Int> = maxBonus.keys.associateWith { MAX_POINTS }
 }
 
-data class SetCount(val set: String, val pieces: Int, val bonuses: List<SetBonus>)
+data class SetCount(val set: String, val pieces: Int, val bonuses: List<BonusDef>)
 
-data class BuildStats(val totals: Map<Stat, Double>, val armor: Double, val skillTier: Int, val sets: List<SetCount>) {
+data class BuildStats(val totals: Map<Stat, Double>, val cores: Map<Stat, Int>, val sets: List<SetCount>) {
     operator fun get(s: Stat) = totals[s] ?: 0.0
+    val skillTier get() = this[Stat.SKILL_TIER].toInt().coerceIn(0, Calc.MAX_TIER)
 }
 
-data class WeaponStats(
-    val bodyShot: Double, val critShot: Double, val headCritShot: Double, val dps: Double,
-    val critChance: Double, val critDamage: Double, val headshot: Double, val rpm: Double, val magazine: Double,
-)
-
 object Calc {
-    const val CRIT_CAP = 60.0
-    const val BASE_CRIT_DAMAGE = 25.0
     const val MAX_TIER = 6
 
-    fun bonusesOf(set: String, store: Store): List<SetBonus> = store.setOverrides[set] ?: Catalog.setByName[set]?.bonuses.orEmpty().map { SetBonus(it.pieces, StatLine(it.stat, it.value)) }
-
-    fun stats(build: Build, profile: Profile, store: Store): BuildStats {
+    /** Totais com todos os atributos na rolagem máxima. Talentos, armas e aprimoramentos de Protótipo ficam de fora. */
+    fun stats(build: Build, shd: ShdWatch): BuildStats {
         val t = HashMap<Stat, Double>()
-        fun add(l: StatLine) { t.merge(l.stat, l.value, Double::plus) }
-        build.gear.values.forEach { g -> g.cores.forEach(::add); g.attributes.forEach(::add); g.mods.forEach { add(it.line) } }
-        build.extras.forEach { add(it.line) }
-        (build.shd ?: profile.shd).points.forEach { (s, p) -> add(StatLine(s, Watch.bonus(s, p))) }
+        fun add(s: Stat, v: Double) { if (v > 0) t.merge(s, v, Double::plus) }
+        build.gear.values.forEach { g ->
+            g.cores.forEach { add(it.stat, it.stat.coreMax) }
+            g.attributes.forEach { add(it.stat, it.stat.gearMax) }
+            g.mods.forEach { add(it.line.stat, it.line.stat.modMax) }
+        }
+        (build.shd ?: shd).points.forEach { (s, p) -> add(s, Watch.bonus(s, p)) }
         val sets = build.gear.values.filter { it.set.isNotBlank() }.groupingBy { it.set }.eachCount()
-            .map { (name, n) -> SetCount(name, n, bonusesOf(name, store).sortedBy { it.pieces }) }
+            .map { (name, n) -> SetCount(name, n, Catalog.setByName[name]?.bonuses.orEmpty().sortedBy { it.pieces }) }
             .sortedByDescending { it.pieces }
-        sets.forEach { s -> s.bonuses.filter { it.pieces <= s.pieces }.forEach { add(it.line) } }
-        val flat = build.gear.values.sumOf { it.armor } + (t[Stat.ARMOR] ?: 0.0)
-        return BuildStats(t, flat * (1 + (t[Stat.TOTAL_ARMOR] ?: 0.0) / 100),
-            (t[Stat.SKILL_TIER] ?: 0.0).toInt().coerceIn(0, MAX_TIER), sets)
-    }
-
-    /**
-     * Estimativa: dano informado × (1 + dano de arma + dano da classe) × críticos.
-     * Não considera talentos, amplificações nem dano à armadura/saúde, que dependem da situação.
-     */
-    fun weapon(w: WeaponEntry, b: BuildStats): WeaponStats {
-        val own = HashMap<Stat, Double>()
-        w.attributes.forEach { own.merge(it.stat, it.value, Double::plus) }
-        w.mods.forEach { own.merge(it.line.stat, it.line.value, Double::plus) }
-        fun sum(s: Stat) = b[s] + (own[s] ?: 0.0)
-        val chc = sum(Stat.CRIT_CHANCE).coerceIn(0.0, CRIT_CAP)
-        val chd = BASE_CRIT_DAMAGE + sum(Stat.CRIT_DAMAGE)
-        val hsd = sum(Stat.HEADSHOT)
-        val body = w.damage * (1 + (sum(Stat.WEAPON_DAMAGE) + sum(w.cls.stat)) / 100)
-        val rpm = w.rpm * (1 + sum(Stat.RATE_OF_FIRE) / 100)
-        return WeaponStats(
-            bodyShot = body, critShot = body * (1 + chd / 100), headCritShot = body * (1 + (chd + hsd) / 100),
-            dps = body * (1 + chc / 100 * chd / 100) * rpm / 60,
-            critChance = chc, critDamage = chd, headshot = hsd, rpm = rpm,
-            magazine = w.magazine * (1 + sum(Stat.MAGAZINE) / 100),
-        )
+        sets.forEach { s -> s.bonuses.filter { it.pieces <= s.pieces }.forEach { add(it.stat, it.value) } }
+        // O Técnico dá +1 nível de habilidade.
+        if ("Technician" in build.specialization) add(Stat.SKILL_TIER, 1.0)
+        return BuildStats(t, build.gear.values.flatMap { it.cores }.groupingBy { it.stat }.eachCount(), sets)
     }
 }

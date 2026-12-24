@@ -4,3 +4,4 @@ build/
 local.properties
 shots/
 app/signing/
+__pycache__/

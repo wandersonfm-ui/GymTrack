@@ -69,6 +69,7 @@ enum class Stat(
         val core = entries.filter { it.coreMax > 0 }
         val gear = entries.filter { it.gearMax > 0 }
         val mod = entries.filter { it.modMax > 0 }
+        val weaponMod = listOf(CRIT_CHANCE, CRIT_DAMAGE, HEADSHOT, WEAPON_DAMAGE, HANDLING, MAGAZINE, RATE_OF_FIRE, RELOAD, ACCURACY, STABILITY, OPTIMAL_RANGE)
     }
 }
 
@@ -89,7 +90,7 @@ enum class GearSlot(val label: String, val hasTalent: Boolean = false) {
 }
 
 enum class WeaponSlot(val label: String) {
-    PRIMARY("Primária"), SECONDARY("Secundária"), SIDEARM("Pistola"), SIGNATURE("Arma especial (Signature)");
+    PRIMARY("Primária"), SECONDARY("Secundária"), SIDEARM("Pistola"), SIGNATURE("Signature weapon");
     fun accepts(c: WeaponClass) = when (this) {
         SIDEARM -> c == WeaponClass.PISTOL
         SIGNATURE -> c == WeaponClass.SIGNATURE
@@ -101,28 +102,24 @@ enum class Rarity(val label: String) { HIGH_END("Alta qualidade"), NAMED("Nomead
 
 enum class Role(val label: String) { DPS("DPS"), TANK("Tanque"), SKILL("Habilidade"), HEALER("Suporte"), HYBRID("Híbrido"), PVP("PvP") }
 
-@Serializable data class StatLine(val stat: Stat, val value: Double = 0.0)
+/** O app só guarda qual é o atributo; os valores vêm da rolagem máxima de [Stat]. */
+@Serializable data class StatLine(val stat: Stat)
 
 @Serializable data class ModEntry(val name: String = "", val line: StatLine)
 
 @Serializable data class WeaponEntry(
-    val name: String, val cls: WeaponClass, val rarity: Rarity = Rarity.HIGH_END,
-    val damage: Double = 0.0, val rpm: Double = 0.0, val magazine: Double = 0.0, val reload: Double = 0.0,
-    val expertise: Int = 0, val attributes: List<StatLine> = emptyList(),
-    val mods: List<ModEntry> = emptyList(), val talent: String = "", val notes: String = "",
+    val name: String, val cls: WeaponClass, val rarity: Rarity = Rarity.HIGH_END, val attributes: List<StatLine> = emptyList(),
+    val mods: List<ModEntry> = emptyList(), val talent: String = "", val notes: String = "", val prototype: Boolean = false,
 )
 
+/** [name] é a peça; [set], a marca ou o conjunto a que pertence. */
 @Serializable data class GearEntry(
     val name: String, val set: String = "", val rarity: Rarity = Rarity.HIGH_END,
-    val armor: Double = 0.0, val expertise: Int = 0,
     val cores: List<StatLine> = emptyList(), val attributes: List<StatLine> = emptyList(),
-    val mods: List<ModEntry> = emptyList(), val talent: String = "", val notes: String = "",
+    val mods: List<ModEntry> = emptyList(), val talent: String = "", val notes: String = "", val prototype: Boolean = false,
 )
 
-@Serializable data class SkillEntry(
-    val platform: String, val variant: String, val damage: Double = 0.0, val cooldown: Double = 0.0,
-    val duration: Double = 0.0, val expertise: Int = 0, val mods: List<ModEntry> = emptyList(), val notes: String = "",
-)
+@Serializable data class SkillEntry(val platform: String, val variant: String, val mods: List<ModEntry> = emptyList(), val notes: String = "")
 
 /** Nível do relógio SHD e pontos por atributo (0–50 em cada um dos 16). */
 @Serializable data class ShdWatch(val level: Int = 0, val points: Map<Stat, Int> = emptyMap())
@@ -135,23 +132,30 @@ enum class Role(val label: String) { DPS("DPS"), TANK("Tanque"), SKILL("Habilida
     val skills: Map<Int, SkillEntry> = emptyMap(),
     /** null = usa o relógio do perfil. */
     val shd: ShdWatch? = null,
-    val extras: List<ModEntry> = emptyList(), val notes: String = "", val updatedAt: Long = 0,
-)
+    val notes: String = "", val updatedAt: Long = 0,
+    /** De onde veio a build pronta copiada para o perfil. */
+    val sourceName: String = "", val sourceUrl: String = "",
+) {
+    val prototype get() = weapons.values.any { it.prototype } || gear.values.any { it.prototype }
+}
 
 @Serializable data class Profile(
     val id: String = newId(), val name: String, val platform: String = "", val shd: ShdWatch = ShdWatch(),
     val builds: List<Build> = emptyList(),
 )
 
-/** Bônus que passa a valer com [pieces] peças do mesmo conjunto. */
-@Serializable data class SetBonus(val pieces: Int, val line: StatLine)
-
 @Serializable data class Store(
     val profiles: List<Profile> = emptyList(), val activeId: String = "",
-    /** Bônus de conjunto corrigidos pelo usuário (nome do conjunto → bônus). */
-    val setOverrides: Map<String, List<SetBonus>> = emptyMap(),
     /** Fotos escolhidas pelo usuário (nome do item → arquivo em filesDir/images). */
     val images: Map<String, String> = emptyMap(),
 ) {
     val active: Profile? get() = profiles.find { it.id == activeId } ?: profiles.firstOrNull()
+}
+
+/** Build pronta de uma fonte pública, de assets/featured_builds.json. */
+@Serializable data class Featured(
+    val build: Build, val mode: String, val activities: List<String>, val prototype: Boolean, val partial: Boolean,
+    val source: String, val author: String, val url: String, val date: String, val dateKind: String,
+) {
+    val dateBr get() = date.split('-').reversed().joinToString("/")
 }

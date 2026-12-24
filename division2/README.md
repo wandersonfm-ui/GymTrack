@@ -3,21 +3,23 @@
 App nativo (Kotlin + Jetpack Compose), independente do GymTrack. APK pronto em `SHDBuilds.apk` (Android 8.0+).
 App de fã, sem vínculo com a Ubisoft.
 
-- **Perfis**: vários agentes, cada um com plataforma, nível de SHD e builds próprias.
-- **Builds**: criar, editar, duplicar, favoritar, buscar, filtrar por função, compartilhar como texto e excluir.
-- **Armas**: primária, secundária, pistola e arma especial (signature), que acompanha a especialização.
-  Dano, RPM, carregador, recarga, expertise, atributos, mods e talento.
-- **Equipamento**: 6 peças com armadura, atributos principais e secundários, mods, talento e expertise.
-- **Skills**: 2 por build, com dano, recarga, duração e mods.
-- **SHD**: nível e pontos dos 16 atributos, do perfil ou próprios da build.
-- **Resumo**: totais, bônus de conjunto ativos e estimativa de dano. Talentos não entram na conta.
+- **Início**: busca em tudo, novidades da temporada, builds prontas e suas builds recentes.
+- **Builds prontas**: publicadas ou atualizadas nos últimos 3 meses, sempre com fonte, autor, data e link.
+  "Usar esta build" copia para o perfil, já editável.
+- **Minhas builds**: criar, editar, duplicar, favoritar, buscar, filtrar, compartilhar como texto e excluir.
+- **Itens**: armas, signature weapon (acompanha a especialização), 6 peças e 2 skills. Você escolhe atributos, mods e
+  talentos; não digita valores. Os totais são uma estimativa com tudo na rolagem máxima.
+- **Banco de dados**: armas, equipamento, marcas, conjuntos, skills e talentos, com imagem, descrição e as builds que usam.
+- **Perfis e SHD**: vários agentes, cada um com plataforma, nível de SHD, pontos do relógio e builds próprias.
 - **Imagens**: baixadas da wiki no primeiro uso e mantidas em cache; dá para trocar por uma foto da galeria.
 
 ## Dados
 
-`app/src/main/assets/catalog.json` é gerado por `python3 tools/build_catalog.py` a partir da
-[The Division Wiki](https://thedivision.fandom.com) (CC BY-SA). O repositório guarda só os endereços das imagens (© Ubisoft).
-Os valores são referência: o jogo muda a cada temporada, e tudo pode ser corrigido no app (inclusive os bônus de conjunto).
+- `catalog.json` é gerado por `python3 tools/build_catalog.py` a partir da [The Division Wiki](https://thedivision.fandom.com)
+  (CC BY-SA), completado com as fontes das builds. O repositório guarda só os endereços das imagens (© Ubisoft).
+- `featured_builds.json` é gerado por `python3 -I tools/build_featured.py <página do Grindout salva>`. O script para se algum
+  item não existir no catálogo. Fontes: Grindout, OnlyFarms, XBoosty, LepreStore e canais do YouTube, citados em cada build.
+- As novidades da aba Intel ficam em `data/Intel.kt` e valem para a data indicada na tela.
 
 ## Compilar
 

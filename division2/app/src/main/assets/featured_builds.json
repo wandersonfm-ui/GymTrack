@@ -1,0 +1,3794 @@
+[
+ {
+  "build": {
+   "id": "7f212392745599e4",
+   "name": "One-Shot Sniper Build with Iron Will & Prima Donna",
+   "role": "DPS",
+   "specialization": "Atirador de Elite (Sharpshooter)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Prima Donna",
+     "cls": "MMR",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "You can look... / ...but you can't touch",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "TAC-50 C",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Lyudmila Snipers Mask",
+     "set": "Aces & Eights",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "HEADSHOT"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "HEADSHOT"
+       }
+      }
+     ],
+     "talent": "",
+     "notes": "ou Hotshot"
+    },
+    "BACKPACK": {
+     "name": "Melon Baller",
+     "set": "Airaldi Holdings",
+     "rarity": "NAMED",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "HEADSHOT"
+      },
+      {
+       "stat": "HANDLING"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "HEADSHOT"
+       }
+      }
+     ],
+     "talent": "Perfect Concussion",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Iron Will",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "HEADSHOT"
+       }
+      }
+     ],
+     "talent": "Resolved",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Roza Stable Gloves",
+     "set": "Aces & Eights",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "HEADSHOT"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": "ou Hotshot"
+    },
+    "HOLSTER": {
+     "name": "Klavdiya Sidearm Holder",
+     "set": "Aces & Eights",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "HEADSHOT"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": "ou Hotshot"
+    },
+    "KNEEPADS": {
+     "name": "Nina Prone Pads",
+     "set": "Aces & Eights",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "HEADSHOT"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": "ou Hotshot"
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Decoy",
+     "variant": "Holographic Distraction"
+    },
+    "2": {
+     "platform": "Drone",
+     "variant": "Defender"
+    }
+   },
+   "notes": "A arma secundária é livre; a fonte cita estas skills como opções: Decoy, Defender Drone, Reviver Hive, Pulse."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "Grindout",
+  "author": "Kenny Black",
+  "url": "https://grindout.com/division-2/guides/builds",
+  "date": "2026-12-21",
+  "dateKind": "seção Spearfall, página atualizada"
+ },
+ {
+  "build": {
+   "id": "24ca13b479575c6c",
+   "name": "Pestilence Ember Engine Drone Build",
+   "role": "SKILL",
+   "specialization": "Atirador de Elite (Sharpshooter)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Pestilence",
+     "cls": "LMG",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Plague of the Outcasts",
+     "notes": ""
+    },
+    "SECONDARY": {
+     "name": "Pyromaniac",
+     "cls": "AR",
+     "rarity": "NAMED",
+     "attributes": [],
+     "mods": [],
+     "talent": "Ignited",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "TAC-50 C",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "SCBA Mask",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "The Courier",
+     "set": "Habsburg Guard",
+     "rarity": "NAMED",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      },
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "Perfect Creeping Death",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    },
+    "CHEST": {
+     "name": "Electrique Chest",
+     "set": "Electrique",
+     "rarity": "HIGH_END",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      },
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "Glass Cannon",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    },
+    "GLOVES": {
+     "name": "Fireproof Gloves",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Hot Hands Holster",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Fireproof Kneepads",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Drone",
+     "variant": "Tactician"
+    },
+    "2": {
+     "platform": "Hive",
+     "variant": "Reviver"
+    }
+   },
+   "notes": ""
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "Grindout",
+  "author": "Kenny Black",
+  "url": "https://grindout.com/division-2/guides/builds",
+  "date": "2026-12-21",
+  "dateKind": "seção Spearfall, página atualizada"
+ },
+ {
+  "build": {
+   "id": "e9b3f59fbe9d6c6b",
+   "name": "Iron Lung Ember Engine Drone Build",
+   "role": "SKILL",
+   "specialization": "Atirador de Elite (Sharpshooter)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Iron Lung",
+     "cls": "LMG",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Ardent",
+     "notes": ""
+    },
+    "SECONDARY": {
+     "name": "Pyromaniac",
+     "cls": "AR",
+     "rarity": "NAMED",
+     "attributes": [],
+     "mods": [],
+     "talent": "Ignited",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "TAC-50 C",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Vile",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "Toxic Delivery",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "The Courier",
+     "set": "Habsburg Guard",
+     "rarity": "NAMED",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      },
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "Perfect Creeping Death",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    },
+    "CHEST": {
+     "name": "Blast-Resistant Plate",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Fireproof Gloves",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Hot Hands Holster",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Fireproof Kneepads",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Drone",
+     "variant": "Tactician"
+    },
+    "2": {
+     "platform": "Hive",
+     "variant": "Reviver"
+    }
+   },
+   "notes": ""
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "Grindout",
+  "author": "Kenny Black",
+  "url": "https://grindout.com/division-2/guides/builds",
+  "date": "2026-12-21",
+  "dateKind": "seção Spearfall, página atualizada"
+ },
+ {
+  "build": {
+   "id": "77d200be1e4aaeb4",
+   "name": "Iron Lung Pulsed Ember Engine Build V1",
+   "role": "SKILL",
+   "specialization": "Artilheiro (Gunner)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Iron Lung",
+     "cls": "LMG",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Ardent",
+     "notes": ""
+    },
+    "SECONDARY": {
+     "name": "Pyromaniac",
+     "cls": "AR",
+     "rarity": "NAMED",
+     "attributes": [],
+     "mods": [],
+     "talent": "Ignited",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Minigun M134",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Vile",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "SKILL_HASTE"
+       }
+      }
+     ],
+     "talent": "Toxic Delivery",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "The Courier",
+     "set": "Habsburg Guard",
+     "rarity": "NAMED",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      },
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "SKILL_HASTE"
+       }
+      }
+     ],
+     "talent": "Perfect Creeping Death",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    },
+    "CHEST": {
+     "name": "Blast-Resistant Plate",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "SKILL_HASTE"
+       }
+      }
+     ],
+     "talent": "",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Fireproof Gloves",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Hot Hands Holster",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Fireproof Kneepads",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Pulse",
+     "variant": "Banshee"
+    },
+    "2": {
+     "platform": "Hive",
+     "variant": "Reviver"
+    }
+   },
+   "notes": ""
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "Grindout",
+  "author": "Kenny Black",
+  "url": "https://grindout.com/division-2/guides/builds",
+  "date": "2026-12-21",
+  "dateKind": "seção Spearfall, página atualizada"
+ },
+ {
+  "build": {
+   "id": "f640d108ebbc4cd0",
+   "name": "Iron Lung Pulsed Ember Engine Build V2",
+   "role": "SKILL",
+   "specialization": "Artilheiro (Gunner)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Iron Lung",
+     "cls": "LMG",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Ardent",
+     "notes": ""
+    },
+    "SECONDARY": {
+     "name": "Pyromaniac",
+     "cls": "AR",
+     "rarity": "NAMED",
+     "attributes": [],
+     "mods": [],
+     "talent": "Ignited",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Minigun M134",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Vile",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "SKILL_HASTE"
+       }
+      }
+     ],
+     "talent": "Toxic Delivery",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Tank Carrier",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "SKILL_HASTE"
+       }
+      }
+     ],
+     "talent": "",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Blast-Resistant Plate",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "SKILL_HASTE"
+       }
+      }
+     ],
+     "talent": "",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Electrique Gloves",
+     "set": "Electrique",
+     "rarity": "HIGH_END",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      },
+      {
+       "stat": "SKILL_HASTE"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Hot Hands Holster",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Fireproof Kneepads",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Pulse",
+     "variant": "Banshee"
+    },
+    "2": {
+     "platform": "Hive",
+     "variant": "Reviver"
+    }
+   },
+   "notes": ""
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "Grindout",
+  "author": "Kenny Black",
+  "url": "https://grindout.com/division-2/guides/builds",
+  "date": "2026-12-21",
+  "dateKind": "seção Spearfall, página atualizada"
+ },
+ {
+  "build": {
+   "id": "dc31005b7638b0d0",
+   "name": "Fafnir Core Strength Build with Memento",
+   "role": "HYBRID",
+   "specialization": "Artilheiro (Gunner)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Fafnir",
+     "cls": "SHOTGUN",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Dragon's Breath",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Minigun M134",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Training Mask",
+     "set": "Core Strength",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "PROT_ELITES"
+       }
+      }
+     ],
+     "talent": "",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Memento",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "PROT_ELITES"
+       }
+      }
+     ],
+     "talent": "",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Weighted Vest",
+     "set": "Core Strength",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "PROT_ELITES"
+       }
+      }
+     ],
+     "talent": "Inner Core",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Electrique Gloves",
+     "set": "Electrique",
+     "rarity": "HIGH_END",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Marathon Holster",
+     "set": "Core Strength",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Leg Day Kneepads",
+     "set": "Core Strength",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Ballistic Shield",
+     "variant": "Crusader"
+    },
+    "2": {
+     "platform": "Hive",
+     "variant": "Reviver"
+    }
+   },
+   "notes": "A arma secundária é livre."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "Grindout",
+  "author": "Kenny Black",
+  "url": "https://grindout.com/division-2/guides/builds",
+  "date": "2026-12-21",
+  "dateKind": "seção Spearfall, página atualizada"
+ },
+ {
+  "build": {
+   "id": "552ac0defa110804",
+   "name": "Fafnir Hunter's Fury Status Build with The Catalyst",
+   "role": "SKILL",
+   "specialization": "Artilheiro (Gunner)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Fafnir",
+     "cls": "SHOTGUN",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Dragon's Breath",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Minigun M134",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "The Catalyst",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "Chemical Agent",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "The Setup",
+     "set": "Uzina Getica",
+     "rarity": "NAMED",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      },
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "Perfectly Opportunistic",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    },
+    "CHEST": {
+     "name": "Hunter's Cage",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "Endless Hunger",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Hunter's Claws",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Hunter's Quiver",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Hunter's Stride",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Ballistic Shield",
+     "variant": "Crusader"
+    },
+    "2": {
+     "platform": "Hive",
+     "variant": "Reviver"
+    }
+   },
+   "notes": "Mire 55% ou mais de chance crítica; depois disso, prefira dano crítico nos atributos e mods.\nRende mais com peças Protótipo e o aprimoramento Paradox.\nA arma secundária é livre; mods de chance crítica ou dano crítico."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "Grindout",
+  "author": "Kenny Black",
+  "url": "https://grindout.com/division-2/guides/builds",
+  "date": "2026-12-21",
+  "dateKind": "seção Spearfall, página atualizada"
+ },
+ {
+  "build": {
+   "id": "acaf2ee4ca209bfd",
+   "name": "Fafnir Hunter's Fury Crit Build with Coyote's",
+   "role": "DPS",
+   "specialization": "Artilheiro (Gunner)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Fafnir",
+     "cls": "SHOTGUN",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Dragon's Breath",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Minigun M134",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Coyote's Mask",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "Pack Instincts",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "The Setup",
+     "set": "Uzina Getica",
+     "rarity": "NAMED",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      },
+      {
+       "stat": "CRIT_DAMAGE"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "Perfectly Opportunistic",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Hunter's Cage",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "Endless Hunger",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    },
+    "GLOVES": {
+     "name": "Hunter's Claws",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    },
+    "HOLSTER": {
+     "name": "Hunter's Quiver",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    },
+    "KNEEPADS": {
+     "name": "Hunter's Stride",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Ballistic Shield",
+     "variant": "Crusader"
+    },
+    "2": {
+     "platform": "Hive",
+     "variant": "Reviver"
+    }
+   },
+   "notes": "Mire 55% ou mais de chance crítica; depois disso, prefira dano crítico nos atributos e mods.\nRende mais com peças Protótipo e o aprimoramento Paradox.\nA arma secundária é livre; mods de chance crítica ou dano crítico."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "Grindout",
+  "author": "Kenny Black",
+  "url": "https://grindout.com/division-2/guides/builds",
+  "date": "2026-12-21",
+  "dateKind": "seção Spearfall, página atualizada"
+ },
+ {
+  "build": {
+   "id": "2f959e8f22536be6",
+   "name": "Fafnir Hunter's Fury Build with Memento",
+   "role": "DPS",
+   "specialization": "Artilheiro (Gunner)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Fafnir",
+     "cls": "SHOTGUN",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Dragon's Breath",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Minigun M134",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Hunter's Muzzle",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    },
+    "BACKPACK": {
+     "name": "Memento",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Steelwork Chestplate",
+     "set": "Palisade Steelworks",
+     "rarity": "HIGH_END",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      },
+      {
+       "stat": "CRIT_DAMAGE"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "Intimidate",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Hunter's Claws",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    },
+    "HOLSTER": {
+     "name": "Hunter's Quiver",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    },
+    "KNEEPADS": {
+     "name": "Hunter's Stride",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Ballistic Shield",
+     "variant": "Crusader"
+    },
+    "2": {
+     "platform": "Hive",
+     "variant": "Reviver"
+    }
+   },
+   "notes": "Mire 55% ou mais de chance crítica; depois disso, prefira dano crítico nos atributos e mods.\nRende mais com peças Protótipo e o aprimoramento Paradox.\nA arma secundária é livre; mods de chance crítica ou dano crítico."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "Grindout",
+  "author": "Kenny Black",
+  "url": "https://grindout.com/division-2/guides/builds",
+  "date": "2026-12-21",
+  "dateKind": "seção Spearfall, página atualizada"
+ },
+ {
+  "build": {
+   "id": "d6ff6436f08e8514",
+   "name": "Fafnir Hunter's Fury Build with Bloodsucker",
+   "role": "DPS",
+   "specialization": "Artilheiro (Gunner)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Fafnir",
+     "cls": "SHOTGUN",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Dragon's Breath",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Minigun M134",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Hunter's Muzzle",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    },
+    "BACKPACK": {
+     "name": "Liquid Engineer",
+     "set": "Belstone Armory",
+     "rarity": "NAMED",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      },
+      {
+       "stat": "CRIT_DAMAGE"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Steelwork Chestplate",
+     "set": "Palisade Steelworks",
+     "rarity": "HIGH_END",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      },
+      {
+       "stat": "CRIT_DAMAGE"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "Intimidate",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Hunter's Claws",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    },
+    "HOLSTER": {
+     "name": "Hunter's Quiver",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    },
+    "KNEEPADS": {
+     "name": "Hunter's Stride",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Ballistic Shield",
+     "variant": "Crusader"
+    },
+    "2": {
+     "platform": "Hive",
+     "variant": "Reviver"
+    }
+   },
+   "notes": "Mire 55% ou mais de chance crítica; depois disso, prefira dano crítico nos atributos e mods.\nRende mais com peças Protótipo e o aprimoramento Paradox.\nA arma secundária é livre; mods de chance crítica ou dano crítico."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "Grindout",
+  "author": "Kenny Black",
+  "url": "https://grindout.com/division-2/guides/builds",
+  "date": "2026-12-21",
+  "dateKind": "seção Spearfall, página atualizada"
+ },
+ {
+  "build": {
+   "id": "b9297f9c9144eb69",
+   "name": "Ember Engine Burn with Fafnir",
+   "role": "SKILL",
+   "specialization": "Firewall",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Fafnir",
+     "cls": "SHOTGUN",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Dragon's Breath",
+     "notes": ""
+    },
+    "SECONDARY": {
+     "name": "Urban MDR",
+     "cls": "RIFLE",
+     "rarity": "HIGH_END",
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Lança-chamas K8-JetStream",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Vile",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Toxic Delivery",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Tank Carrier",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Blast-Resistant Plate",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Fireproof Gloves",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Hot Hands Holster",
+     "set": "Ember Engine",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Chem Launcher",
+     "variant": "Firestarter"
+    },
+    "2": {
+     "platform": "Turret",
+     "variant": "Incinerator"
+    }
+   },
+   "notes": "Joelheiras: qualquer peça de nível de habilidade com efeitos de estado.\nUrban MDR com o talento Distracted. Em grupo, troque o Firestarter por Riot Foam quando precisar segurar os inimigos.\nNão informado pela fonte: joelheiras."
+  },
+  "mode": "PVE",
+  "activities": [
+   "PvE geral",
+   "Spearfall"
+  ],
+  "prototype": false,
+  "partial": true,
+  "source": "OnlyFarms",
+  "author": "Equipe OnlyFarms",
+  "url": "https://onlyfarms.gg/guides/the-division-2-builds-best-builds-for-pve/",
+  "date": "2026-12-16",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "8f4490e94acac366",
+   "name": "Solo Striker (Rifle Version)",
+   "role": "DPS",
+   "specialization": "Artilheiro (Gunner)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "First Bloom",
+     "cls": "AR",
+     "rarity": "NAMED",
+     "attributes": [],
+     "mods": [],
+     "talent": "Blossom Harvest",
+     "notes": ""
+    },
+    "SECONDARY": {
+     "name": "Gear Shift",
+     "cls": "LMG",
+     "rarity": "NAMED",
+     "attributes": [],
+     "mods": [],
+     "talent": "Perfectly Measured",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Minigun M134",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Striker's Mask",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Striker's Pack",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Risk Management",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Striker's Chest",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Press the Advantage",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Deathgrips",
+     "set": "5.11 Tactical",
+     "rarity": "NAMED",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Striker's Holster",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Turmoil",
+     "set": "",
+     "rarity": "NAMED",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Bewildered",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Ballistic Shield",
+     "variant": "Crusader"
+    },
+    "2": {
+     "platform": "Decoy",
+     "variant": "Holographic Distraction"
+    }
+   },
+   "notes": "Pistola/escopeta: Sheriff com mod de chance crítica.\nUse 2 ou 3 núcleos azuis. A fonte não diz a variante do escudo."
+  },
+  "mode": "PVE",
+  "activities": [
+   "PvE geral",
+   "Lendário"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "OnlyFarms",
+  "author": "Equipe OnlyFarms",
+  "url": "https://onlyfarms.gg/guides/the-division-2-builds-best-builds-for-pve/",
+  "date": "2026-12-16",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "1634bf260223268b",
+   "name": "Solo Striker (SMG & Shotgun Version)",
+   "role": "DPS",
+   "specialization": "Artilheiro (Gunner)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Backfire",
+     "cls": "SMG",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Payment in Kind",
+     "notes": ""
+    },
+    "SECONDARY": {
+     "name": "Stack Broker",
+     "cls": "SHOTGUN",
+     "rarity": "NAMED",
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Minigun M134",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Striker's Mask",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Memento",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Striker's Chest",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "Press the Advantage",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Deathgrips",
+     "set": "5.11 Tactical",
+     "rarity": "NAMED",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Striker's Holster",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Striker's Kneepads",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Ballistic Shield",
+     "variant": "Crusader"
+    },
+    "2": {
+     "platform": "Hive",
+     "variant": "Reviver"
+    }
+   },
+   "notes": "A fonte pede quatro peças Striker de núcleo azul, uma delas Protótipo com dano crítico.\nAlvo citado: 58% de chance crítica e 144% de dano crítico."
+  },
+  "mode": "PVE",
+  "activities": [
+   "PvE geral",
+   "Lendário"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "OnlyFarms",
+  "author": "Equipe OnlyFarms",
+  "url": "https://onlyfarms.gg/guides/the-division-2-builds-best-builds-for-pve/",
+  "date": "2026-12-16",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "43300f090d0f8549",
+   "name": "Iron Will Headshot Sniper",
+   "role": "DPS",
+   "specialization": "Atirador de Elite (Sharpshooter)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Prima Donna",
+     "cls": "MMR",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "You can look... / ...but you can't touch",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "TAC-50 C",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Hotshot Mask",
+     "set": "Hotshot",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "HEADSHOT"
+      }
+     ],
+     "mods": [
+      {
+       "line": {
+        "stat": "HEADSHOT"
+       }
+      }
+     ],
+     "talent": "",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Melon Baller",
+     "set": "Airaldi Holdings",
+     "rarity": "NAMED",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "HEADSHOT"
+       }
+      }
+     ],
+     "talent": "Perfect Concussion",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Iron Will",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "HEADSHOT"
+       }
+      }
+     ],
+     "talent": "Resolved",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Hotshot Gloves",
+     "set": "Hotshot",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "HEADSHOT"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Hotshot Holster",
+     "set": "Hotshot",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "HEADSHOT"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Hotshot Kneepads",
+     "set": "Hotshot",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "WEAPON_DAMAGE"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "HEADSHOT"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Decoy",
+     "variant": "Holographic Distraction"
+    },
+    "2": {
+     "platform": "Hive",
+     "variant": "Reviver"
+    }
+   },
+   "notes": "Aces & Eights serve no lugar de Hotshot. Opções de arma: Mantis, Shroud, Nemesis e The White Death.\nNão exige peça Protótipo. Jogue atrás de cobertura: cada dano sofrido gasta um acúmulo da Prima Donna."
+  },
+  "mode": "PVE",
+  "activities": [
+   "PvE geral",
+   "Lendário"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "OnlyFarms",
+  "author": "Equipe OnlyFarms",
+  "url": "https://onlyfarms.gg/guides/the-division-2-builds-best-builds-for-pve/",
+  "date": "2026-12-16",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "8da9ff4b6be887b7",
+   "name": "Fafnir with Hunter's Fury",
+   "role": "DPS",
+   "specialization": "Artilheiro (Gunner)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Fafnir",
+     "cls": "SHOTGUN",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Dragon's Breath",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Minigun M134",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "The Catalyst",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Chemical Agent",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "The Setup",
+     "set": "Uzina Getica",
+     "rarity": "NAMED",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Perfectly Opportunistic",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Hunter's Cage",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Endless Hunger",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Hunter's Claws",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Hunter's Quiver",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Hunter's Stride",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Ballistic Shield",
+     "variant": "Crusader"
+    },
+    "2": {
+     "platform": "Hive",
+     "variant": "Reviver"
+    }
+   },
+   "notes": "Mire 55% ou mais de chance crítica.\nCoyote's Mask no lugar de The Catalyst para foco em crítico. Loaded for Bear é uma troca opcional de luvas."
+  },
+  "mode": "PVE",
+  "activities": [
+   "PvE geral",
+   "Spearfall"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "OnlyFarms",
+  "author": "Equipe OnlyFarms",
+  "url": "https://onlyfarms.gg/guides/the-division-2-builds-best-builds-for-pve/",
+  "date": "2026-12-16",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "6f2c7043164a83aa",
+   "name": "Belstone Striker with The Ratel",
+   "role": "HYBRID",
+   "specialization": "Técnico (Technician)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "The Ratel",
+     "cls": "AR",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Voracious",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Lança-mísseis P-017",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Striker's Mask",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    },
+    "BACKPACK": {
+     "name": "Striker's Pack",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [],
+     "talent": "Risk Management",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    },
+    "CHEST": {
+     "name": "Everyday Carrier",
+     "set": "Belstone Armory",
+     "rarity": "NAMED",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      },
+      {
+       "stat": "CRIT_DAMAGE"
+      }
+     ],
+     "mods": [],
+     "talent": "Perfectly Efficient",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Striker's Holster",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    },
+    "KNEEPADS": {
+     "name": "Striker's Kneepads",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [
+      {
+       "stat": "CRIT_CHANCE"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": "ou dano crítico no lugar de chance crítica"
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Hive",
+     "variant": "Reviver"
+    }
+   },
+   "notes": "Luvas livres.\nPara jogar atrás de cobertura no mundo aberto Lendário: o colete repara 1% de armadura por segundo.\nNão informado pela fonte: luvas."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall",
+   "Lendário"
+  ],
+  "prototype": false,
+  "partial": true,
+  "source": "XBoosty",
+  "author": "Kolba",
+  "url": "https://xboosty.com/blog/the-division-2/best-division-2-builds-for-spearfall-legendary-open-world-escalation-and-solo-91",
+  "date": "2026-12-18",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "bd62b84cc774f40f",
+   "name": "Armored Striker with Memento",
+   "role": "HYBRID",
+   "specialization": "",
+   "weapons": {
+    "PRIMARY": {
+     "name": "The Ratel",
+     "cls": "AR",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Voracious",
+     "notes": ""
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Striker's Mask",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Memento",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Striker's Chest",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "Press the Advantage",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Deathgrips",
+     "set": "5.11 Tactical",
+     "rarity": "NAMED",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Striker's Holster",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Striker's Kneepads",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Hive",
+     "variant": "Reviver"
+    }
+   },
+   "notes": "Especialização à sua escolha.\nEspere na cobertura o primeiro troféu e depois encadeie os abates."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall",
+   "Lendário"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "XBoosty",
+  "author": "Kolba",
+  "url": "https://xboosty.com/blog/the-division-2/best-division-2-builds-for-spearfall-legendary-open-world-escalation-and-solo-91",
+  "date": "2026-12-18",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "f699bc9d6575353e",
+   "name": "Aces & Eights Sniper",
+   "role": "DPS",
+   "specialization": "Atirador de Elite (Sharpshooter)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Prima Donna",
+     "cls": "MMR",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "You can look... / ...but you can't touch",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "TAC-50 C",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Lyudmila Snipers Mask",
+     "set": "Aces & Eights",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "The Gift",
+     "set": "Providence Defense",
+     "rarity": "NAMED",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Perfect Vigilance",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Iron Will",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Resolved",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Roza Stable Gloves",
+     "set": "Aces & Eights",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Klavdiya Sidearm Holder",
+     "set": "Aces & Eights",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Nina Prone Pads",
+     "set": "Aces & Eights",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Decoy",
+     "variant": "Holographic Distraction"
+    }
+   },
+   "notes": "Mantis é a melhoria: headshots fatais renovam o Decoy."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall",
+   "Lendário"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "XBoosty",
+  "author": "Kolba",
+  "url": "https://xboosty.com/blog/the-division-2/best-division-2-builds-for-spearfall-legendary-open-world-escalation-and-solo-91",
+  "date": "2026-12-18",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "b61b86f0cd912d50",
+   "name": "Concentrated Company Group DPS",
+   "role": "DPS",
+   "specialization": "",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Sheriff",
+     "cls": "SHOTGUN",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Autentico",
+     "notes": ""
+    },
+    "SECONDARY": {
+     "name": "GR9",
+     "cls": "LMG",
+     "rarity": "HIGH_END",
+     "attributes": [],
+     "mods": [],
+     "talent": "Frenzy",
+     "notes": ""
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Focused Mask",
+     "set": "Concentrated Company",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Equalizer",
+     "set": "Unit Alloys",
+     "rarity": "NAMED",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_CHANCE"
+       }
+      }
+     ],
+     "talent": "Perfect Obliterate",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Pointer Gloves",
+     "set": "Concentrated Company",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Targeting Holster",
+     "set": "Concentrated Company",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Tracking Kneepads",
+     "set": "Concentrated Company",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {},
+   "notes": "Alvo: 60% de chance crítica e dois aprimoramentos Paradox. Glass Cannon perfeito no colete dá mais dano, com mais risco.\nA fonte pede 4 peças do conjunto sem dizer em quais espaços; aqui estão máscara, luvas, coldre e joelheiras.\nNão informado pela fonte: mochila."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall",
+   "Escalation"
+  ],
+  "prototype": false,
+  "partial": true,
+  "source": "XBoosty",
+  "author": "Kolba",
+  "url": "https://xboosty.com/blog/the-division-2/best-division-2-builds-for-spearfall-legendary-open-world-escalation-and-solo-91",
+  "date": "2026-12-18",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "ce79fab92152b4fe",
+   "name": "Field General Squad Support",
+   "role": "HEALER",
+   "specialization": "Técnico (Technician)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Vertigo",
+     "cls": "LMG",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Startling",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Lança-mísseis P-017",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Forward Observer",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Strike Order",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Field General Backpack",
+     "set": "Field General",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "Water Boy",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Field General Chest",
+     "set": "Field General",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "Blitz",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Field General Gloves",
+     "set": "Field General",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Field General Holster",
+     "set": "Field General",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {},
+   "notes": "Só compensa em grupo coordenado e com nível 6 de habilidade.\nA fonte pede 4 peças do conjunto sem dizer em quais espaços; o colete e a mochila têm os talentos do conjunto.\nNão informado pela fonte: joelheiras."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall",
+   "Lendário"
+  ],
+  "prototype": false,
+  "partial": true,
+  "source": "XBoosty",
+  "author": "Kolba",
+  "url": "https://xboosty.com/blog/the-division-2/best-division-2-builds-for-spearfall-legendary-open-world-escalation-and-solo-91",
+  "date": "2026-12-18",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "8708cad31a719141",
+   "name": "Aegis Health Tank",
+   "role": "TANK",
+   "specialization": "Firewall",
+   "weapons": {
+    "PRIMARY": {
+     "name": "The Apartment",
+     "cls": "SMG",
+     "rarity": "NAMED",
+     "attributes": [],
+     "mods": [],
+     "talent": "Measured",
+     "notes": ""
+    },
+    "SECONDARY": {
+     "name": "Underboss",
+     "cls": "SMG",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Gangland Hit",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Lança-chamas K8-JetStream",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Aegis Mask",
+     "set": "Aegis",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Steelwork Backpack",
+     "set": "Palisade Steelworks",
+     "rarity": "HIGH_END",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Steelwork Chestplate",
+     "set": "Palisade Steelworks",
+     "rarity": "HIGH_END",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Obliterate",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Aegis Gloves",
+     "set": "Aegis",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Aegis Holster",
+     "set": "Aegis",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Aegis Kneepads",
+     "set": "Aegis",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Ballistic Shield",
+     "variant": "Striker"
+    },
+    "2": {
+     "platform": "Drone",
+     "variant": "Defender"
+    }
+   },
+   "notes": "Mochila: a fonte só pede o talento Perfect Clutch, sem dizer a marca (aqui, Palisade como exemplo).\nCerca de 5,4 milhões de vida e 2,8 milhões de armadura, segundo a fonte."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall",
+   "Escalation"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "XBoosty",
+  "author": "Kolba",
+  "url": "https://xboosty.com/blog/the-division-2/best-division-2-builds-for-spearfall-legendary-open-world-escalation-and-solo-91",
+  "date": "2026-12-18",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "919396260b2b559f",
+   "name": "Core Strength Hybrid with Memento",
+   "role": "HYBRID",
+   "specialization": "Firewall",
+   "weapons": {
+    "SIGNATURE": {
+     "name": "Lança-chamas K8-JetStream",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Training Mask",
+     "set": "Core Strength",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Memento",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Weighted Vest",
+     "set": "Core Strength",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "Inner Core",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Shadow Boxing Gloves",
+     "set": "Core Strength",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Salvo",
+     "set": "Unit Alloys",
+     "rarity": "NAMED",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Leg Day Kneepads",
+     "set": "Core Strength",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Ballistic Shield",
+     "variant": "Striker"
+    },
+    "2": {
+     "platform": "Hive",
+     "variant": "Reviver"
+    }
+   },
+   "notes": "Cinco núcleos de armadura e dois de dano de arma, com Paradox em todas as peças.\nArma não informada pela fonte."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall",
+   "Lendário"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "XBoosty",
+  "author": "Kolba",
+  "url": "https://xboosty.com/blog/the-division-2/best-division-2-builds-for-spearfall-legendary-open-world-escalation-and-solo-91",
+  "date": "2026-12-18",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "07d36455467d35df",
+   "name": "August & Field General Precision",
+   "role": "DPS",
+   "specialization": "",
+   "weapons": {
+    "PRIMARY": {
+     "name": "August",
+     "cls": "AR",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Convergent",
+     "notes": ""
+    },
+    "SECONDARY": {
+     "name": "Power Spike",
+     "cls": "RIFLE",
+     "rarity": "NAMED",
+     "attributes": [],
+     "mods": [],
+     "talent": "Perfect Technophobia",
+     "notes": ""
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Forward Observer",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Strike Order",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Field General Backpack",
+     "set": "Field General",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Water Boy",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Field General Chest",
+     "set": "Field General",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Blitz",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Field General Gloves",
+     "set": "Field General",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Field General Holster",
+     "set": "Field General",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Field General Kneepads",
+     "set": "Field General",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {},
+   "notes": "Acerte o corpo para acumular Convergent, recarregue e gaste os 10 s de bônus no ponto fraco.\nBlackout (X-45) é a opção de pistola contra drones e torretas."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall",
+   "Lendário"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "LepreStore",
+  "author": "Graham Smith",
+  "url": "https://leprestore.com/guides/division2/division-2-solo-legendary-build-spearfall/",
+  "date": "2026-12-21",
+  "dateKind": "publicado"
+ },
+ {
+  "build": {
+   "id": "82e5a6f015774d20",
+   "name": "Sentinel Guardian Skill",
+   "role": "SKILL",
+   "specialization": "",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Sentinel",
+     "cls": "MMR",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Subjugate",
+     "notes": ""
+    }
+   },
+   "gear": {
+    "BACKPACK": {
+     "name": "Field General Backpack",
+     "set": "Field General",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "Water Boy",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Field General Chest",
+     "set": "Field General",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "Blitz",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Field General Gloves",
+     "set": "Field General",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {},
+   "notes": "A fonte pede 3 peças Field General e núcleos de nível de habilidade, sem dizer em quais espaços.\nNão informado pela fonte: máscara, coldre, joelheiras."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall",
+   "Lendário"
+  ],
+  "prototype": false,
+  "partial": true,
+  "source": "LepreStore",
+  "author": "Graham Smith",
+  "url": "https://leprestore.com/guides/division2/division-2-solo-legendary-build-spearfall/",
+  "date": "2026-12-21",
+  "dateKind": "publicado"
+ },
+ {
+  "build": {
+   "id": "5fbd799ec528f0de",
+   "name": "Apex Protocol Prototype",
+   "role": "HYBRID",
+   "specialization": "",
+   "weapons": {},
+   "gear": {
+    "MASK": {
+     "name": "Apex Protocol Mask",
+     "set": "Apex Protocol",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": "",
+     "prototype": true
+    },
+    "BACKPACK": {
+     "name": "Apex Protocol Backpack",
+     "set": "Apex Protocol",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Veer Failsafe",
+     "notes": "",
+     "prototype": true
+    },
+    "CHEST": {
+     "name": "Apex Protocol Chest",
+     "set": "Apex Protocol",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Veer Override",
+     "notes": "",
+     "prototype": true
+    },
+    "GLOVES": {
+     "name": "Apex Protocol Gloves",
+     "set": "Apex Protocol",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": "",
+     "prototype": true
+    }
+   },
+   "skills": {},
+   "notes": "Peças só caem em atividades Lendárias. Misture núcleos de dano, armadura e habilidade.\nA fonte não diz quais espaços usam o conjunto nem as armas.\nNão informado pela fonte: coldre, joelheiras."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall",
+   "Lendário",
+   "Protótipo"
+  ],
+  "prototype": true,
+  "partial": true,
+  "source": "LepreStore",
+  "author": "Graham Smith",
+  "url": "https://leprestore.com/guides/division2/division-2-solo-legendary-build-spearfall/",
+  "date": "2026-12-21",
+  "dateKind": "publicado"
+ },
+ {
+  "build": {
+   "id": "6cadd95020212ae9",
+   "name": "Field General Ultimate Support",
+   "role": "HEALER",
+   "specialization": "",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Pestilence",
+     "cls": "LMG",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Plague of the Outcasts",
+     "notes": ""
+    },
+    "SECONDARY": {
+     "name": "GR9",
+     "cls": "LMG",
+     "rarity": "HIGH_END",
+     "attributes": [],
+     "mods": [],
+     "talent": "Perpetuation",
+     "notes": ""
+    },
+    "SIDEARM": {
+     "name": "TDI \"Kard\" Custom",
+     "cls": "PISTOL",
+     "rarity": "NAMED",
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Field General Mask",
+     "set": "Field General",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "NinjaBike Messenger Bag",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Ninjabike Messenger Bag",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Field General Chest",
+     "set": "Field General",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "Blitz",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Field General Gloves",
+     "set": "Field General",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Picaro's Holster",
+     "set": "Brazos de Arcabuz",
+     "rarity": "NAMED",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "STATUS_EFFECTS"
+      },
+      {
+       "stat": "SKILL_HASTE"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Grease",
+     "set": "Shiny Monkey Gear",
+     "rarity": "NAMED",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [
+      {
+       "stat": "SKILL_HASTE"
+      }
+     ],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Pulse",
+     "variant": "Banshee"
+    },
+    "2": {
+     "platform": "Chem Launcher",
+     "variant": "Riot Foam"
+    }
+   },
+   "notes": "Segunda skill flexível: cobertura inteligente, Riot Foam ou armadilha de choque.\nDados tirados do resumo do vídeo; confira os detalhes nele."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "YouTube",
+  "author": "King Macho",
+  "url": "https://www.youtube.com/watch?v=8EAuWwoDFyc",
+  "date": "2026-12-05",
+  "dateKind": "publicado por volta de"
+ },
+ {
+  "build": {
+   "id": "2a85a8c54c4f968d",
+   "name": "100% HazPro Backfire Striker",
+   "role": "TANK",
+   "specialization": "",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Backfire",
+     "cls": "SMG",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Payment in Kind",
+     "notes": ""
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Striker's Mask",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Striker's Chest",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "Press the Advantage",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Striker's Gloves",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Striker's Holster",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Nurse's Kneepads",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Impervious",
+     "notes": ""
+    }
+   },
+   "skills": {},
+   "notes": "Dados tirados do resumo do vídeo; as posições das peças Striker são uma sugestão.\nNão informado pela fonte: mochila."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Farm de XP",
+   "PvE geral"
+  ],
+  "prototype": false,
+  "partial": true,
+  "source": "YouTube",
+  "author": "Died Again Gaming",
+  "url": "https://www.youtube.com/watch?v=CixJ_aFeluQ",
+  "date": "2026-11-30",
+  "dateKind": "publicado por volta de"
+ },
+ {
+  "build": {
+   "id": "b16a0069f85f4df7",
+   "name": "Field General with Vertigo",
+   "role": "HEALER",
+   "specialization": "",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Vertigo",
+     "cls": "LMG",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Startling",
+     "notes": ""
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Forward Observer",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Strike Order",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Lavoisier",
+     "set": "Electrique",
+     "rarity": "NAMED",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Perfect Galvanize",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Field General Chest",
+     "set": "Field General",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Blitz",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Field General Gloves",
+     "set": "Field General",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Field General Holster",
+     "set": "Field General",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Field General Kneepads",
+     "set": "Field General",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {},
+   "notes": "Dados tirados do resumo do vídeo; confira os atributos nele."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Spearfall"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "YouTube",
+  "author": "TuxedoBandido",
+  "url": "https://www.youtube.com/watch?v=7BZ5U9Ipb08",
+  "date": "2026-11-28",
+  "dateKind": "publicado por volta de"
+ }
+]
