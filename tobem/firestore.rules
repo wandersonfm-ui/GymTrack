@@ -1,0 +1,64 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function uid() { return request.auth.uid; }
+    function signedIn() { return request.auth != null; }
+    function phone(p) { return p is string && p.matches('^[+][0-9]{10,15}$'); }
+
+    // As regras não têm laço: cada posição da lista (no máximo 3) é conferida à parte.
+    function contactOk(list, i) {
+      return list.size() <= i || (list[i].keys().hasOnly(['name', 'phone', 'consent'])
+        && list[i].name is string && list[i].name.size() > 0 && list[i].name.size() <= 40
+        && phone(list[i].phone) && list[i].consent is bool);
+    }
+
+    function personOk(p) {
+      return p.name is string && p.name.size() > 0 && p.name.size() <= 40
+        && p.ownerName is string && p.ownerName.size() > 0 && p.ownerName.size() <= 40
+        && phone(p.ownerPhone)
+        && p.timezone in ['America/Sao_Paulo', 'America/Manaus', 'America/Cuiaba', 'America/Rio_Branco', 'America/Noronha']
+        && p.deadlineMin is int && p.deadlineMin >= 360 && p.deadlineMin <= 1320
+        && (!('pausedUntil' in p) || (p.pausedUntil is string && p.pausedUntil.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')))
+        && p.contacts is list && p.contacts.size() <= 3
+        && contactOk(p.contacts, 0) && contactOk(p.contacts, 1) && contactOk(p.contacts, 2);
+    }
+
+    match /people/{personId} {
+      allow read: if signedIn() && (resource.data.ownerUid == uid() || resource.data.elderUid == uid());
+
+      // elderUid e pairedAt são gravados só pelo servidor, no pareamento.
+      allow create: if signedIn() && request.auth.token.firebase.sign_in_provider != 'anonymous'
+        && request.resource.data.ownerUid == uid()
+        && request.resource.data.keys().hasOnly(['name', 'ownerUid', 'ownerName', 'ownerPhone', 'timezone', 'deadlineMin', 'pausedUntil', 'scheduleChangedAt', 'contacts'])
+        && personOk(request.resource.data);
+
+      function changed() { return request.resource.data.diff(resource.data).affectedKeys(); }
+      allow update: if signedIn() && resource.data.ownerUid == uid()
+        && changed().hasOnly(['name', 'ownerName', 'ownerPhone', 'timezone', 'deadlineMin', 'pausedUntil', 'scheduleChangedAt', 'contacts'])
+        && (!changed().hasAny(['deadlineMin', 'pausedUntil', 'scheduleChangedAt']) || request.resource.data.scheduleChangedAt == request.time)
+        && personOk(request.resource.data);
+
+      match /days/{day} {
+        function person() { return get(/databases/$(database)/documents/people/$(personId)).data; }
+        allow read: if signedIn() && (person().ownerUid == uid() || person().get('elderUid', '') == uid());
+        // O idoso grava só o toque, e só o primeiro do dia vale.
+        allow create: if signedIn() && person().get('elderUid', '') == uid()
+          && day.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
+          && request.resource.data.keys().hasOnly(['checkedInAt'])
+          && request.resource.data.checkedInAt is timestamp;
+        allow update: if signedIn() && person().get('elderUid', '') == uid()
+          && !('checkedInAt' in resource.data)
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['checkedInAt'])
+          && request.resource.data.checkedInAt is timestamp;
+      }
+    }
+
+    match /tokens/{userId} {
+      allow read, delete: if signedIn() && userId == uid();
+      allow create, update: if signedIn() && userId == uid()
+        && request.resource.data.keys().hasOnly(['token'])
+        && request.resource.data.token is string && request.resource.data.token.size() < 4096;
+    }
+    // codes e attempts: só o servidor. Tudo que não está liberado acima é negado.
+  }
+}
