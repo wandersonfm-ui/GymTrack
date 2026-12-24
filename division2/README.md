@@ -18,7 +18,7 @@ App de fã, sem vínculo com a Ubisoft.
 - `catalog.json` é gerado por `python3 tools/build_catalog.py` a partir da [The Division Wiki](https://thedivision.fandom.com)
   (CC BY-SA), completado com as fontes das builds. O repositório guarda só os endereços das imagens (© Ubisoft).
 - `featured_builds.json` é gerado por `python3 -I tools/build_featured.py <página do Grindout salva>`. O script para se algum
-  item não existir no catálogo. Fontes: Grindout, OnlyFarms, XBoosty, LepreStore e canais do YouTube, citados em cada build.
+  item não existir no catálogo. Fontes: Grindout, LFCarry, OnlyFarms, XBoosty, LepreStore e canais do YouTube, citados em cada build.
 - As novidades da aba Intel ficam em `data/Intel.kt` e valem para a data indicada na tela.
 
 ## Compilar

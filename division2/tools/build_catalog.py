@@ -468,6 +468,12 @@ def complete_sets(rows):
 EXTRA_GEAR = [
     ("Specter's Gloves", "GLOVES", "Walker, Harris & Co.", "", "+8% de dano a armadura"),
     ("Turmoil", "KNEEPADS", "", "Bewildered", ""),
+    ("Matador", "BACKPACK", "Walker, Harris & Co.", "Perfect Adrenaline Rush", ""),  # talento: lfcarry.com
+    # Nomeadas da Year 8 Season 4 (notícias da Ubisoft e guias da Spearfall, 26/11/2026).
+    ("Magnet", "KNEEPADS", "5.11 Tactical", "", "+30% de reparos recebidos"),
+    ("Siphon", "HOLSTER", "Belstone Armory", "", "+30% de reparos recebidos"),
+    ("Thrive", "GLOVES", "Gila Guard", "", "+50% de vida"),
+    ("Hearty", "HOLSTER", "Palisade Steelworks", "", "+50% de vida"),
     # Equipamento improvisado: fabricado, sem marca, com espaço de mod extra (grindout.com).
     *[("Improvised " + n, s, "", "", "Espaço de mod extra") for n, s in (("Mask", "MASK"), ("Backpack", "BACKPACK"), ("Chest", "CHEST"),
                                                          ("Gloves", "GLOVES"), ("Holster", "HOLSTER"), ("Kneepads", "KNEEPADS"))],
@@ -572,6 +578,9 @@ def gear(rows, items, exotic_names):
         for x in out:
             if x["name"] == n:
                 x["talent"], x["attribute"] = tal or x["talent"], attr or x["attribute"]
+    for x in out:  # a wiki lista as luvas da Edelweiss como máscara
+        if x["name"] == "Sterile Gloves":
+            x["slot"] = "GLOVES"
     img = files(p for x in out for p in x["_p"])
     for x in out:
         x["image"] = next((img[p] for p in x.pop("_p") if p in img), "") or x.pop("_t", "")
@@ -596,6 +605,7 @@ def main():
     for n, s in (("Exodus Gloves", "GLOVES"), ("Acosta's Kneepads", "KNEEPADS")):  # grindout.com, sem página própria
         if all(g["name"] != n for g in eg):
             eg.append(dict(name=n, slot=s, talent="", image=""))
+    eg = list({(g["name"], g["slot"]): g for g in reversed(eg)}.values())[::-1]  # a wiki tem duas páginas do coldre Dodge City
     own = by_name(ex, "{{Agent Gear Set")
     for g in eg:
         g["talentText"] = talent_section(own.get(g["name"], ""), g["talent"] or g["name"])
@@ -604,6 +614,7 @@ def main():
             x["talent"], x["talentText"] = TEXTS[x["name"]]
         if x["name"] == "Memento":
             x["talent"], x["talentText"] = "Kill Confirmed", x["talentText"].removeprefix("Kill Confirmed\n")
+        x["talentText"] = re.sub("^" + re.escape(x["talent"]) + r"(?=[A-Z+\n])", "", x["talentText"]).strip() if x["talent"] else x["talentText"]
     rows, items = complete_sets(sets("Brand Sets" + TD2, "BRAND", "Brandset") + sets("Gear Sets" + TD2, "GEAR_SET", "Gearset"))
     parts = gear(rows, items, {g["name"] for g in eg})
     data = dict(weapons=guns, aliases=aliases, exoticGear=eg, gear=parts, skills=skills(), sets=rows, talents=talents())

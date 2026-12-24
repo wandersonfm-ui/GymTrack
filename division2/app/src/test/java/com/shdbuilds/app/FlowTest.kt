@@ -50,6 +50,7 @@ class FlowTest {
 
         // Build pronta: abre, mostra a fonte e vira uma build do perfil
         tap("Builds"); shot("03_builds")
+        tap("PvP"); shot("03b_pvp"); assertTrue(rule.onAllNodesWithText("Todas as builds – 2", ignoreCase = true).fetchSemanticsNodes().isNotEmpty()); tap("PvP")
         val f = Catalog.featured.first { !it.partial }
         tap(f.build.name); shot("04_pronta")
         tap("Usar esta build")
@@ -79,6 +80,9 @@ class FlowTest {
         desc("Opções de Striker AR"); tap("Duplicar"); assertEquals(3, builds().size); shot("11_minhas")
 
         // Banco de dados, Intel e Mais
+        // Itens repetidos derrubariam as listas, que usam o nome como chave.
+        val ids = com.shdbuilds.app.ui.DbItem.all().map { it.id }
+        assertEquals(emptySet<String>(), ids.groupingBy { it }.eachCount().filter { it.value > 1 }.keys)
         tap("Banco"); shot("12_banco")
         find("Buscar por nome, marca ou talento…", "Memento"); tap("Equipamento"); tap("Memento"); shot("13_item"); back()
         tap("Marcas e conjuntos"); rule.onNode(hasText("Memento") and hasSetTextAction()).performTextReplacement("Striker"); rule.waitForIdle(); tap("Striker's Battlegear"); shot("14_conjunto"); back()

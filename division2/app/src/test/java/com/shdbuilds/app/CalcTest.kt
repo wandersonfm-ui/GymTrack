@@ -37,7 +37,7 @@ class CalcTest {
         assertEquals("todo espaço tem exótico", GearSlot.entries.toSet(), Catalog.exoticGear.map { it.slot }.toSet())
         assertTrue(Catalog.specializations.all { s -> Catalog.weapons.any { it.name == s.weapon && it.cls == WeaponClass.SIGNATURE } })
         assertTrue(Catalog.brands.all { b -> b.bonuses.map { it.pieces }.toSet() == setOf(1, 2, 3) })
-        assertEquals("sem peças repetidas", Catalog.gear.size, Catalog.gear.map { it.name to it.slot }.toSet().size)
+        Catalog.brands.forEach { b -> assertEquals(b.name, GearSlot.entries.toSet(), Catalog.gear.filter { it.set == b.name }.map { it.slot }.toSet()) }
         assertTrue(Catalog.gear.all { it.set.isEmpty() || it.set in Catalog.setByName })
         assertTrue(Catalog.imageUrl("Coyote's Mask#MASK")!!.startsWith("https://"))
         assertNotNull("arma genérica da versão 1.0", Catalog.imageUrl("P416"))

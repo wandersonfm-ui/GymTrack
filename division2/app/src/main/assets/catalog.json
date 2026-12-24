@@ -3685,13 +3685,6 @@
    "talentText": "O grupo ganha um bônus conforme a distância do último inimigo que você acertou: 0–15 m, +25% de dano crítico; 15–25 m, +10% de chance e +10% de dano crítico; acima de 25 m, +25% de chance crítica."
   },
   {
-   "name": "Dodge City Gunslinger's Holster",
-   "slot": "HOLSTER",
-   "talent": "Quick Draw",
-   "image": "https://static.wikia.nocookie.net/thedivision/images/e/ef/DCGHExotic.png/revision/latest/scale-to-width-down/500?cb=20190722183433",
-   "talentText": "Quick DrawWhile your pistol is holstered, gain a stacking buff every 0.3s, up to 100.\nWhen you swap to it, your first shot consumes the buff and deals +10% damage per stack. This deals headshot damage to anywhere you hit.\nREQUIRES\nPistol equipped"
-  },
-  {
    "name": "Forward Observer",
    "slot": "MASK",
    "talent": "Strike Order",
@@ -3856,8 +3849,8 @@
    "name": "Dodge City Gunslinger's Holster",
    "slot": "HOLSTER",
    "talent": "Quick Draw",
-   "image": "https://static.wikia.nocookie.net/thedivision/images/a/ac/Dodge-city-gunslinger-500x500.png/revision/latest?cb=20230222125713",
-   "talentText": "Quick DrawWhile your pistol is holstered, gain a stacking buff every 0.3s, up to 100.\nWhen you swap to it, your first shot consumes the buff and deals +10% damage per stack. This deals headshot damage to anywhere you hit.\nREQUIRES\nPistol equipped"
+   "image": "https://static.wikia.nocookie.net/thedivision/images/e/ef/DCGHExotic.png/revision/latest/scale-to-width-down/500?cb=20190722183433",
+   "talentText": "While your pistol is holstered, gain a stacking buff every 0.3s, up to 100.\nWhen you swap to it, your first shot consumes the buff and deals +10% damage per stack. This deals headshot damage to anywhere you hit.\nREQUIRES\nPistol equipped"
   },
   {
    "name": "Collector",
@@ -6494,7 +6487,7 @@
    "slot": "BACKPACK",
    "set": "Walker, Harris & Co.",
    "rarity": "NAMED",
-   "talent": "",
+   "talent": "Perfect Adrenaline Rush",
    "talentText": "",
    "attribute": "",
    "image": ""
@@ -7131,7 +7124,7 @@
   },
   {
    "name": "Sterile Gloves",
-   "slot": "MASK",
+   "slot": "GLOVES",
    "set": "Edelweiss GPz",
    "rarity": "HIGH_END",
    "talent": "",
@@ -8997,6 +8990,46 @@
    "talent": "Bewildered",
    "talentText": "",
    "attribute": "",
+   "image": ""
+  },
+  {
+   "name": "Magnet",
+   "slot": "KNEEPADS",
+   "set": "5.11 Tactical",
+   "rarity": "NAMED",
+   "talent": "",
+   "talentText": "",
+   "attribute": "+30% de reparos recebidos",
+   "image": ""
+  },
+  {
+   "name": "Siphon",
+   "slot": "HOLSTER",
+   "set": "Belstone Armory",
+   "rarity": "NAMED",
+   "talent": "",
+   "talentText": "",
+   "attribute": "+30% de reparos recebidos",
+   "image": ""
+  },
+  {
+   "name": "Thrive",
+   "slot": "GLOVES",
+   "set": "Gila Guard",
+   "rarity": "NAMED",
+   "talent": "",
+   "talentText": "",
+   "attribute": "+50% de vida",
+   "image": ""
+  },
+  {
+   "name": "Hearty",
+   "slot": "HOLSTER",
+   "set": "Palisade Steelworks",
+   "rarity": "NAMED",
+   "talent": "",
+   "talentText": "",
+   "attribute": "+50% de vida",
    "image": ""
   },
   {

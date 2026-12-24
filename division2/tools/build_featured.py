@@ -252,6 +252,9 @@ def L(title, activities, w1="", w2="", w3="", spec="", mask="", backpack="", che
     return c
 
 
+# Guias escritos antes da Year 8 Season 4 (26/11/2026) ou sem as mudanças dela.
+PRE = "Guia feito para a atualização Y8S3.3: a Season 4 mudou alguns valores, então confira no jogo."
+
 OTHERS = [
     (dict(source="OnlyFarms", author="Equipe OnlyFarms", url="https://onlyfarms.gg/guides/the-division-2-builds-best-builds-for-pve/", date="2026-12-16", dateKind="atualizado"), [
         L("Ember Engine Burn with Fafnir", ["PvE geral", "Spearfall"], "Fafnir", "Urban MDR", spec="Firewall", mask="Vile", backpack="Yellow Core Ember Engine with Status Effects",
@@ -293,6 +296,44 @@ OTHERS = [
         L("Core Strength Hybrid with Memento", ["Spearfall", "Lendário"], mask="Blue Core Core Strength", backpack="Memento", gloves="Blue Core Core Strength", holster="Salvo",
           knees="Blue Core Core Strength", chest="Blue Core Core Strength", spec="Firewall", skills="Striker Ballistic Shield | Reviver Hive",
           notes=["Cinco núcleos de armadura e dois de dano de arma, com Paradox em todas as peças.", "Arma não informada pela fonte."]),
+    ]),
+    (dict(source="LFCarry", author="LFCarry PRO team", url="https://lfcarry.com/guides/division-2-striker-battlegear-build-guide", date="2026-12-05", dateKind="atualizado"), [
+        L("Striker Obliterate PvE", ["PvE geral", "Countdown"], "St. Elmo's Engine", "ACS-12", spec="Gunner", mask="Coyote's Mask", backpack="Striker", chest="Ceska with Obliterate",
+          gloves="Striker", holster="Striker", knees="Striker", mods="Crit Damage", skills="Crusader Ballistic Shield | Reviver Hive",
+          notes=["Comece com a ACS-12: cada chumbo conta como um acúmulo do Striker.", "Alvo: 50% a 52% de chance crítica na ficha; a Coyote's Mask completa até 60%.", PRE]),
+        L("Striker Raid Boss 200 Stacks", ["Raid", "Incursão"], "St. Elmo's Engine", "ACS-12", spec="Gunner", mask="Coyote's Mask", backpack="Striker", chest="Striker",
+          gloves="Striker", holster="Striker", knees="Fox's Prayer", mods="Crit Damage", skills="Crusader Ballistic Shield | Reviver Hive",
+          notes=["Seis núcleos vermelhos em grupo com curandeiro.", "Ouroboros é a alternativa para chefes a menos de 15 m.", PRE]),
+        L("Striker Solo Memento", ["Lendário", "PvE geral"], "St. Elmo's Engine", "ACS-12", spec="Gunner", mask="Striker", backpack="Memento", chest="Ceska with Obliterate",
+          gloves="Striker", holster="Striker", knees="Striker", mods="Crit Damage", skills="Crusader Ballistic Shield | Reviver Hive",
+          notes=["A fonte pede 4 núcleos vermelhos e 2 azuis, sem dizer em quais peças.", "Alvo: 58% a 60% de chance crítica.", PRE]),
+    ]),
+    (dict(source="LFCarry", author="LFCarry PRO team", url="https://lfcarry.com/guides/division-2-hunters-fury-build", date="2026-11-21", dateKind="atualizado"), [
+        L("Hunter's Fury Dark Zone", ["Dark Zone", "Conflito"], "Ouroboros", spec="Firewall", mask="Hunter's Fury", backpack="Matador", chest="Sokolov with Intimidate",
+          gloves="Hunter's Fury", holster="Hunter's Fury", knees="Hunter's Fury", skills="Striker Ballistic Shield", mode="PVP", role="DPS",
+          notes=["2 núcleos vermelhos e 4 azuis; a fonte não diz em quais peças.", "Eagle Bearer é a troca indicada para a arma.", PRE]),
+        L("Hunter's Fury Solo Heroic", ["PvE geral"], "Ouroboros", "ACS-12", spec="Firewall", mask="Hunter's Fury", backpack="Memento", chest="Sokolov with Obliterate",
+          gloves="Hunter's Fury", holster="Hunter's Fury", knees="Hunter's Fury", mods="Crit Damage", skills="Striker Ballistic Shield",
+          notes=["4 núcleos vermelhos, 3 azuis e 1 amarelo, contando os três da Memento.", "Alvo: 54% de chance crítica. Dark Winter substitui a Ouroboros.", PRE]),
+        L("Hunter's Fury Countdown Anti-Hunter", ["Countdown"], "Scorpio", "Clockwork", spec="Gunner", mask="Hunter's Fury", backpack="Memento", chest="Zero F's",
+          gloves="Hunter's Fury", holster="Hunter's Fury", knees="Hunter's Fury", mods="Protection from Elites", role="DPS",
+          notes=["3 núcleos vermelhos, 4 azuis e 1 amarelo, contando os três da Memento.", PRE]),
+    ]),
+    (dict(source="LFCarry", author="LFCarry PRO team", url="https://lfcarry.com/guides/division-2-eagle-bearer", date="2026-11-21", dateKind="atualizado"), [
+        L("Eagle Bearer DZ Bruiser", ["Dark Zone", "Conflito"], "Eagle Bearer", mask="Catharsis", backpack="Matador", chest="Ceska with Unbreakable", gloves="Contractor's Gloves",
+          holster="Fenris", knees="Fox's Prayer", mode="PVP", role="TANK",
+          notes=["4 núcleos azuis e 2 vermelhos; a fonte não diz em quais peças.", "Terceiro atributo da arma: dano a alvos fora de cobertura.", PRE]),
+    ]),
+    (dict(source="LFCarry", author="LFCarry PRO team", url="https://lfcarry.com/guides/division-2-apex-protocol", date="2026-11-21", dateKind="atualizado"), [
+        L("Apex Protocol Memento Hybrid", ["PvE geral"], "Capacitor", "Harmony", spec="Technician", mask="Apex Protocol", backpack="Memento", chest="Apex Protocol", gloves="Apex Protocol",
+          holster="Apex Protocol", knees="Ceska", skills="Striker Drone", role="HYBRID",
+          notes=["A fonte pede colete e mais 3 peças Apex, Memento e uma Česká, sem fixar os outros espaços.", "St. Elmo's Engine é a alternativa para acumular mais rápido.", PRE]),
+    ]),
+    (dict(source="LFCarry", author="LFCarry PRO team", url="https://lfcarry.com/guides/division-2-builds", date="2026-11-17", dateKind="atualizado"), [
+        L("Foundry Bulwark Shield Tank", ["Raid"], w3="Regulus", mask="Catharsis", backpack="Blue Core Foundry Bulwark", chest="Pointman", gloves="Blue Core Foundry Bulwark",
+          holster="Blue Core Foundry Bulwark", knees="Blue Core Foundry Bulwark", role="TANK", notes=["Todos os núcleos azuis.", PRE]),
+        L("Future Initiative Raid Healer", ["Raid", "Incursão", "Lendário"], "Scorpio", mask="Coyote's Mask", backpack="Yellow Core Alps with Opportunistic", chest="Yellow Core Future Initiative",
+          gloves="Yellow Core Future Initiative", holster="Yellow Core Future Initiative", knees="Yellow Core Future Initiative", role="HEALER", notes=["Todos os núcleos amarelos.", PRE]),
     ]),
     (dict(source="LepreStore", author="Graham Smith", url="https://leprestore.com/guides/division2/division-2-solo-legendary-build-spearfall/", date="2026-12-21", dateKind="publicado"), [
         L("August & Field General Precision", ["Spearfall", "Lendário"], "August", "Power Spike", mask="Forward Observer", backpack="Field General", chest="Field General",

@@ -88,13 +88,15 @@ fun BuildsScreen(profile: Profile, go: (String) -> Unit) {
     var query by rememberSaveable { mutableStateOf("") }
     var role by rememberSaveable { mutableStateOf<Role?>(null) }
     var activity by rememberSaveable { mutableStateOf<String?>(null) }
+    var kind by rememberSaveable { mutableStateOf<String?>(null) }
     val all = Catalog.featured
-    val shown = all.filter { f -> (role == null || f.build.role == role) && (activity == null || activity in f.activities) && f.build.finds(query) }
+    fun Featured.isKind(k: String) = if (k == "Protótipo") prototype else mode.pve() == k
+    val shown = all.filter { f -> (kind == null || f.isKind(kind!!)) && (role == null || f.build.role == role) && (activity == null || activity in f.activities) && f.build.finds(query) }
     Page("Builds", "Prontas para usar, com fonte e data", actions = {
         FilledTonalButton({ go("mine") }) { Text("Minhas (${profile.builds.size})") }
     }) {
         item(key = "busca") { SearchBar("Buscar build, arma ou conjunto…", query) { query = it } }
-        if (query.isBlank() && role == null && activity == null) item(key = "destaques") {
+        if (query.isBlank() && kind == null && role == null && activity == null) item(key = "destaques") {
             val top = all.filter { !it.partial }.take(6)
             val pager = rememberPagerState { top.size }
             Heading("Builds em destaque"); Spacer(Modifier.height(10.dp))
@@ -103,11 +105,12 @@ fun BuildsScreen(profile: Profile, go: (String) -> Unit) {
         item(key = "filtros") {
             Heading("Todas as builds – ${shown.size}"); Spacer(Modifier.height(8.dp))
             ChipRow {
-                Chip("Todas", role == null && activity == null) { role = null; activity = null }
+                Chip("Todas", kind == null && role == null && activity == null) { kind = null; role = null; activity = null }
+                listOf("Protótipo", "PvE", "PvP").forEach { k -> Chip(k, kind == k, Purple) { kind = if (kind == k) null else k } }
                 Role.entries.filter { r -> all.any { it.build.role == r } }.forEach { r -> Chip(r.label, role == r, r.color()) { role = if (role == r) null else r } }
             }
             Spacer(Modifier.height(8.dp))
-            ChipRow { all.flatMap { it.activities }.distinct().forEach { a -> Chip(a, activity == a, Purple) { activity = if (activity == a) null else a } } }
+            ChipRow { all.flatMap { it.activities }.distinct().filter { it != "Protótipo" }.forEach { a -> Chip(a, activity == a, Purple) { activity = if (activity == a) null else a } } }
         }
         items(shown, key = { it.build.id }) { f -> FeaturedRow(f) { go("featured/${f.build.id}") } }
         if (shown.isEmpty()) item { Empty("Nenhuma build encontrada.") }

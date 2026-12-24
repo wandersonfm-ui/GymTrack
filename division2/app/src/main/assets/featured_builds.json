@@ -945,7 +945,7 @@
        }
       }
      ],
-     "talent": "",
+     "talent": "Kill Confirmed",
      "notes": ""
     },
     "CHEST": {
@@ -1446,7 +1446,7 @@
        }
       }
      ],
-     "talent": "",
+     "talent": "Kill Confirmed",
      "notes": ""
     },
     "CHEST": {
@@ -2042,7 +2042,7 @@
      "cores": [],
      "attributes": [],
      "mods": [],
-     "talent": "",
+     "talent": "Kill Confirmed",
      "notes": ""
     },
     "CHEST": {
@@ -2553,7 +2553,7 @@
      "cores": [],
      "attributes": [],
      "mods": [],
-     "talent": "",
+     "talent": "Kill Confirmed",
      "notes": ""
     },
     "CHEST": {
@@ -2627,7 +2627,7 @@
    "Lendário"
   ],
   "prototype": false,
-  "partial": false,
+  "partial": true,
   "source": "XBoosty",
   "author": "Kolba",
   "url": "https://xboosty.com/blog/the-division-2/best-division-2-builds-for-spearfall-legendary-open-world-escalation-and-solo-91",
@@ -3100,7 +3100,7 @@
      "cores": [],
      "attributes": [],
      "mods": [],
-     "talent": "",
+     "talent": "Kill Confirmed",
      "notes": ""
     },
     "CHEST": {
@@ -3174,11 +3174,1208 @@
    "Lendário"
   ],
   "prototype": false,
-  "partial": false,
+  "partial": true,
   "source": "XBoosty",
   "author": "Kolba",
   "url": "https://xboosty.com/blog/the-division-2/best-division-2-builds-for-spearfall-legendary-open-world-escalation-and-solo-91",
   "date": "2026-12-18",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "2b3b4ff7e3b6bd9d",
+   "name": "Striker Obliterate PvE",
+   "role": "DPS",
+   "specialization": "Artilheiro (Gunner)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "St. Elmo's Engine",
+     "cls": "AR",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Actum Est",
+     "notes": ""
+    },
+    "SECONDARY": {
+     "name": "ACS-12",
+     "cls": "SHOTGUN",
+     "rarity": "HIGH_END",
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Minigun M134",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Coyote's Mask",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_DAMAGE"
+       }
+      }
+     ],
+     "talent": "Pack Instincts",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Striker's Pack",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_DAMAGE"
+       }
+      }
+     ],
+     "talent": "Risk Management",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Mechanized Infantry Armor",
+     "set": "Česká Výroba S.R.O.",
+     "rarity": "HIGH_END",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_DAMAGE"
+       }
+      }
+     ],
+     "talent": "Obliterate",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Striker's Gloves",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Striker's Holster",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Striker's Kneepads",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Ballistic Shield",
+     "variant": "Crusader"
+    },
+    "2": {
+     "platform": "Hive",
+     "variant": "Reviver"
+    }
+   },
+   "notes": "Comece com a ACS-12: cada chumbo conta como um acúmulo do Striker.\nAlvo: 50% a 52% de chance crítica na ficha; a Coyote's Mask completa até 60%.\nGuia feito para a atualização Y8S3.3: a Season 4 mudou alguns valores, então confira no jogo."
+  },
+  "mode": "PVE",
+  "activities": [
+   "PvE geral",
+   "Countdown"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "LFCarry",
+  "author": "LFCarry PRO team",
+  "url": "https://lfcarry.com/guides/division-2-striker-battlegear-build-guide",
+  "date": "2026-12-05",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "2ccecd85243d7680",
+   "name": "Striker Raid Boss 200 Stacks",
+   "role": "DPS",
+   "specialization": "Artilheiro (Gunner)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "St. Elmo's Engine",
+     "cls": "AR",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Actum Est",
+     "notes": ""
+    },
+    "SECONDARY": {
+     "name": "ACS-12",
+     "cls": "SHOTGUN",
+     "rarity": "HIGH_END",
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Minigun M134",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Coyote's Mask",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_DAMAGE"
+       }
+      }
+     ],
+     "talent": "Pack Instincts",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Striker's Pack",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_DAMAGE"
+       }
+      }
+     ],
+     "talent": "Risk Management",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Striker's Chest",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_DAMAGE"
+       }
+      }
+     ],
+     "talent": "Press the Advantage",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Striker's Gloves",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Striker's Holster",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Fox's Prayer",
+     "set": "Overlord Armaments",
+     "rarity": "NAMED",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Ballistic Shield",
+     "variant": "Crusader"
+    },
+    "2": {
+     "platform": "Hive",
+     "variant": "Reviver"
+    }
+   },
+   "notes": "Seis núcleos vermelhos em grupo com curandeiro.\nOuroboros é a alternativa para chefes a menos de 15 m.\nGuia feito para a atualização Y8S3.3: a Season 4 mudou alguns valores, então confira no jogo."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Raid",
+   "Incursão"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "LFCarry",
+  "author": "LFCarry PRO team",
+  "url": "https://lfcarry.com/guides/division-2-striker-battlegear-build-guide",
+  "date": "2026-12-05",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "e193cc5a3b7def2e",
+   "name": "Striker Solo Memento",
+   "role": "DPS",
+   "specialization": "Artilheiro (Gunner)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "St. Elmo's Engine",
+     "cls": "AR",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Actum Est",
+     "notes": ""
+    },
+    "SECONDARY": {
+     "name": "ACS-12",
+     "cls": "SHOTGUN",
+     "rarity": "HIGH_END",
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Minigun M134",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Striker's Mask",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_DAMAGE"
+       }
+      }
+     ],
+     "talent": "",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Memento",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_DAMAGE"
+       }
+      }
+     ],
+     "talent": "Kill Confirmed",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Mechanized Infantry Armor",
+     "set": "Česká Výroba S.R.O.",
+     "rarity": "HIGH_END",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_DAMAGE"
+       }
+      }
+     ],
+     "talent": "Obliterate",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Striker's Gloves",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Striker's Holster",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Striker's Kneepads",
+     "set": "Striker's Battlegear",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Ballistic Shield",
+     "variant": "Crusader"
+    },
+    "2": {
+     "platform": "Hive",
+     "variant": "Reviver"
+    }
+   },
+   "notes": "A fonte pede 4 núcleos vermelhos e 2 azuis, sem dizer em quais peças.\nAlvo: 58% a 60% de chance crítica.\nGuia feito para a atualização Y8S3.3: a Season 4 mudou alguns valores, então confira no jogo."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Lendário",
+   "PvE geral"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "LFCarry",
+  "author": "LFCarry PRO team",
+  "url": "https://lfcarry.com/guides/division-2-striker-battlegear-build-guide",
+  "date": "2026-12-05",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "f65a3c09d71f1323",
+   "name": "Hunter's Fury Dark Zone",
+   "role": "DPS",
+   "specialization": "Firewall",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Ouroboros",
+     "cls": "SMG",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Rule Them All",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Lança-chamas K8-JetStream",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Hunter's Muzzle",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Matador",
+     "set": "Walker, Harris & Co.",
+     "rarity": "NAMED",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Perfect Adrenaline Rush",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Escorter Combat Harness",
+     "set": "Sokolov Concern",
+     "rarity": "HIGH_END",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Intimidate",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Hunter's Claws",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Hunter's Quiver",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Hunter's Stride",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Ballistic Shield",
+     "variant": "Striker"
+    }
+   },
+   "notes": "2 núcleos vermelhos e 4 azuis; a fonte não diz em quais peças.\nEagle Bearer é a troca indicada para a arma.\nGuia feito para a atualização Y8S3.3: a Season 4 mudou alguns valores, então confira no jogo."
+  },
+  "mode": "PVP",
+  "activities": [
+   "Dark Zone",
+   "Conflito"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "LFCarry",
+  "author": "LFCarry PRO team",
+  "url": "https://lfcarry.com/guides/division-2-hunters-fury-build",
+  "date": "2026-11-21",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "785223587e20329a",
+   "name": "Hunter's Fury Solo Heroic",
+   "role": "DPS",
+   "specialization": "Firewall",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Ouroboros",
+     "cls": "SMG",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Rule Them All",
+     "notes": ""
+    },
+    "SECONDARY": {
+     "name": "ACS-12",
+     "cls": "SHOTGUN",
+     "rarity": "HIGH_END",
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Lança-chamas K8-JetStream",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Hunter's Muzzle",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_DAMAGE"
+       }
+      }
+     ],
+     "talent": "",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Memento",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_DAMAGE"
+       }
+      }
+     ],
+     "talent": "Kill Confirmed",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Escorter Combat Harness",
+     "set": "Sokolov Concern",
+     "rarity": "HIGH_END",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "CRIT_DAMAGE"
+       }
+      }
+     ],
+     "talent": "Obliterate",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Hunter's Claws",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Hunter's Quiver",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Hunter's Stride",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Ballistic Shield",
+     "variant": "Striker"
+    }
+   },
+   "notes": "4 núcleos vermelhos, 3 azuis e 1 amarelo, contando os três da Memento.\nAlvo: 54% de chance crítica. Dark Winter substitui a Ouroboros.\nGuia feito para a atualização Y8S3.3: a Season 4 mudou alguns valores, então confira no jogo."
+  },
+  "mode": "PVE",
+  "activities": [
+   "PvE geral"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "LFCarry",
+  "author": "LFCarry PRO team",
+  "url": "https://lfcarry.com/guides/division-2-hunters-fury-build",
+  "date": "2026-11-21",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "a032628c689c1bb1",
+   "name": "Hunter's Fury Countdown Anti-Hunter",
+   "role": "DPS",
+   "specialization": "Artilheiro (Gunner)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Scorpio",
+     "cls": "SHOTGUN",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Septic Shock",
+     "notes": ""
+    },
+    "SECONDARY": {
+     "name": "Clockwork",
+     "cls": "SMG",
+     "rarity": "NAMED",
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Minigun M134",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Hunter's Muzzle",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "PROT_ELITES"
+       }
+      }
+     ],
+     "talent": "",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Memento",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "PROT_ELITES"
+       }
+      }
+     ],
+     "talent": "Kill Confirmed",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Zero F's",
+     "set": "Badger Tuff",
+     "rarity": "NAMED",
+     "cores": [],
+     "attributes": [],
+     "mods": [
+      {
+       "line": {
+        "stat": "PROT_ELITES"
+       }
+      }
+     ],
+     "talent": "Perfectly Unbreakable",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Hunter's Claws",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Hunter's Quiver",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Hunter's Stride",
+     "set": "Hunter's Fury",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {},
+   "notes": "3 núcleos vermelhos, 4 azuis e 1 amarelo, contando os três da Memento.\nGuia feito para a atualização Y8S3.3: a Season 4 mudou alguns valores, então confira no jogo."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Countdown"
+  ],
+  "prototype": false,
+  "partial": true,
+  "source": "LFCarry",
+  "author": "LFCarry PRO team",
+  "url": "https://lfcarry.com/guides/division-2-hunters-fury-build",
+  "date": "2026-11-21",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "72cff26921287fa4",
+   "name": "Eagle Bearer DZ Bruiser",
+   "role": "TANK",
+   "specialization": "",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Eagle Bearer",
+     "cls": "AR",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Eagle's Strike",
+     "notes": ""
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Catharsis",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Vicious Cycle",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Matador",
+     "set": "Walker, Harris & Co.",
+     "rarity": "NAMED",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Perfect Adrenaline Rush",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Mechanized Infantry Armor",
+     "set": "Česká Výroba S.R.O.",
+     "rarity": "HIGH_END",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Unbreakable",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Contractor's Gloves",
+     "set": "Petrov Defense Group",
+     "rarity": "NAMED",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Fodral Holster",
+     "set": "Fenris Group AB",
+     "rarity": "HIGH_END",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Fox's Prayer",
+     "set": "Overlord Armaments",
+     "rarity": "NAMED",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {},
+   "notes": "4 núcleos azuis e 2 vermelhos; a fonte não diz em quais peças.\nTerceiro atributo da arma: dano a alvos fora de cobertura.\nGuia feito para a atualização Y8S3.3: a Season 4 mudou alguns valores, então confira no jogo."
+  },
+  "mode": "PVP",
+  "activities": [
+   "Dark Zone",
+   "Conflito"
+  ],
+  "prototype": false,
+  "partial": true,
+  "source": "LFCarry",
+  "author": "LFCarry PRO team",
+  "url": "https://lfcarry.com/guides/division-2-eagle-bearer",
+  "date": "2026-11-21",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "edab61f9ee8e8cc2",
+   "name": "Apex Protocol Memento Hybrid",
+   "role": "HYBRID",
+   "specialization": "Técnico (Technician)",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Capacitor",
+     "cls": "AR",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Capacitance",
+     "notes": ""
+    },
+    "SECONDARY": {
+     "name": "Harmony",
+     "cls": "RIFLE",
+     "rarity": "NAMED",
+     "attributes": [],
+     "mods": [],
+     "talent": "In Sync",
+     "notes": ""
+    },
+    "SIGNATURE": {
+     "name": "Lança-mísseis P-017",
+     "cls": "SIGNATURE"
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Apex Protocol Mask",
+     "set": "Apex Protocol",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Memento",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Kill Confirmed",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Apex Protocol Chest",
+     "set": "Apex Protocol",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Veer Override",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Apex Protocol Gloves",
+     "set": "Apex Protocol",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Apex Protocol Holster",
+     "set": "Apex Protocol",
+     "rarity": "GEAR_SET",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Logistics Kneepads",
+     "set": "Česká Výroba S.R.O.",
+     "rarity": "HIGH_END",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {
+    "1": {
+     "platform": "Drone",
+     "variant": "Striker"
+    }
+   },
+   "notes": "A fonte pede colete e mais 3 peças Apex, Memento e uma Česká, sem fixar os outros espaços.\nSt. Elmo's Engine é a alternativa para acumular mais rápido.\nGuia feito para a atualização Y8S3.3: a Season 4 mudou alguns valores, então confira no jogo."
+  },
+  "mode": "PVE",
+  "activities": [
+   "PvE geral"
+  ],
+  "prototype": false,
+  "partial": false,
+  "source": "LFCarry",
+  "author": "LFCarry PRO team",
+  "url": "https://lfcarry.com/guides/division-2-apex-protocol",
+  "date": "2026-11-21",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "11a343be875e3468",
+   "name": "Foundry Bulwark Shield Tank",
+   "role": "TANK",
+   "specialization": "",
+   "weapons": {
+    "SIDEARM": {
+     "name": "Regulus",
+     "cls": "PISTOL",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Regicide",
+     "notes": ""
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Catharsis",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Vicious Cycle",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Shield Carrier Backpack",
+     "set": "Foundry Bulwark",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "Improved Materials",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Pointman",
+     "set": "Gila Guard",
+     "rarity": "NAMED",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Perfect Vanguard",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "Crucible Gauntlets Gloves",
+     "set": "Foundry Bulwark",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Anvil Toolbelt Holster",
+     "set": "Foundry Bulwark",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Hammer Guards Kneepads",
+     "set": "Foundry Bulwark",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "ARMOR"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {},
+   "notes": "Todos os núcleos azuis.\nGuia feito para a atualização Y8S3.3: a Season 4 mudou alguns valores, então confira no jogo."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Raid"
+  ],
+  "prototype": false,
+  "partial": true,
+  "source": "LFCarry",
+  "author": "LFCarry PRO team",
+  "url": "https://lfcarry.com/guides/division-2-builds",
+  "date": "2026-11-17",
+  "dateKind": "atualizado"
+ },
+ {
+  "build": {
+   "id": "71dae77e3b9a3db1",
+   "name": "Future Initiative Raid Healer",
+   "role": "HEALER",
+   "specialization": "",
+   "weapons": {
+    "PRIMARY": {
+     "name": "Scorpio",
+     "cls": "SHOTGUN",
+     "rarity": "EXOTIC",
+     "attributes": [],
+     "mods": [],
+     "talent": "Septic Shock",
+     "notes": ""
+    }
+   },
+   "gear": {
+    "MASK": {
+     "name": "Coyote's Mask",
+     "set": "",
+     "rarity": "EXOTIC",
+     "cores": [],
+     "attributes": [],
+     "mods": [],
+     "talent": "Pack Instincts",
+     "notes": ""
+    },
+    "BACKPACK": {
+     "name": "Element Outdoors Rucksack",
+     "set": "Alps Summit Armament",
+     "rarity": "HIGH_END",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "Opportunistic",
+     "notes": ""
+    },
+    "CHEST": {
+     "name": "Terrapin Armored Rig Vest",
+     "set": "Future Initiative",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "Tactical Superiority",
+     "notes": ""
+    },
+    "GLOVES": {
+     "name": "APM Controller Gloves",
+     "set": "Future Initiative",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "HOLSTER": {
+     "name": "Rush Tactics Holster",
+     "set": "Future Initiative",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    },
+    "KNEEPADS": {
+     "name": "Bounding Kneepads",
+     "set": "Future Initiative",
+     "rarity": "GEAR_SET",
+     "cores": [
+      {
+       "stat": "SKILL_TIER"
+      }
+     ],
+     "attributes": [],
+     "mods": [],
+     "talent": "",
+     "notes": ""
+    }
+   },
+   "skills": {},
+   "notes": "Todos os núcleos amarelos.\nGuia feito para a atualização Y8S3.3: a Season 4 mudou alguns valores, então confira no jogo."
+  },
+  "mode": "PVE",
+  "activities": [
+   "Raid",
+   "Incursão",
+   "Lendário"
+  ],
+  "prototype": false,
+  "partial": true,
+  "source": "LFCarry",
+  "author": "LFCarry PRO team",
+  "url": "https://lfcarry.com/guides/division-2-builds",
+  "date": "2026-11-17",
   "dateKind": "atualizado"
  },
  {
@@ -3278,7 +4475,7 @@
    "Lendário"
   ],
   "prototype": false,
-  "partial": false,
+  "partial": true,
   "source": "LepreStore",
   "author": "Graham Smith",
   "url": "https://leprestore.com/guides/division2/division-2-solo-legendary-build-spearfall/",
@@ -3589,7 +4786,7 @@
    "Spearfall"
   ],
   "prototype": false,
-  "partial": false,
+  "partial": true,
   "source": "YouTube",
   "author": "King Macho",
   "url": "https://www.youtube.com/watch?v=8EAuWwoDFyc",
@@ -3784,7 +4981,7 @@
    "Spearfall"
   ],
   "prototype": false,
-  "partial": false,
+  "partial": true,
   "source": "YouTube",
   "author": "TuxedoBandido",
   "url": "https://www.youtube.com/watch?v=7BZ5U9Ipb08",
